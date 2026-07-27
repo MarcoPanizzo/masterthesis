@@ -4,9 +4,18 @@ import json
 import requests
 from typing import List, Optional
 
-# 1 do not disclose token!!!
-token = "19c57ae9-e808-4c1c-accd-39c7df07da76"
 api_url = "https://seas.projects.unibz.it/llm-relay/v1/chat/completions"
+
+
+def load_token(token_file: str = "token.txt") -> str:
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    token_path = token_file if os.path.isabs(token_file) else os.path.join(script_dir, token_file)
+
+    try:
+        with open(token_path, 'r', encoding='utf-8') as token_handle:
+            return token_handle.read().strip()
+    except FileNotFoundError as error:
+        raise FileNotFoundError(f"Token file not found: {token_path}") from error
 
 
 def read_file_truncate(path: str, max_chars: Optional[int]) -> str:
@@ -51,6 +60,7 @@ def main():
     parser.add_argument('--property-type', required=True, help='The dataset property type to extract (e.g. Granularity)')
     parser.add_argument('--property-definition', required=True, help='Definition of the property to extract')
     parser.add_argument('--max-chars', type=int, default=None, help='Optional max chars to include from each file; omit to include entire file')
+    parser.add_argument('--token-file', default='token.txt', help='Path to a file containing the API token')
     parser.add_argument('--output-file', default='qwen_response.txt', help='File to save LLM response into')
     args = parser.parse_args()
 
@@ -79,6 +89,12 @@ Output example
     )
 
     messages = build_messages(base_prompt, args.files, args.max_chars)
+
+    try:
+        token = load_token(args.token_file)
+    except FileNotFoundError as error:
+        print(error)
+        return
 
     headers = {
         "Authorization": f"Bearer {token}",
