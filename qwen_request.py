@@ -1,6 +1,7 @@
 import os
 import argparse
 import json
+from datetime import datetime
 import requests
 from typing import List, Optional
 
@@ -61,30 +62,38 @@ def main():
     parser.add_argument('--property-definition', required=True, help='Definition of the property to extract')
     parser.add_argument('--max-chars', type=int, default=None, help='Optional max chars to include from each file; omit to include entire file')
     parser.add_argument('--token-file', default='token.txt', help='Path to a file containing the API token')
-    parser.add_argument('--output-file', default='qwen_response.txt', help='File to save LLM response into')
+    parser.add_argument('--output-file', default=None, help='File to save LLM response into')
     args = parser.parse_args()
 
     base_prompt = (
         f"""
-You are a researcher in the field AI-driven Software Engineering (AI4SE) and Software Security (AppSec), specifically focusing on Mining Software Repositories (MSR) to construct, sanitize, and analyze datasets for automated vulnerability detection, patch verification, and static analysis report triaging.
+You are a researcher in the field AI-driven Software Engineering and Software Security
+
 Your task is to analyze academic papers to extract specific properties of their datasets. 
 
 For the paper provided below, identify the \"{args.property_type}\" of the dataset(s).
 - Definition of {args.property_type}: {args.property_definition}
 
 Rules for extraction:
-1. If a paper introduces or uses multiple datasets, list each dataset separately.
-2. If a dataset uses mixed granularity (e.g., both file-level and line-level), list all levels that apply.
-3. If the paper does not explicitly state the information, infer it based on the description of the data and note it as \"(Inferred)\".
-4. Return a json
+1. If a paper introduces or uses multiple datasets, list each dataset separately in its own JSON object.
+2. If a property has multiple applicable values, list all that apply and store them as an array of strings (e.g., ["property 1", "property 2"]). If only a single value applies, still return it inside an array with one element (e.g., ["property 1"])
+3. If the paper does not explicitly state the information, infer it based on the description of the data and note it as "(Inferred)".
+4. Return only a JSON file without including any conversational text, introductions, explanations, or markdown code block wrappers outside of raw JSON.
 
-Output example
+This is the template of the JSON to output, everything in all caps is a placeholder:
 {{
-"granularity": "file-level",
-"extracted_from_sentence": "The dataset contains different files"
+"PROPERTY TYPE": ["PROPERTY MEASUREMENT 1", "PROPERTY MEASUREMENT 2"],
+"extracted_from_sentence": ["SENTENCE 1", "SENTENCE 2", "SENTENCE 3"]
 }}
+
+Here is a JSON example output
+{{
+"granularity": ["file-level"],
+"extracted_from_sentence": ["The dataset contains different files"]
+}}
+
 ---
-[INSERT PAPER TEXT HERE]
+Paper text here
         """
     )
 
@@ -95,6 +104,8 @@ Output example
     except FileNotFoundError as error:
         print(error)
         return
+
+    output_file = args.output_file or f"qwen_response_{datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
 
     headers = {
         "Authorization": f"Bearer {token}",
@@ -118,7 +129,7 @@ Output example
         print(assistant_content)
 
         try:
-            with open(args.output_file, 'w', encoding='utf-8') as out_f:
+            with open(output_file, 'w', encoding='utf-8') as out_f:
                 out_f.write(assistant_content)
         except Exception as e:
             print(f"Warning: failed to write response file: {e}")
