@@ -179,6 +179,10 @@ def main():
     parser.add_argument('--output-file', default=None, help='File to save LLM response into')
     parser.add_argument('--model', default='qwen/qwen3-next-80b', help='Model to use for the request', choices=['qwen/qwen3-next-80b', 'qwen/qwen3.5-9b', 'gemma-3-4b-it', 'qwen3-1.7b'])
     args = parser.parse_args()
+    try:
+        from tqdm import tqdm
+    except ImportError:
+        parser.error("tqdm is required for progress bars. Install it with: pip install tqdm")
 
     if args.properties_file:
         try:
@@ -212,34 +216,41 @@ def main():
     aggregated_results: Dict[str, Any] = {}
     single_response_content: Optional[str] = None
 
-    for file_path in input_files:
-        file_key = os.path.basename(file_path)
-        aggregated_results[file_key] = {}
+    with tqdm(input_files, desc="Papers", unit="paper") as papers_bar:
+        for file_path in papers_bar:
+            file_key = os.path.basename(file_path)
+            aggregated_results[file_key] = {}
+            papers_bar.set_postfix_str(file_key)
 
-        for property_spec in properties:
-            property_type = property_spec["property_type"]
-            property_definition = property_spec["property_definition"]
-            base_prompt = build_base_prompt(property_type, property_definition)
-            messages = build_messages(base_prompt, [file_path], args.max_chars)
-            data = {
-                "model": args.model,
-                "messages": messages
-            }
+            with tqdm(
+                properties,
+                desc=f"Properties for {file_key}",
+                unit="property",
+                leave=False,
+                position=1
+            ) as properties_bar:
+                for property_spec in properties_bar:
+                    property_type = property_spec["property_type"]
+                    property_definition = property_spec["property_definition"]
+                    base_prompt = build_base_prompt(property_type, property_definition)
+                    messages = build_messages(base_prompt, [file_path], args.max_chars)
+                    data = {
+                        "model": args.model,
+                        "messages": messages
+                    }
 
-            try:
-                response = requests.post(api_url, headers=headers, json=data)
-                response.raise_for_status()
-            except requests.exceptions.RequestException as error:
-                error_message = f"Request failed for file '{file_key}' and property '{property_type}': {error}"
-                print(error_message)
-                aggregated_results[file_key][property_type] = {"error": error_message}
-                continue
+                    try:
+                        response = requests.post(api_url, headers=headers, json=data)
+                        response.raise_for_status()
+                    except requests.exceptions.RequestException as error:
+                        error_message = f"Request failed for file '{file_key}' and property '{property_type}': {error}"
+                        tqdm.write(error_message)
+                        aggregated_results[file_key][property_type] = {"error": error_message}
+                        continue
 
-            assistant_content = extract_assistant_content(response.text)
-            print(f"[{file_key}] [{property_type}]")
-            print(assistant_content)
-            single_response_content = assistant_content
-            aggregated_results[file_key][property_type] = parse_assistant_json_or_text(assistant_content)
+                    assistant_content = extract_assistant_content(response.text)
+                    single_response_content = assistant_content
+                    aggregated_results[file_key][property_type] = parse_assistant_json_or_text(assistant_content)
 
     should_aggregate_output = len(input_files) > 1 or args.properties_file is not None or len(properties) > 1
     if should_aggregate_output:
