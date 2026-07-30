@@ -7,7 +7,8 @@ from typing import Any, Dict, List, Optional
 
 from utils import save_data
 
-api_url = "https://seas.projects.unibz.it/llm-relay/v1/chat/completions"
+# api_url = "https://seas.projects.unibz.it/llm-relay/v1/chat/completions"
+api_url = "http://10.12.202.52:8080/v1/chat/completions"
 
 
 def load_token(token_file: str = "token.txt") -> str:
@@ -127,11 +128,33 @@ def extract_assistant_content(response_text: str) -> str:
         return response_text
 
 
-def parse_assistant_json_or_text(assistant_content: str) -> Any:
+def validate_assistant_json_response(assistant_content: str) -> Dict[str, Any]:
     try:
-        return json.loads(assistant_content)
-    except json.JSONDecodeError:
-        return assistant_content
+        parsed = json.loads(assistant_content)
+    except json.JSONDecodeError as error:
+        return {
+            "is_valid": False,
+            "error": f"Invalid JSON response: {error}",
+            "raw_response": assistant_content
+        }
+
+    if not isinstance(parsed, dict):
+        return {
+            "is_valid": False,
+            "error": "Invalid JSON response: top-level JSON must be an object",
+            "raw_response": assistant_content
+        }
+
+    return {"is_valid": True, "parsed_json": parsed}
+
+
+def parse_bool_arg(value: str) -> bool:
+    normalized = value.strip().lower()
+    if normalized in {"true", "1", "yes", "y", "on"}:
+        return True
+    if normalized in {"false", "0", "no", "n", "off"}:
+        return False
+    raise argparse.ArgumentTypeError("Expected a boolean value: true/false")
 
 
 def build_base_prompt(property_type: str, property_definition: str) -> str:
@@ -177,7 +200,8 @@ def main():
     parser.add_argument('--max-chars', type=int, default=None, help='Optional max chars to include from each file; omit to include entire file')
     parser.add_argument('--token-file', default='token.txt', help='Path to a file containing the API token')
     parser.add_argument('--output-file', default=None, help='File to save LLM response into')
-    parser.add_argument('--model', default='qwen/qwen3-next-80b', help='Model to use for the request', choices=['qwen/qwen3-next-80b', 'qwen/qwen3.5-9b', 'gemma-3-4b-it', 'qwen3-1.7b'])
+    parser.add_argument('--model', default='qwen/qwen3-next-80b', help='Model to use for the request', choices=['qwen/qwen3-next-80b', 'qwen/qwen3.5-9b', 'gemma-3-4b-it', 'qwen3-1.7b', 'qwen/qwen3.6-35b-a3b', 'google/gemma-4-12b', 'google/gemma-4-31b'])
+    parser.add_argument('--check-json', type=parse_bool_arg, default=True, help='Enable/disable JSON integrity checks for LLM responses (default: true). Example: --check-json false')
     args = parser.parse_args()
     try:
         from tqdm import tqdm
@@ -215,6 +239,7 @@ def main():
 
     aggregated_results: Dict[str, Any] = {}
     single_response_content: Optional[str] = None
+    invalid_json_found = False
 
     with tqdm(input_files, desc="Papers", unit="paper") as papers_bar:
         for file_path in papers_bar:
@@ -250,9 +275,30 @@ def main():
 
                     assistant_content = extract_assistant_content(response.text)
                     single_response_content = assistant_content
-                    aggregated_results[file_key][property_type] = parse_assistant_json_or_text(assistant_content)
+                    if args.check_json:
+                        validation_result = validate_assistant_json_response(assistant_content)
+                        if not validation_result["is_valid"]:
+                            invalid_json_found = True
+                            tqdm.write(
+                                f"Invalid JSON for file '{file_key}' and property '{property_type}': "
+                                f"{validation_result['error']}"
+                            )
+                            aggregated_results[file_key][property_type] = {
+                                "error": validation_result["error"],
+                                "raw_response": validation_result["raw_response"]
+                            }
+                            continue
 
-    should_aggregate_output = len(input_files) > 1 or args.properties_file is not None or len(properties) > 1
+                        aggregated_results[file_key][property_type] = validation_result["parsed_json"]
+                    else:
+                        aggregated_results[file_key][property_type] = assistant_content
+
+    should_aggregate_output = (
+        len(input_files) > 1 or
+        args.properties_file is not None or
+        len(properties) > 1 or
+        invalid_json_found
+    )
     if should_aggregate_output:
         save_data(output_file, json.dumps(aggregated_results, ensure_ascii=False, indent=2))
     elif single_response_content is not None:
