@@ -2,6 +2,9 @@ __pycache__/
 
 .ipynb_checkpoints
 
+testDatasets/.venv
+testDatasets/megavul.json
+
 token.txt
 tests/
 papertxts/
