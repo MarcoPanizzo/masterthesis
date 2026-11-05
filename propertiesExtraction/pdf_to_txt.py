@@ -3,8 +3,8 @@
 Convert every PDF in the current folder into a matching TXT file.
 
 Usage:
-    python3 pdf_to_txt.py
-    python3 pdf_to_txt.py --overwrite
+    python3 propertiesExtraction/pdf_to_txt.py
+    python3 propertiesExtraction/pdf_to_txt.py --overwrite
 """
 
 from __future__ import annotations

@@ -1,4 +1,0 @@
-{
-  "Artifact type": "An artifact in these datasets is any digital byproduct generated during the software development lifecycle, specifically encompassing functions, files, code snippets, commit hashes, commit messages(forse), patches, prompts(forse), SATD comments",
-  "Granularity": "The level of detail at which data is measured, structured or analyzed within a dataset. It dictates whether information is tracked at a macro-level, such as entire repositories, files, or individual code commits, or isolated into precise micro-components like functions, statements, or specific lines of code."
-}
