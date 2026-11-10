@@ -4,8 +4,9 @@ __pycache__/
 
 testDatasets/.venv
 testDatasets/megavul.json
-testDatasets/megavul_csv_exports/*
-testDatasets/megavul_csv_exports
+testDatasets/megavul_c.json
+testDatasets/megavul_csv_exports/
+testDatasets/megavul_c_csv_exports/
 
 propertiesExtraction/token.txt
 tests/
