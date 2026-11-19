@@ -1,12 +1,16 @@
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 .ipynb_checkpoints
 
-testDatasets/.venv
+.venv
 testDatasets/megavul.json
 testDatasets/megavul_c.json
 testDatasets/megavul_csv_exports/
 testDatasets/megavul_c_csv_exports/
+testDatasets/output/
 
 propertiesExtraction/token.txt
 tests/
