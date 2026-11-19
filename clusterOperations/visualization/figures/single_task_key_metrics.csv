@@ -1,0 +1,13 @@
+run_name,model,dataset,task,binary_detection.precision,binary_detection.recall,binary_detection.f1,binary_detection.pr_auc,binary_detection.roc_auc,score_regression.overall.mae_cvss_0_10,score_regression.vulnerable_only.mae_cvss_0_10,severity_classification.accuracy,severity_classification.macro_f1,severity_classification.mcc
+codebert_c_cpp_single_score,CodeBERT,C/C++,single_score,,,,,,0.323061,6.766207,,,
+codebert_c_cpp_single_severity,CodeBERT,C/C++,single_severity,,,,,,,,0.954345,0.221253,0.114609
+codebert_c_cpp_single_vul,CodeBERT,C/C++,single_vul,0.108636,0.366245,0.167568,0.105107,0.719157,,,,,
+codebert_java_single_score,CodeBERT,Java,single_score,,,,,,0.335182,6.247108,,,
+codebert_java_single_severity,CodeBERT,Java,single_severity,,,,,,,,0.946941,0.231537,0.079485
+codebert_java_single_vul,CodeBERT,Java,single_vul,0.164444,0.41573,0.235669,0.150341,0.79235,,,,,
+roberta_c_cpp_single_score,RoBERTa,C/C++,single_score,,,,,,0.333642,6.830045,,,
+roberta_c_cpp_single_severity,RoBERTa,C/C++,single_severity,,,,,,,,0.963194,0.207552,0.061438
+roberta_c_cpp_single_vul,RoBERTa,C/C++,single_vul,0.034155,1.0,0.066054,0.059421,0.604656,,,,,
+roberta_java_single_score,RoBERTa,Java,single_score,,,,,,0.337178,6.251701,,,
+roberta_java_single_severity,RoBERTa,Java,single_severity,,,,,,,,0.945845,0.216887,0.075716
+roberta_java_single_vul,RoBERTa,Java,single_vul,0.120669,0.567416,0.199015,0.14669,0.761189,,,,,

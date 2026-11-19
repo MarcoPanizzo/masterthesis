@@ -1,0 +1,9 @@
+model,balance,macro_precision,macro_recall,macro_f1,accuracy,dataset,pipeline,configuration,experiment
+CodeBERT,Balanced,0.215237,0.139894,0.147026,0.408582,Combined/legacy,Beyond Balance,CodeBERT – Balanced,
+CodeBERT,Unbalanced,0.188367,0.2,0.194009,0.941836,Combined/legacy,Beyond Balance,CodeBERT – Unbalanced,
+RoBERTa,Balanced,0.197329,0.033662,0.057514,0.158522,Combined/legacy,Beyond Balance,RoBERTa – Balanced,
+RoBERTa,Unbalanced,0.188367,0.2,0.194009,0.941836,Combined/legacy,Beyond Balance,RoBERTa – Unbalanced,
+CodeBERT,,0.240223,0.228022,0.221253,0.954345,C/C++,Single-task,CodeBERT – C/C++,CodeBERT – C/C++
+CodeBERT,,0.24147,0.227205,0.231537,0.946941,Java,Single-task,CodeBERT – Java,CodeBERT – Java
+RoBERTa,,0.214716,0.206974,0.207552,0.963194,C/C++,Single-task,RoBERTa – C/C++,RoBERTa – C/C++
+RoBERTa,,0.227963,0.214355,0.216887,0.945845,Java,Single-task,RoBERTa – Java,RoBERTa – Java

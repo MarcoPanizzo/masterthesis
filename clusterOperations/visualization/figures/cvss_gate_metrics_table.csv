@@ -1,0 +1,5 @@
+run,cvss_mae,cvss_rmse,gate_precision,gate_recall,gate_f1,true_high_critical,predicted_blocks
+CodeBERT C/C++,1.71,2.04,0.0,0.0,0.0,752,0
+CodeBERT Java,1.591,1.953,0.0,0.0,0.0,81,0
+RoBERTa C/C++,1.533,1.818,0.0,0.0,0.0,752,0
+RoBERTa Java,1.572,1.883,0.222,0.025,0.044,81,9

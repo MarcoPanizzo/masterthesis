@@ -1,0 +1,96 @@
+Loading cuda/12.6.2-gcc-12.1.0
+  Loading requirement: glibc/2.35-gcc-12.1.0-dy7ykur
+    gcc-runtime/12.1.0-gcc-12.1.0-pya7slv libiconv/1.17-gcc-12.1.0-e5eeflo
+    xz/5.4.6-gcc-12.1.0-4mqfw2o zlib-ng/2.2.1-gcc-12.1.0-j63pxpg
+    libxml2/2.13.4-gcc-12.1.0-sp3zrof
+PyTorch: 2.7.1+cu126 GPU: Tesla V100-PCIE-32GB required: sm_70 wheel: ['sm_50', 'sm_60', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+TASK_ID=9 MODEL=roberta-base LANGUAGE=java TASK=single_vul OUTPUT=/data/projects/secriskllm/megavul_training/results_single_task/roberta_java_single_vul
+{
+  "task": "single_vul",
+  "data_dir": "/data/projects/secriskllm/megavul_training/data/java",
+  "model_name": "roberta-base",
+  "output_dir": "/data/projects/secriskllm/megavul_training/results_single_task/roberta_java_single_vul",
+  "epochs": 5,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "score_loss_weight": 1.0,
+  "seed": 42,
+  "num_workers": 4,
+  "max_grad_norm": 1.0,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "train_examples": 31037,
+  "val_examples": 7206,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "pos_weight": 4.056615644067051
+}
+{
+  "epoch": 1,
+  "train_loss": 0.560011007990112,
+  "f1_at_0.5": 0.0,
+  "precision_at_0.5": 0.0,
+  "recall_at_0.5": 0.0,
+  "pr_auc": 0.16698705138621445
+}
+{
+  "epoch": 2,
+  "train_loss": 0.49264295905751665,
+  "f1_at_0.5": 0.12742382271468145,
+  "precision_at_0.5": 0.23711340206185566,
+  "recall_at_0.5": 0.08712121212121213,
+  "pr_auc": 0.14341278198090016
+}
+{
+  "epoch": 3,
+  "train_loss": 0.4404438421475826,
+  "f1_at_0.5": 0.17391304347826086,
+  "precision_at_0.5": 0.20408163265306123,
+  "recall_at_0.5": 0.15151515151515152,
+  "pr_auc": 0.14624358926354786
+}
+{
+  "epoch": 4,
+  "train_loss": 0.3883728087486066,
+  "f1_at_0.5": 0.15121951219512195,
+  "precision_at_0.5": 0.21232876712328766,
+  "recall_at_0.5": 0.11742424242424243,
+  "pr_auc": 0.13792705305749015
+}
+{
+  "epoch": 5,
+  "train_loss": 0.34151817652752103,
+  "f1_at_0.5": 0.16926503340757237,
+  "precision_at_0.5": 0.20540540540540542,
+  "recall_at_0.5": 0.14393939393939395,
+  "pr_auc": 0.13555291192164753
+}
+Training complete; best validation f1_at_0.5=0.173913
+{
+  "task": "single_vul",
+  "test_examples": 4561,
+  "calibration": {
+    "task": "single_vul",
+    "vulnerability_threshold": 0.13,
+    "validation_f1": 0.21439509954058192,
+    "threshold_search": {
+      "minimum": 0.1,
+      "maximum": 0.9,
+      "step": 0.01
+    }
+  },
+  "binary_detection": {
+    "threshold": 0.13,
+    "f1": 0.19901477832512315,
+    "precision": 0.12066905615292713,
+    "recall": 0.5674157303370787,
+    "pr_auc": 0.14668993136445635,
+    "roc_auc": 0.7611885297382379,
+    "confusion_matrix": {
+      "TP": 101,
+      "FP": 736,
+      "TN": 3647,
+      "FN": 77
+    }
+  }
+}

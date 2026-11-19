@@ -1,0 +1,41 @@
+{
+  "test_examples": 4561,
+  "calibration": {
+    "vulnerability_threshold": 0.21,
+    "validation_f1": 0.23094688221709006,
+    "threshold_search": {
+      "minimum": 0.1,
+      "maximum": 0.9,
+      "step": 0.01
+    }
+  },
+  "binary_detection": {
+    "threshold": 0.21,
+    "f1": 0.21353383458646616,
+    "precision": 0.1457905544147844,
+    "recall": 0.398876404494382,
+    "pr_auc": 0.14452262473897987,
+    "roc_auc": 0.778799985644228,
+    "confusion_matrix": {
+      "TP": 71,
+      "FP": 416,
+      "TN": 3967,
+      "FN": 107
+    }
+  },
+  "cvss_triage": {
+    "n": 178,
+    "mae_normalized": 0.15717476606369019,
+    "rmse_normalized": 0.18828071538762214,
+    "mae_cvss_0_10": 1.5717476606369019,
+    "rmse_cvss_0_10": 1.8828071538762214
+  },
+  "cicd_gate": {
+    "threshold_score": 0.7,
+    "precision": 0.2222222222222222,
+    "recall": 0.024691358024691357,
+    "f1": 0.044444444444444446,
+    "ground_truth_high_critical": 81,
+    "predicted_blocks": 9
+  }
+}

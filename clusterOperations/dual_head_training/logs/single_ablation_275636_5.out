@@ -1,0 +1,167 @@
+Loading cuda/12.6.2-gcc-12.1.0
+  Loading requirement: glibc/2.35-gcc-12.1.0-dy7ykur
+    gcc-runtime/12.1.0-gcc-12.1.0-pya7slv libiconv/1.17-gcc-12.1.0-e5eeflo
+    xz/5.4.6-gcc-12.1.0-4mqfw2o zlib-ng/2.2.1-gcc-12.1.0-j63pxpg
+    libxml2/2.13.4-gcc-12.1.0-sp3zrof
+PyTorch: 2.7.1+cu126 GPU: Tesla V100-PCIE-32GB required: sm_70 wheel: ['sm_50', 'sm_60', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+TASK_ID=5 MODEL=microsoft/codebert-base LANGUAGE=java TASK=single_severity OUTPUT=/data/projects/secriskllm/megavul_training/results_single_task/codebert_java_single_severity
+{
+  "task": "single_severity",
+  "data_dir": "/data/projects/secriskllm/megavul_training/data/java",
+  "model_name": "microsoft/codebert-base",
+  "output_dir": "/data/projects/secriskllm/megavul_training/results_single_task/codebert_java_single_severity",
+  "epochs": 5,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "score_loss_weight": 1.0,
+  "seed": 42,
+  "num_workers": 4,
+  "max_grad_norm": 1.0,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "train_examples": 31037,
+  "val_examples": 7206,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "severity_class_counts": [
+    29259,
+    121,
+    1013,
+    495,
+    149
+  ],
+  "severity_class_weights": [
+    0.11461056023836136,
+    1.7822215557098389,
+    0.6159559488296509,
+    0.8811538815498352,
+    1.6060580015182495
+  ]
+}
+{
+  "epoch": 1,
+  "train_loss": 0.911435310903591,
+  "macro_f1": 0.21011973568566727,
+  "macro_precision": 0.20626205940549786,
+  "macro_recall": 0.21983627892190466
+}
+{
+  "epoch": 2,
+  "train_loss": 0.7648867976323692,
+  "macro_f1": 0.21450038748975633,
+  "macro_precision": 0.32136397066131306,
+  "macro_recall": 0.20949813585613666
+}
+{
+  "epoch": 3,
+  "train_loss": 0.6064768454655237,
+  "macro_f1": 0.2200322116750253,
+  "macro_precision": 0.2723915405988628,
+  "macro_recall": 0.2139765942439325
+}
+{
+  "epoch": 4,
+  "train_loss": 0.47005577084665984,
+  "macro_f1": 0.22763802070098765,
+  "macro_precision": 0.2735267052643687,
+  "macro_recall": 0.21805528708667027
+}
+{
+  "epoch": 5,
+  "train_loss": 0.3588220124084925,
+  "macro_f1": 0.22256750851963786,
+  "macro_precision": 0.26436976552133473,
+  "macro_recall": 0.21508318750860406
+}
+Training complete; best validation macro_f1=0.227638
+{
+  "task": "single_severity",
+  "test_examples": 4561,
+  "calibration": {
+    "task": "single_severity"
+  },
+  "severity_classification": {
+    "macro_f1": 0.23153670005614546,
+    "weighted_f1": 0.9377436841060519,
+    "macro_precision": 0.24147049262542222,
+    "macro_recall": 0.22720465434633813,
+    "accuracy": 0.9469414602060952,
+    "mcc": 0.07948453921389166,
+    "per_class": {
+      "None": {
+        "precision": 0.9640062597809077,
+        "recall": 0.9838010495094685,
+        "f1": 0.973803071364047,
+        "support": 4383
+      },
+      "Low": {
+        "precision": 0.09523809523809523,
+        "recall": 0.08,
+        "f1": 0.08695652173913043,
+        "support": 25
+      },
+      "Medium": {
+        "precision": 0.10810810810810811,
+        "recall": 0.05555555555555555,
+        "f1": 0.07339449541284404,
+        "support": 72
+      },
+      "High": {
+        "precision": 0.04,
+        "recall": 0.016666666666666666,
+        "f1": 0.023529411764705882,
+        "support": 60
+      },
+      "Critical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 21
+      }
+    },
+    "confusion_matrix": [
+      [
+        4312,
+        17,
+        31,
+        18,
+        5
+      ],
+      [
+        23,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        64,
+        2,
+        4,
+        2,
+        0
+      ],
+      [
+        57,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        17,
+        0,
+        0,
+        4,
+        0
+      ]
+    ],
+    "class_order": [
+      "None",
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ]
+  }
+}

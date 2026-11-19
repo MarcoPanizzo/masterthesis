@@ -1,0 +1,64 @@
+Loading cuda/12.6.2-gcc-12.1.0
+  Loading requirement: glibc/2.35-gcc-12.1.0-dy7ykur
+    gcc-runtime/12.1.0-gcc-12.1.0-pya7slv libiconv/1.17-gcc-12.1.0-e5eeflo
+    xz/5.4.6-gcc-12.1.0-4mqfw2o zlib-ng/2.2.1-gcc-12.1.0-j63pxpg
+    libxml2/2.13.4-gcc-12.1.0-sp3zrof
+PyTorch: 2.7.1+cu126 GPU: Tesla V100S-PCIE-32GB required: sm_70 wheel: ['sm_50', 'sm_60', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+TASK_ID=0 MODEL=microsoft/codebert-base LANGUAGE=c_cpp TASK=single_vul OUTPUT=/data/projects/secriskllm/megavul_training/results_single_task_smoke/codebert_c_cpp_single_vul
+{
+  "task": "single_vul",
+  "data_dir": "/data/projects/secriskllm/megavul_training/data/c_cpp",
+  "model_name": "microsoft/codebert-base",
+  "output_dir": "/data/projects/secriskllm/megavul_training/results_single_task_smoke/codebert_c_cpp_single_vul",
+  "epochs": 1,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "score_loss_weight": 1.0,
+  "seed": 42,
+  "num_workers": 4,
+  "max_grad_norm": 1.0,
+  "max_train_samples": 128,
+  "max_val_samples": 64,
+  "train_examples": 128,
+  "val_examples": 64,
+  "gpu": "Tesla V100S-PCIE-32GB",
+  "pos_weight": 3.872983346207417
+}
+{
+  "epoch": 1,
+  "train_loss": 0.7696786671876907,
+  "f1_at_0.5": 0.0,
+  "precision_at_0.5": 0.0,
+  "recall_at_0.5": 0.0,
+  "pr_auc": 0.11876327431442796
+}
+Training complete; best validation f1_at_0.5=0.000000
+{
+  "task": "single_vul",
+  "test_examples": 64,
+  "calibration": {
+    "task": "single_vul",
+    "vulnerability_threshold": 0.38,
+    "validation_f1": 0.23529411764705882,
+    "threshold_search": {
+      "minimum": 0.1,
+      "maximum": 0.9,
+      "step": 0.01
+    }
+  },
+  "binary_detection": {
+    "threshold": 0.38,
+    "f1": 0.06153846153846154,
+    "precision": 0.031746031746031744,
+    "recall": 1.0,
+    "pr_auc": 0.05793650793650794,
+    "roc_auc": 0.5564516129032258,
+    "confusion_matrix": {
+      "TP": 2,
+      "FP": 61,
+      "TN": 1,
+      "FN": 0
+    }
+  }
+}

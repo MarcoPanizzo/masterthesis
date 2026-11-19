@@ -1,0 +1,167 @@
+Loading cuda/12.6.2-gcc-12.1.0
+  Loading requirement: glibc/2.35-gcc-12.1.0-dy7ykur
+    gcc-runtime/12.1.0-gcc-12.1.0-pya7slv libiconv/1.17-gcc-12.1.0-e5eeflo
+    xz/5.4.6-gcc-12.1.0-4mqfw2o zlib-ng/2.2.1-gcc-12.1.0-j63pxpg
+    libxml2/2.13.4-gcc-12.1.0-sp3zrof
+PyTorch: 2.7.1+cu126 GPU: Tesla V100-PCIE-32GB required: sm_70 wheel: ['sm_50', 'sm_60', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+TASK_ID=11 MODEL=roberta-base LANGUAGE=java TASK=single_severity OUTPUT=/data/projects/secriskllm/megavul_training/results_single_task/roberta_java_single_severity
+{
+  "task": "single_severity",
+  "data_dir": "/data/projects/secriskllm/megavul_training/data/java",
+  "model_name": "roberta-base",
+  "output_dir": "/data/projects/secriskllm/megavul_training/results_single_task/roberta_java_single_severity",
+  "epochs": 5,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "score_loss_weight": 1.0,
+  "seed": 42,
+  "num_workers": 4,
+  "max_grad_norm": 1.0,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "train_examples": 31037,
+  "val_examples": 7206,
+  "gpu": "Tesla V100-PCIE-32GB",
+  "severity_class_counts": [
+    29259,
+    121,
+    1013,
+    495,
+    149
+  ],
+  "severity_class_weights": [
+    0.11461056023836136,
+    1.7822215557098389,
+    0.6159559488296509,
+    0.8811538815498352,
+    1.6060580015182495
+  ]
+}
+{
+  "epoch": 1,
+  "train_loss": 0.9568592649222035,
+  "macro_f1": 0.21195711119361843,
+  "macro_precision": 0.2092746909902039,
+  "macro_recall": 0.21493120336979307
+}
+{
+  "epoch": 2,
+  "train_loss": 0.8483791662130467,
+  "macro_f1": 0.21267312293177204,
+  "macro_precision": 0.31846191349638353,
+  "macro_recall": 0.20937887890231943
+}
+{
+  "epoch": 3,
+  "train_loss": 0.7599177593768565,
+  "macro_f1": 0.2270457315346818,
+  "macro_precision": 0.2579244536666273,
+  "macro_recall": 0.23181164696081397
+}
+{
+  "epoch": 4,
+  "train_loss": 0.659337765481515,
+  "macro_f1": 0.22542605349614792,
+  "macro_precision": 0.28512643786213615,
+  "macro_recall": 0.2162320167240741
+}
+{
+  "epoch": 5,
+  "train_loss": 0.5574709649341776,
+  "macro_f1": 0.23468658079818838,
+  "macro_precision": 0.2784382139804275,
+  "macro_recall": 0.2236573409800841
+}
+Training complete; best validation macro_f1=0.234687
+{
+  "task": "single_severity",
+  "test_examples": 4561,
+  "calibration": {
+    "task": "single_severity"
+  },
+  "severity_classification": {
+    "macro_f1": 0.216886574315788,
+    "weighted_f1": 0.9370760434356123,
+    "macro_precision": 0.22796340684693703,
+    "macro_recall": 0.21435546429386268,
+    "accuracy": 0.945845209383907,
+    "mcc": 0.07571593531341989,
+    "per_class": {
+      "None": {
+        "precision": 0.964189794091316,
+        "recall": 0.9828884325804244,
+        "f1": 0.9734493277595752,
+        "support": 4383
+      },
+      "Low": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 25
+      },
+      "Medium": {
+        "precision": 0.06451612903225806,
+        "recall": 0.05555555555555555,
+        "f1": 0.05970149253731343,
+        "support": 72
+      },
+      "High": {
+        "precision": 0.1111111111111111,
+        "recall": 0.03333333333333333,
+        "f1": 0.05128205128205128,
+        "support": 60
+      },
+      "Critical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 21
+      }
+    },
+    "confusion_matrix": [
+      [
+        4308,
+        8,
+        50,
+        15,
+        2
+      ],
+      [
+        24,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        64,
+        3,
+        4,
+        1,
+        0
+      ],
+      [
+        54,
+        0,
+        4,
+        2,
+        0
+      ],
+      [
+        18,
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "class_order": [
+      "None",
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ]
+  }
+}

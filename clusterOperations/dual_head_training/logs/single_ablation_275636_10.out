@@ -1,0 +1,75 @@
+Loading cuda/12.6.2-gcc-12.1.0
+  Loading requirement: glibc/2.35-gcc-12.1.0-dy7ykur
+    gcc-runtime/12.1.0-gcc-12.1.0-pya7slv libiconv/1.17-gcc-12.1.0-e5eeflo
+    xz/5.4.6-gcc-12.1.0-4mqfw2o zlib-ng/2.2.1-gcc-12.1.0-j63pxpg
+    libxml2/2.13.4-gcc-12.1.0-sp3zrof
+PyTorch: 2.7.1+cu126 GPU: Tesla V100-PCIE-32GB required: sm_70 wheel: ['sm_50', 'sm_60', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+TASK_ID=10 MODEL=roberta-base LANGUAGE=java TASK=single_score OUTPUT=/data/projects/secriskllm/megavul_training/results_single_task/roberta_java_single_score
+{
+  "task": "single_score",
+  "data_dir": "/data/projects/secriskllm/megavul_training/data/java",
+  "model_name": "roberta-base",
+  "output_dir": "/data/projects/secriskllm/megavul_training/results_single_task/roberta_java_single_score",
+  "epochs": 5,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "score_loss_weight": 1.0,
+  "seed": 42,
+  "num_workers": 4,
+  "max_grad_norm": 1.0,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "train_examples": 31037,
+  "val_examples": 7206,
+  "gpu": "Tesla V100-PCIE-32GB"
+}
+{
+  "epoch": 1,
+  "train_loss": 0.015564352404525727,
+  "mae": 0.03279358521103859
+}
+{
+  "epoch": 2,
+  "train_loss": 0.010282745722597422,
+  "mae": 0.04275749251246452
+}
+{
+  "epoch": 3,
+  "train_loss": 0.009789380968380935,
+  "mae": 0.045882269740104675
+}
+{
+  "epoch": 4,
+  "train_loss": 0.009287680691700986,
+  "mae": 0.035792071372270584
+}
+{
+  "epoch": 5,
+  "train_loss": 0.008637986004955049,
+  "mae": 0.036456748843193054
+}
+Training complete; best validation mae=0.032794
+{
+  "task": "single_score",
+  "test_examples": 4561,
+  "calibration": {
+    "task": "single_score"
+  },
+  "score_regression": {
+    "overall": {
+      "n": 4561,
+      "mae_normalized": 0.03371783718466759,
+      "rmse_normalized": 0.1301183787199455,
+      "mae_cvss_0_10": 0.3371783718466759,
+      "rmse_cvss_0_10": 1.301183787199455
+    },
+    "vulnerable_only": {
+      "n": 178,
+      "mae_normalized": 0.6251700520515442,
+      "rmse_normalized": 0.6531205035698265,
+      "mae_cvss_0_10": 6.251700520515442,
+      "rmse_cvss_0_10": 6.531205035698266
+    }
+  }
+}

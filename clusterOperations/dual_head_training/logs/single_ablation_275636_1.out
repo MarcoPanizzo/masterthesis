@@ -1,0 +1,75 @@
+Loading cuda/12.6.2-gcc-12.1.0
+  Loading requirement: glibc/2.35-gcc-12.1.0-dy7ykur
+    gcc-runtime/12.1.0-gcc-12.1.0-pya7slv libiconv/1.17-gcc-12.1.0-e5eeflo
+    xz/5.4.6-gcc-12.1.0-4mqfw2o zlib-ng/2.2.1-gcc-12.1.0-j63pxpg
+    libxml2/2.13.4-gcc-12.1.0-sp3zrof
+PyTorch: 2.7.1+cu126 GPU: Tesla V100-PCIE-32GB required: sm_70 wheel: ['sm_50', 'sm_60', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+TASK_ID=1 MODEL=microsoft/codebert-base LANGUAGE=c_cpp TASK=single_score OUTPUT=/data/projects/secriskllm/megavul_training/results_single_task/codebert_c_cpp_single_score
+{
+  "task": "single_score",
+  "data_dir": "/data/projects/secriskllm/megavul_training/data/c_cpp",
+  "model_name": "microsoft/codebert-base",
+  "output_dir": "/data/projects/secriskllm/megavul_training/results_single_task/codebert_c_cpp_single_score",
+  "epochs": 5,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "score_loss_weight": 1.0,
+  "seed": 42,
+  "num_workers": 4,
+  "max_grad_norm": 1.0,
+  "max_train_samples": null,
+  "max_val_samples": null,
+  "train_examples": 226667,
+  "val_examples": 27277,
+  "gpu": "Tesla V100-PCIE-32GB"
+}
+{
+  "epoch": 1,
+  "train_loss": 0.009033193040284973,
+  "mae": 0.03904377669095993
+}
+{
+  "epoch": 2,
+  "train_loss": 0.007024777075421729,
+  "mae": 0.04172363132238388
+}
+{
+  "epoch": 3,
+  "train_loss": 0.006754457391202472,
+  "mae": 0.0339273177087307
+}
+{
+  "epoch": 4,
+  "train_loss": 0.006390523309631893,
+  "mae": 0.035032451152801514
+}
+{
+  "epoch": 5,
+  "train_loss": 0.005968647565854896,
+  "mae": 0.035171881318092346
+}
+Training complete; best validation mae=0.033927
+{
+  "task": "single_score",
+  "test_examples": 34695,
+  "calibration": {
+    "task": "single_score"
+  },
+  "score_regression": {
+    "overall": {
+      "n": 34695,
+      "mae_normalized": 0.03230614960193634,
+      "rmse_normalized": 0.12987515419775553,
+      "mae_cvss_0_10": 0.3230614960193634,
+      "rmse_cvss_0_10": 1.2987515419775553
+    },
+    "vulnerable_only": {
+      "n": 1185,
+      "mae_normalized": 0.6766207218170166,
+      "rmse_normalized": 0.693849159577343,
+      "mae_cvss_0_10": 6.766207218170166,
+      "rmse_cvss_0_10": 6.9384915957734306
+    }
+  }
+}

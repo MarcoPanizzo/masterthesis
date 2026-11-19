@@ -1,0 +1,9 @@
+experiment,macro_precision,macro_recall,macro_f1,accuracy,pipeline
+Beyond Balance Balanced – CodeBERT,0.592251,0.78955,0.604628,0.810012,Beyond Balance
+Beyond Balance Unbalanced – CodeBERT,0.470918,0.5,0.485023,0.941836,Beyond Balance
+Beyond Balance Balanced – RoBERTa,0.544235,0.691629,0.481748,0.640048,Beyond Balance
+Beyond Balance Unbalanced – RoBERTa,0.470918,0.5,0.485023,0.941836,Beyond Balance
+CodeBERT C/C++,0.587549,0.608871,0.596747,0.94028,Dual-head
+CodeBERT Java,0.573537,0.676094,0.595128,0.895418,Dual-head
+RoBERTa C/C++,0.017077,0.5,0.033027,0.034155,Dual-head
+RoBERTa Java,0.559763,0.651982,0.575846,0.885332,Dual-head
