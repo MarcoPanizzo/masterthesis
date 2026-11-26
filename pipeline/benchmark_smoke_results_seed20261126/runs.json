@@ -1,0 +1,482 @@
+[
+  {
+    "action": null,
+    "assigned_tier": null,
+    "base_sha": "294b782b57ca9389294e6596b6013816e9aa84cd",
+    "binary_model_load_ms": 2740.104,
+    "block": 0,
+    "command": [
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-00-binary_coarse.rss",
+      "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/.venv/bin/vulnscan",
+      "--repo",
+      "/tmp/vulnscan-benchmark-hipro32u/repositories/sample-1866",
+      "--config",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-00-binary_coarse.yml",
+      "--base",
+      "294b782b57ca9389294e6596b6013816e9aa84cd",
+      "--head",
+      "8695534c60faae892ea881dddadd2cf8784e4dca",
+      "--report",
+      "pipeline/benchmark_smoke_results/reports/sample-00-binary_coarse.json",
+      "--no-notify"
+    ],
+    "commit_id": "1120bc7e511710b1b774adf29ba47106292365e7",
+    "diff_ms": 2.412,
+    "extraction_ms": 1.06,
+    "findings": 0,
+    "ground_truth": 0,
+    "head_sha": "8695534c60faae892ea881dddadd2cf8784e4dca",
+    "methods_scanned": 1,
+    "mode": "binary_coarse",
+    "mode_order": 1,
+    "notify": 0,
+    "observe": 0,
+    "peak_rss_kb": 1088728,
+    "probability": null,
+    "process_exit_code": 0,
+    "process_wall_ms": 3846.286,
+    "report": {
+      "errors": [],
+      "exit_code": 0,
+      "findings": [],
+      "partial_scan": false,
+      "run_metadata": {
+        "base_sha": "294b782b57ca9389294e6596b6013816e9aa84cd",
+        "commit_sha": "8695534c60faae892ea881dddadd2cf8784e4dca",
+        "config": {
+          "enabled": true,
+          "fail_mode": "closed",
+          "languages": {
+            "java": {
+              "binary_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+                "threshold": 0.47
+              },
+              "enabled": true,
+              "severity_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+                "enabled": true,
+                "granularity": "coarse"
+              }
+            }
+          },
+          "limits": {
+            "batch_size": 1,
+            "max_methods_per_mr": 1
+          },
+          "notifications": {
+            "create_issue": false,
+            "issue_labels": [],
+            "mr_comment": false,
+            "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+          },
+          "policy": {
+            "binary_only_action": "notify",
+            "severity_actions": {
+              "high_critical": "notify",
+              "low_medium": "observe"
+            }
+          },
+          "schema_version": "1.0"
+        },
+        "head_sha": "8695534c60faae892ea881dddadd2cf8784e4dca",
+        "merge_request_iid": null
+      },
+      "schema_version": "1.0",
+      "summary_counts": {
+        "block": 0,
+        "findings": 0,
+        "methods_scanned": 1,
+        "notify": 0,
+        "observe": 0
+      },
+      "timing_breakdown_ms": {
+        "binary_model_load": 2740.104,
+        "diff": 2.412,
+        "extraction": 1.06,
+        "stage1": 57.214,
+        "total": 2802.405
+      }
+    },
+    "report_errors": "[]",
+    "report_exit_code": 0,
+    "row_index": 1866,
+    "sample_index": 0,
+    "scanner_total_ms": 2802.405,
+    "severity_model_load_ms": null,
+    "stage1_ms": 57.214,
+    "stage2_ms": null,
+    "stderr": "",
+    "stdout": "",
+    "token_count": null,
+    "truncated": null,
+    "valid": true,
+    "validation_errors": ""
+  },
+  {
+    "action": null,
+    "assigned_tier": null,
+    "base_sha": "294b782b57ca9389294e6596b6013816e9aa84cd",
+    "binary_model_load_ms": 2696.524,
+    "block": 0,
+    "command": [
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-00-binary_only.rss",
+      "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/.venv/bin/vulnscan",
+      "--repo",
+      "/tmp/vulnscan-benchmark-hipro32u/repositories/sample-1866",
+      "--config",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-00-binary_only.yml",
+      "--base",
+      "294b782b57ca9389294e6596b6013816e9aa84cd",
+      "--head",
+      "8695534c60faae892ea881dddadd2cf8784e4dca",
+      "--report",
+      "pipeline/benchmark_smoke_results/reports/sample-00-binary_only.json",
+      "--no-notify"
+    ],
+    "commit_id": "1120bc7e511710b1b774adf29ba47106292365e7",
+    "diff_ms": 2.306,
+    "extraction_ms": 1.252,
+    "findings": 0,
+    "ground_truth": 0,
+    "head_sha": "8695534c60faae892ea881dddadd2cf8784e4dca",
+    "methods_scanned": 1,
+    "mode": "binary_only",
+    "mode_order": 2,
+    "notify": 0,
+    "observe": 0,
+    "peak_rss_kb": 1088644,
+    "probability": null,
+    "process_exit_code": 0,
+    "process_wall_ms": 3757.734,
+    "report": {
+      "errors": [],
+      "exit_code": 0,
+      "findings": [],
+      "partial_scan": false,
+      "run_metadata": {
+        "base_sha": "294b782b57ca9389294e6596b6013816e9aa84cd",
+        "commit_sha": "8695534c60faae892ea881dddadd2cf8784e4dca",
+        "config": {
+          "enabled": true,
+          "fail_mode": "closed",
+          "languages": {
+            "java": {
+              "binary_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+                "threshold": 0.47
+              },
+              "enabled": true,
+              "severity_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+                "enabled": false,
+                "granularity": "coarse"
+              }
+            }
+          },
+          "limits": {
+            "batch_size": 1,
+            "max_methods_per_mr": 1
+          },
+          "notifications": {
+            "create_issue": false,
+            "issue_labels": [],
+            "mr_comment": false,
+            "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+          },
+          "policy": {
+            "binary_only_action": "notify",
+            "severity_actions": {
+              "high_critical": "notify",
+              "low_medium": "observe"
+            }
+          },
+          "schema_version": "1.0"
+        },
+        "head_sha": "8695534c60faae892ea881dddadd2cf8784e4dca",
+        "merge_request_iid": null
+      },
+      "schema_version": "1.0",
+      "summary_counts": {
+        "block": 0,
+        "findings": 0,
+        "methods_scanned": 1,
+        "notify": 0,
+        "observe": 0
+      },
+      "timing_breakdown_ms": {
+        "binary_model_load": 2696.524,
+        "diff": 2.306,
+        "extraction": 1.252,
+        "stage1": 43.224,
+        "total": 2745.051
+      }
+    },
+    "report_errors": "[]",
+    "report_exit_code": 0,
+    "row_index": 1866,
+    "sample_index": 0,
+    "scanner_total_ms": 2745.051,
+    "severity_model_load_ms": null,
+    "stage1_ms": 43.224,
+    "stage2_ms": null,
+    "stderr": "",
+    "stdout": "",
+    "token_count": null,
+    "truncated": null,
+    "valid": true,
+    "validation_errors": ""
+  },
+  {
+    "action": null,
+    "assigned_tier": null,
+    "base_sha": "a978bee0178461dfbdf108a964f56286d8e0f3bf",
+    "binary_model_load_ms": 2757.764,
+    "block": 0,
+    "command": [
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-01-binary_only.rss",
+      "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/.venv/bin/vulnscan",
+      "--repo",
+      "/tmp/vulnscan-benchmark-hipro32u/repositories/sample-0",
+      "--config",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-01-binary_only.yml",
+      "--base",
+      "a978bee0178461dfbdf108a964f56286d8e0f3bf",
+      "--head",
+      "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+      "--report",
+      "pipeline/benchmark_smoke_results/reports/sample-01-binary_only.json",
+      "--no-notify"
+    ],
+    "commit_id": "23d156ed1bed6d2c2b325f0be540d0afca510c49",
+    "diff_ms": 2.523,
+    "extraction_ms": 1.949,
+    "findings": 0,
+    "ground_truth": 1,
+    "head_sha": "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+    "methods_scanned": 1,
+    "mode": "binary_only",
+    "mode_order": 1,
+    "notify": 0,
+    "observe": 0,
+    "peak_rss_kb": 1133132,
+    "probability": null,
+    "process_exit_code": 0,
+    "process_wall_ms": 4005.167,
+    "report": {
+      "errors": [],
+      "exit_code": 0,
+      "findings": [],
+      "partial_scan": false,
+      "run_metadata": {
+        "base_sha": "a978bee0178461dfbdf108a964f56286d8e0f3bf",
+        "commit_sha": "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+        "config": {
+          "enabled": true,
+          "fail_mode": "closed",
+          "languages": {
+            "java": {
+              "binary_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+                "threshold": 0.47
+              },
+              "enabled": true,
+              "severity_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+                "enabled": false,
+                "granularity": "coarse"
+              }
+            }
+          },
+          "limits": {
+            "batch_size": 1,
+            "max_methods_per_mr": 1
+          },
+          "notifications": {
+            "create_issue": false,
+            "issue_labels": [],
+            "mr_comment": false,
+            "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+          },
+          "policy": {
+            "binary_only_action": "notify",
+            "severity_actions": {
+              "high_critical": "notify",
+              "low_medium": "observe"
+            }
+          },
+          "schema_version": "1.0"
+        },
+        "head_sha": "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+        "merge_request_iid": null
+      },
+      "schema_version": "1.0",
+      "summary_counts": {
+        "block": 0,
+        "findings": 0,
+        "methods_scanned": 1,
+        "notify": 0,
+        "observe": 0
+      },
+      "timing_breakdown_ms": {
+        "binary_model_load": 2757.764,
+        "diff": 2.523,
+        "extraction": 1.949,
+        "stage1": 197.745,
+        "total": 2961.666
+      }
+    },
+    "report_errors": "[]",
+    "report_exit_code": 0,
+    "row_index": 0,
+    "sample_index": 1,
+    "scanner_total_ms": 2961.666,
+    "severity_model_load_ms": null,
+    "stage1_ms": 197.745,
+    "stage2_ms": null,
+    "stderr": "",
+    "stdout": "",
+    "token_count": null,
+    "truncated": null,
+    "valid": true,
+    "validation_errors": ""
+  },
+  {
+    "action": null,
+    "assigned_tier": null,
+    "base_sha": "a978bee0178461dfbdf108a964f56286d8e0f3bf",
+    "binary_model_load_ms": 2736.856,
+    "block": 0,
+    "command": [
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-01-binary_coarse.rss",
+      "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/.venv/bin/vulnscan",
+      "--repo",
+      "/tmp/vulnscan-benchmark-hipro32u/repositories/sample-0",
+      "--config",
+      "/tmp/vulnscan-benchmark-hipro32u/sample-01-binary_coarse.yml",
+      "--base",
+      "a978bee0178461dfbdf108a964f56286d8e0f3bf",
+      "--head",
+      "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+      "--report",
+      "pipeline/benchmark_smoke_results/reports/sample-01-binary_coarse.json",
+      "--no-notify"
+    ],
+    "commit_id": "23d156ed1bed6d2c2b325f0be540d0afca510c49",
+    "diff_ms": 2.387,
+    "extraction_ms": 1.65,
+    "findings": 0,
+    "ground_truth": 1,
+    "head_sha": "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+    "methods_scanned": 1,
+    "mode": "binary_coarse",
+    "mode_order": 2,
+    "notify": 0,
+    "observe": 0,
+    "peak_rss_kb": 1117176,
+    "probability": null,
+    "process_exit_code": 0,
+    "process_wall_ms": 3929.067,
+    "report": {
+      "errors": [],
+      "exit_code": 0,
+      "findings": [],
+      "partial_scan": false,
+      "run_metadata": {
+        "base_sha": "a978bee0178461dfbdf108a964f56286d8e0f3bf",
+        "commit_sha": "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+        "config": {
+          "enabled": true,
+          "fail_mode": "closed",
+          "languages": {
+            "java": {
+              "binary_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+                "threshold": 0.47
+              },
+              "enabled": true,
+              "severity_model": {
+                "adapter": "codebert_custom_head",
+                "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+                "enabled": true,
+                "granularity": "coarse"
+              }
+            }
+          },
+          "limits": {
+            "batch_size": 1,
+            "max_methods_per_mr": 1
+          },
+          "notifications": {
+            "create_issue": false,
+            "issue_labels": [],
+            "mr_comment": false,
+            "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+          },
+          "policy": {
+            "binary_only_action": "notify",
+            "severity_actions": {
+              "high_critical": "notify",
+              "low_medium": "observe"
+            }
+          },
+          "schema_version": "1.0"
+        },
+        "head_sha": "02c5e5e3f6e0e29794a6bcc220ad30fdefe321de",
+        "merge_request_iid": null
+      },
+      "schema_version": "1.0",
+      "summary_counts": {
+        "block": 0,
+        "findings": 0,
+        "methods_scanned": 1,
+        "notify": 0,
+        "observe": 0
+      },
+      "timing_breakdown_ms": {
+        "binary_model_load": 2736.856,
+        "diff": 2.387,
+        "extraction": 1.65,
+        "stage1": 175.361,
+        "total": 2917.934
+      }
+    },
+    "report_errors": "[]",
+    "report_exit_code": 0,
+    "row_index": 0,
+    "sample_index": 1,
+    "scanner_total_ms": 2917.934,
+    "severity_model_load_ms": null,
+    "stage1_ms": 175.361,
+    "stage2_ms": null,
+    "stderr": "",
+    "stdout": "",
+    "token_count": null,
+    "truncated": null,
+    "valid": true,
+    "validation_errors": ""
+  }
+]

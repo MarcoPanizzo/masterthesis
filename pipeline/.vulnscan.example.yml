@@ -1,0 +1,33 @@
+schema_version: "1.0"
+enabled: true
+fail_mode: "open"
+
+limits:
+  max_methods_per_mr: 100
+  batch_size: 8
+
+languages:
+  java:
+    enabled: true
+    binary_model:
+      adapter: "codebert_custom_head"
+      checkpoint: "/models/java/codebert_binary/best_model"
+      threshold: 0.47
+    severity_model:
+      enabled: true
+      adapter: "codebert_custom_head"
+      checkpoint: "/models/java/codebert_severity/best_model"
+      granularity: "coarse"
+
+policy:
+  binary_only_action: "notify"
+  severity_actions:
+    low_medium: "observe"
+    high_critical: "notify"
+
+notifications:
+  mr_comment: true
+  create_issue: false
+  issue_labels: ["security", "ml-scan", "experimental"]
+  webhook_url_env: "VULNSCAN_WEBHOOK_URL"
+

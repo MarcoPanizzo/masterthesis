@@ -1,0 +1,118 @@
+{
+  "errors": [],
+  "exit_code": 0,
+  "findings": [
+    {
+      "assigned_tier": null,
+      "binary_prediction": {
+        "inference_ms": 147.03481100150384,
+        "is_vulnerable": true,
+        "method_id": "bad0f95fedcbd72b4959326ca02937816d635e24735203687cc11b7e514578f6",
+        "model_id": "best_model:single_vul",
+        "probability": 0.6228731999333253,
+        "raw_logit": 0.5017614960670471,
+        "threshold": 0.47,
+        "token_count": 429,
+        "truncated": false
+      },
+      "fingerprint": "6ca281900101184b45d86cd9ebd04a5291cec1a1eba2c77d9f039e22e4e6afe9",
+      "method_metadata": {
+        "changed_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "char_length": 961,
+        "end_line": 22,
+        "file_path": "BenchmarkSample03450.java",
+        "language": "java",
+        "method_id": "bad0f95fedcbd72b4959326ca02937816d635e24735203687cc11b7e514578f6",
+        "method_name": "getConnection",
+        "method_signature": "BenchmarkSample03450#getConnection(DatabaseConfiguration)",
+        "start_line": 2
+      },
+      "resolved_action": "notify",
+      "severity_granularity": null,
+      "severity_prediction": null,
+      "tier_confidence": null
+    }
+  ],
+  "partial_scan": false,
+  "run_metadata": {
+    "base_sha": "4741e659d9a2e29f720a0ad19bec8fefc8e8aff3",
+    "commit_sha": "ba99eab33c89f81a92b4802a45937892f734e227",
+    "config": {
+      "enabled": true,
+      "fail_mode": "closed",
+      "languages": {
+        "java": {
+          "binary_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+            "threshold": 0.47
+          },
+          "enabled": true,
+          "severity_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+            "enabled": false,
+            "granularity": "coarse"
+          }
+        }
+      },
+      "limits": {
+        "batch_size": 1,
+        "max_methods_per_mr": 1
+      },
+      "notifications": {
+        "create_issue": false,
+        "issue_labels": [],
+        "mr_comment": false,
+        "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+      },
+      "policy": {
+        "binary_only_action": "notify",
+        "severity_actions": {
+          "high_critical": "notify",
+          "low_medium": "observe"
+        }
+      },
+      "schema_version": "1.0"
+    },
+    "head_sha": "ba99eab33c89f81a92b4802a45937892f734e227",
+    "merge_request_iid": null
+  },
+  "schema_version": "1.0",
+  "summary_counts": {
+    "block": 0,
+    "findings": 1,
+    "methods_scanned": 1,
+    "notify": 1,
+    "observe": 0
+  },
+  "timing_breakdown_ms": {
+    "binary_model_load": 2707.257,
+    "diff": 2.728,
+    "extraction": 1.485,
+    "stage1": 148.853,
+    "total": 2862.078
+  }
+}

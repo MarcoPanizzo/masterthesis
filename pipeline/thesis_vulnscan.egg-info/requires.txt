@@ -1,0 +1,10 @@
+PyYAML<7,>=6.0
+requests<3,>=2.31
+torch<3,>=2.1
+transformers<5,>=4.36
+tree-sitter<0.23,>=0.21
+tree-sitter-java<0.24,>=0.21
+
+[test]
+pytest<9,>=7.4
+responses<1,>=0.25

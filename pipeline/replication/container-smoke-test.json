@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "recorded_at": "2026-11-26",
+  "image": {
+    "tag": "vulnscan-java:0.1.0",
+    "image_id": "sha256:d95982ac42319f2a84969e78f464eb7a27f647faeaf5e679f8ea04417162644b",
+    "size_bytes": 2411529562,
+    "torch_version": "2.14.1+cpu",
+    "cuda_available": false
+  },
+  "sandbox": {
+    "source": "pipeline/replication/create_sandbox.sh",
+    "expected_changed_file": "VulnerableSample.java"
+  },
+  "validation": {
+    "report_schema_valid": true,
+    "stable_fields_match_local_reference": true,
+    "methods_scanned": 1,
+    "findings": 1,
+    "binary_probability": 0.6630802486622968,
+    "binary_is_vulnerable": true,
+    "token_count": 804,
+    "truncated": true,
+    "severity_tier": "high_critical",
+    "severity_confidence": 0.5782690346240997,
+    "resolved_action": "notify",
+    "exit_code": 0,
+    "errors": []
+  },
+  "timing_breakdown_ms": {
+    "diff": 2.241,
+    "extraction": 1.268,
+    "stage1": 206.59,
+    "stage2": 220.987,
+    "total": 3330.311
+  },
+  "timing_note": "These timings document this smoke-test run and are not cross-machine acceptance thresholds."
+}

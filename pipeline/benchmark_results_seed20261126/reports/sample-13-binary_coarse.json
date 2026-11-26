@@ -1,0 +1,166 @@
+{
+  "errors": [],
+  "exit_code": 0,
+  "findings": [
+    {
+      "assigned_tier": "high_critical",
+      "binary_prediction": {
+        "inference_ms": 171.04853099954198,
+        "is_vulnerable": true,
+        "method_id": "b9fb3985aa2082d93cec33da8066a6e46c2878ac5080bc1da20ec8e6f5de935b",
+        "model_id": "best_model:single_vul",
+        "probability": 0.48493463913418794,
+        "raw_logit": -0.060279689729213715,
+        "threshold": 0.47,
+        "token_count": 1365,
+        "truncated": true
+      },
+      "fingerprint": "8629385be8dbc6bd3b8cad2207a9cc31075d880088aadc40f59969d93769f857",
+      "method_metadata": {
+        "changed_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58
+        ],
+        "char_length": 2711,
+        "end_line": 58,
+        "file_path": "BenchmarkSample01164.java",
+        "language": "java",
+        "method_id": "b9fb3985aa2082d93cec33da8066a6e46c2878ac5080bc1da20ec8e6f5de935b",
+        "method_name": "validateNetworkSpecifier",
+        "method_signature": "BenchmarkSample01164#validateNetworkSpecifier(WifiNetworkSpecifier)",
+        "start_line": 2
+      },
+      "resolved_action": "notify",
+      "severity_granularity": "coarse",
+      "severity_prediction": {
+        "inference_ms": 169.7010899988527,
+        "method_id": "b9fb3985aa2082d93cec33da8066a6e46c2878ac5080bc1da20ec8e6f5de935b",
+        "model_id": "best_model:single_severity_vuln",
+        "raw_probs": {
+          "critical": 0.3547725975513458,
+          "high": 0.19789956510066986,
+          "low": 0.08211927115917206,
+          "medium": 0.3652085065841675
+        }
+      },
+      "tier_confidence": 0.5526721626520157
+    }
+  ],
+  "partial_scan": false,
+  "run_metadata": {
+    "base_sha": "a4762efca433466792f0f1bd1cdb221ca7384c0a",
+    "commit_sha": "c936a1bbabdeead57271043677c338b331c989c0",
+    "config": {
+      "enabled": true,
+      "fail_mode": "closed",
+      "languages": {
+        "java": {
+          "binary_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+            "threshold": 0.47
+          },
+          "enabled": true,
+          "severity_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+            "enabled": true,
+            "granularity": "coarse"
+          }
+        }
+      },
+      "limits": {
+        "batch_size": 1,
+        "max_methods_per_mr": 1
+      },
+      "notifications": {
+        "create_issue": false,
+        "issue_labels": [],
+        "mr_comment": false,
+        "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+      },
+      "policy": {
+        "binary_only_action": "notify",
+        "severity_actions": {
+          "high_critical": "notify",
+          "low_medium": "observe"
+        }
+      },
+      "schema_version": "1.0"
+    },
+    "head_sha": "c936a1bbabdeead57271043677c338b331c989c0",
+    "merge_request_iid": null
+  },
+  "schema_version": "1.0",
+  "summary_counts": {
+    "block": 0,
+    "findings": 1,
+    "methods_scanned": 1,
+    "notify": 1,
+    "observe": 0
+  },
+  "timing_breakdown_ms": {
+    "binary_model_load": 2707.233,
+    "diff": 2.232,
+    "extraction": 1.262,
+    "severity_model_load": 95.675,
+    "stage1": 173.587,
+    "stage2": 171.342,
+    "total": 3153.09
+  }
+}

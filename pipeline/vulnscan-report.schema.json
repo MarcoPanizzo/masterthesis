@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/vulnscan-report.schema.json",
+  "title": "Vulnerability scan report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "run_metadata", "summary_counts", "timing_breakdown_ms", "findings", "errors", "partial_scan", "exit_code"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "run_metadata": {"type": "object"},
+    "summary_counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "timing_breakdown_ms": {"type": "object", "additionalProperties": {"type": "number", "minimum": 0}},
+    "partial_scan": {"type": "boolean"},
+    "exit_code": {"enum": [0, 1]},
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["stage", "message", "severity"],
+        "properties": {"stage": {"type": "string"}, "message": {"type": "string"}, "severity": {"enum": ["warning", "error"]}}
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fingerprint", "method_metadata", "binary_prediction", "severity_prediction", "severity_granularity", "assigned_tier", "tier_confidence", "resolved_action"],
+        "properties": {
+          "fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "method_metadata": {"type": "object"},
+          "binary_prediction": {"type": "object"},
+          "severity_prediction": {"type": ["object", "null"]},
+          "severity_granularity": {"type": ["string", "null"]},
+          "assigned_tier": {"type": ["string", "null"]},
+          "tier_confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+          "resolved_action": {"enum": ["observe", "notify", "block"]}
+        }
+      }
+    }
+  }
+}
+

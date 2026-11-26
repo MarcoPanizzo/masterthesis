@@ -1,0 +1,157 @@
+{
+  "errors": [],
+  "exit_code": 0,
+  "findings": [
+    {
+      "assigned_tier": "high_critical",
+      "binary_prediction": {
+        "inference_ms": 211.39647900054115,
+        "is_vulnerable": true,
+        "method_id": "507127ff340efeb6544a8dc1d29905bbd682daff14f233bc825533010de07359",
+        "model_id": "best_model:single_vul",
+        "probability": 0.6693527458279614,
+        "raw_logit": 0.7052590847015381,
+        "threshold": 0.47,
+        "token_count": 664,
+        "truncated": true
+      },
+      "fingerprint": "c89f8c4806481e5a069686b423e5f8b4c39b24fd0a011491b10c0d9a754c07fb",
+      "method_metadata": {
+        "changed_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "char_length": 1645,
+        "end_line": 49,
+        "file_path": "BenchmarkSample04460.java",
+        "language": "java",
+        "method_id": "507127ff340efeb6544a8dc1d29905bbd682daff14f233bc825533010de07359",
+        "method_name": "parse",
+        "method_signature": "BenchmarkSample04460#parse(SerializerHandler,InputStream,boolean)",
+        "start_line": 2
+      },
+      "resolved_action": "notify",
+      "severity_granularity": "coarse",
+      "severity_prediction": {
+        "inference_ms": 193.78415800019866,
+        "method_id": "507127ff340efeb6544a8dc1d29905bbd682daff14f233bc825533010de07359",
+        "model_id": "best_model:single_severity_vuln",
+        "raw_probs": {
+          "critical": 0.1251881867647171,
+          "high": 0.4747505784034729,
+          "low": 0.013736219145357609,
+          "medium": 0.38632503151893616
+        }
+      },
+      "tier_confidence": 0.59993876516819
+    }
+  ],
+  "partial_scan": false,
+  "run_metadata": {
+    "base_sha": "6fb0e2ff4e878c0d8ac0dc45de2f848ee1d7baec",
+    "commit_sha": "b59b0533d66e846986ab879af43cbe379294bd5f",
+    "config": {
+      "enabled": true,
+      "fail_mode": "closed",
+      "languages": {
+        "java": {
+          "binary_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+            "threshold": 0.47
+          },
+          "enabled": true,
+          "severity_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+            "enabled": true,
+            "granularity": "coarse"
+          }
+        }
+      },
+      "limits": {
+        "batch_size": 1,
+        "max_methods_per_mr": 1
+      },
+      "notifications": {
+        "create_issue": false,
+        "issue_labels": [],
+        "mr_comment": false,
+        "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+      },
+      "policy": {
+        "binary_only_action": "notify",
+        "severity_actions": {
+          "high_critical": "notify",
+          "low_medium": "observe"
+        }
+      },
+      "schema_version": "1.0"
+    },
+    "head_sha": "b59b0533d66e846986ab879af43cbe379294bd5f",
+    "merge_request_iid": null
+  },
+  "schema_version": "1.0",
+  "summary_counts": {
+    "block": 0,
+    "findings": 1,
+    "methods_scanned": 1,
+    "notify": 1,
+    "observe": 0
+  },
+  "timing_breakdown_ms": {
+    "binary_model_load": 2707.349,
+    "diff": 2.579,
+    "extraction": 1.375,
+    "severity_model_load": 104.772,
+    "stage1": 213.642,
+    "stage2": 195.161,
+    "total": 3226.77
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "commit_id": "2de1439f5be63d9d0e89bbacbd24fa28c8c3e29d",
+    "ground_truth": 0,
+    "row_index": 3450
+  },
+  {
+    "commit_id": "f810d81839af38ee121c446105ca67cb12992fc6",
+    "ground_truth": 1,
+    "row_index": 845
+  },
+  {
+    "commit_id": "df7f85824a62e997b910b5d6194a3335841065fd",
+    "ground_truth": 0,
+    "row_index": 3701
+  },
+  {
+    "commit_id": "d6093d8182362422370d7eaf6c53afde9ee45215",
+    "ground_truth": 1,
+    "row_index": 4245
+  },
+  {
+    "commit_id": "e2e05f488da6abc765a62e7faf10cb74e729732e",
+    "ground_truth": 0,
+    "row_index": 2994
+  },
+  {
+    "commit_id": "02b8792e6f4b829f0c1d87fcbf2d58b73458b938",
+    "ground_truth": 1,
+    "row_index": 818
+  },
+  {
+    "commit_id": "d21ffbe8a2eeb2a5e6da7efbb1a0430ba6b022e0",
+    "ground_truth": 0,
+    "row_index": 2135
+  },
+  {
+    "commit_id": "c1cf4b9746c9641190730172522324ccd5b8c914",
+    "ground_truth": 1,
+    "row_index": 472
+  },
+  {
+    "commit_id": "08becc8c600f14c5529115cc1a1e0c97cd503f33",
+    "ground_truth": 0,
+    "row_index": 155
+  },
+  {
+    "commit_id": "d348c43b24a9de350ff6e5bd610545a10c1fc712",
+    "ground_truth": 1,
+    "row_index": 4394
+  },
+  {
+    "commit_id": "f810d81839af38ee121c446105ca67cb12992fc6",
+    "ground_truth": 0,
+    "row_index": 967
+  },
+  {
+    "commit_id": "5c8b534f6e97db7ac0e0e579331213aa25c173ab",
+    "ground_truth": 1,
+    "row_index": 4088
+  },
+  {
+    "commit_id": "b290bfd573c6f7db6cc15a88dd4111d9fcad0d31",
+    "ground_truth": 0,
+    "row_index": 3425
+  },
+  {
+    "commit_id": "6b0fd46f64bcb75eeeee31d65f10242660aad7c1",
+    "ground_truth": 1,
+    "row_index": 4270
+  },
+  {
+    "commit_id": "f810d81839af38ee121c446105ca67cb12992fc6",
+    "ground_truth": 0,
+    "row_index": 857
+  },
+  {
+    "commit_id": "bfb3d42396727614aef625143b4381e64142f9bb",
+    "ground_truth": 1,
+    "row_index": 3593
+  },
+  {
+    "commit_id": "bb88f3d0b2b0351669ab32c60b595ab7242a3fe3",
+    "ground_truth": 0,
+    "row_index": 788
+  },
+  {
+    "commit_id": "4e857d675683095945dd524d6ba03e692c70ecd6",
+    "ground_truth": 1,
+    "row_index": 4464
+  },
+  {
+    "commit_id": "9a55728729a3b431847045c674b3e883507d1e1a",
+    "ground_truth": 0,
+    "row_index": 3941
+  },
+  {
+    "commit_id": "02b8792e6f4b829f0c1d87fcbf2d58b73458b938",
+    "ground_truth": 1,
+    "row_index": 816
+  },
+  {
+    "commit_id": "02b8792e6f4b829f0c1d87fcbf2d58b73458b938",
+    "ground_truth": 0,
+    "row_index": 820
+  },
+  {
+    "commit_id": "d21ffbe8a2eeb2a5e6da7efbb1a0430ba6b022e0",
+    "ground_truth": 1,
+    "row_index": 2120
+  },
+  {
+    "commit_id": "6b0fd46f64bcb75eeeee31d65f10242660aad7c1",
+    "ground_truth": 0,
+    "row_index": 4343
+  },
+  {
+    "commit_id": "9a55728729a3b431847045c674b3e883507d1e1a",
+    "ground_truth": 1,
+    "row_index": 3919
+  },
+  {
+    "commit_id": "94fcc960e0fb198ddec0f7efc53f95ac627fe083",
+    "ground_truth": 0,
+    "row_index": 4161
+  },
+  {
+    "commit_id": "d36caf8c696a84edc7e4204c7dc9c4d3f91a9534",
+    "ground_truth": 1,
+    "row_index": 3305
+  },
+  {
+    "commit_id": "e2e05f488da6abc765a62e7faf10cb74e729732e",
+    "ground_truth": 0,
+    "row_index": 2490
+  },
+  {
+    "commit_id": "d348c43b24a9de350ff6e5bd610545a10c1fc712",
+    "ground_truth": 1,
+    "row_index": 4390
+  },
+  {
+    "commit_id": "e2e05f488da6abc765a62e7faf10cb74e729732e",
+    "ground_truth": 0,
+    "row_index": 2965
+  },
+  {
+    "commit_id": "9a55728729a3b431847045c674b3e883507d1e1a",
+    "ground_truth": 1,
+    "row_index": 3932
+  }
+]

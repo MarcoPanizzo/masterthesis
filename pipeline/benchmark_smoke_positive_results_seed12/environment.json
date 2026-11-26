@@ -1,0 +1,16 @@
+{
+  "binary_checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+  "cpu_count": 16,
+  "dataset": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/testDatasets/output/java/test.csv",
+  "dataset_sha256": "af88ba3e2eb7421eb21be5c47459a1d08af9360ee00cb0ccb684830adc5e86b3",
+  "machine": "x86_64",
+  "platform": "Linux-7.2.15-76070215-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "repository_commit": "67753b7c3138a7827f39efc02ddcaba884841427",
+  "samples": 2,
+  "seed": 12,
+  "selection_only": false,
+  "severity_checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+  "time_command": "/usr/bin/time",
+  "vulnscan_executable": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/.venv/bin/vulnscan"
+}

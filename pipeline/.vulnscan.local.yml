@@ -1,0 +1,35 @@
+# Local-repository configuration using the downloaded thesis checkpoints.
+# The Docker/GitLab configuration uses the equivalent /models paths.
+schema_version: "1.0"
+enabled: true
+fail_mode: "open"
+
+limits:
+  max_methods_per_mr: 100
+  batch_size: 8
+
+languages:
+  java:
+    enabled: true
+    binary_model:
+      adapter: "codebert_custom_head"
+      checkpoint: "clusterOperations/bestModels/codebert_java_vul_all/best_model"
+      threshold: 0.47
+    severity_model:
+      enabled: true
+      adapter: "codebert_custom_head"
+      checkpoint: "clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model"
+      granularity: "coarse"
+
+policy:
+  binary_only_action: "notify"
+  severity_actions:
+    low_medium: "observe"
+    high_critical: "notify"
+
+notifications:
+  mr_comment: false
+  create_issue: false
+  issue_labels: ["security", "ml-scan", "experimental"]
+  webhook_url_env: "VULNSCAN_WEBHOOK_URL"
+

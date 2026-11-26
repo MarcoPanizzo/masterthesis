@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "recorded_at": "2026-11-26",
+  "purpose": "Reference result for the controlled local real-model smoke test",
+  "models": {
+    "binary": "clusterOperations/bestModels/codebert_java_vul_all/best_model",
+    "severity": "clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model"
+  },
+  "configuration": {
+    "binary_threshold": 0.47,
+    "severity_granularity": "coarse",
+    "notifications_disabled": true
+  },
+  "diff_expectation": {
+    "unchanged_method": "CleanSample#getHomeIntent()",
+    "scanned_method": "VulnerableSample#parse(SerializerHandler,InputStream,boolean)",
+    "expected_methods_scanned": 1
+  },
+  "observed": {
+    "methods_scanned": 1,
+    "findings": 1,
+    "binary_probability": 0.6630802486622968,
+    "binary_is_vulnerable": true,
+    "token_count": 804,
+    "truncated": true,
+    "severity_tier": "high_critical",
+    "severity_confidence": 0.5782690346240997,
+    "resolved_action": "notify",
+    "exit_code": 0,
+    "errors": []
+  },
+  "timing_note": "Timing is intentionally excluded from acceptance checks because it depends on the host CPU, caches, and model-loading state."
+}

@@ -1,0 +1,35 @@
+spec:
+  inputs:
+    stage:
+      default: test
+    image:
+      default: registry.example.com/security/vulnscan-java:0.1.0
+    config:
+      default: .vulnscan.yml
+    enabled:
+      type: boolean
+      default: true
+---
+vulnscan:
+  stage: $[[ inputs.stage ]]
+  image:
+    name: $[[ inputs.image ]]
+    entrypoint: [""]
+  variables:
+    GIT_DEPTH: "0"
+    # The image runs as the non-root `scanner` user, while GitLab Runner owns
+    # the checkout. Trust only this job's checkout so Git can read its history.
+    GIT_CONFIG_COUNT: "1"
+    GIT_CONFIG_KEY_0: "safe.directory"
+    GIT_CONFIG_VALUE_0: "$CI_PROJECT_DIR"
+    VULNSCAN_ENABLED: $[[ inputs.enabled ]]
+  script:
+    - vulnscan --repo "$CI_PROJECT_DIR" --config "$CI_PROJECT_DIR/$[[ inputs.config ]]" --report "$CI_PROJECT_DIR/vulnscan-report.json"
+  artifacts:
+    when: always
+    expire_in: 30 days
+    paths:
+      - vulnscan-report.json
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'

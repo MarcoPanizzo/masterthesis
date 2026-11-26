@@ -1,0 +1,124 @@
+{
+  "errors": [],
+  "exit_code": 0,
+  "findings": [
+    {
+      "assigned_tier": null,
+      "binary_prediction": {
+        "inference_ms": 211.1410200013779,
+        "is_vulnerable": true,
+        "method_id": "f597e6f7d468efbb332fdee4b95cd9491af271e9e9bf6c5e0975715dff26bec9",
+        "model_id": "best_model:single_vul",
+        "probability": 0.508658754106714,
+        "raw_logit": 0.034638479351997375,
+        "threshold": 0.47,
+        "token_count": 904,
+        "truncated": true
+      },
+      "fingerprint": "935e523e8aa98c1389315d9671a6fe288fd098bdbd3822be84b7377267c125ce",
+      "method_metadata": {
+        "changed_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "char_length": 1742,
+        "end_line": 28,
+        "file_path": "BenchmarkSample04001.java",
+        "language": "java",
+        "method_id": "f597e6f7d468efbb332fdee4b95cd9491af271e9e9bf6c5e0975715dff26bec9",
+        "method_name": "save",
+        "method_signature": "BenchmarkSample04001#save(SysSite,SysUser,String,String,HttpServletRequest,ModelMap)",
+        "start_line": 2
+      },
+      "resolved_action": "notify",
+      "severity_granularity": null,
+      "severity_prediction": null,
+      "tier_confidence": null
+    }
+  ],
+  "partial_scan": false,
+  "run_metadata": {
+    "base_sha": "67792c9451a00b2fafacea7c42c16a964b0c8d76",
+    "commit_sha": "621a22a5e3dd2f453bbe9e2a95ebe4a85a24f64b",
+    "config": {
+      "enabled": true,
+      "fail_mode": "closed",
+      "languages": {
+        "java": {
+          "binary_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+            "threshold": 0.47
+          },
+          "enabled": true,
+          "severity_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+            "enabled": false,
+            "granularity": "coarse"
+          }
+        }
+      },
+      "limits": {
+        "batch_size": 1,
+        "max_methods_per_mr": 1
+      },
+      "notifications": {
+        "create_issue": false,
+        "issue_labels": [],
+        "mr_comment": false,
+        "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+      },
+      "policy": {
+        "binary_only_action": "notify",
+        "severity_actions": {
+          "high_critical": "notify",
+          "low_medium": "observe"
+        }
+      },
+      "schema_version": "1.0"
+    },
+    "head_sha": "621a22a5e3dd2f453bbe9e2a95ebe4a85a24f64b",
+    "merge_request_iid": null
+  },
+  "schema_version": "1.0",
+  "summary_counts": {
+    "block": 0,
+    "findings": 1,
+    "methods_scanned": 1,
+    "notify": 1,
+    "observe": 0
+  },
+  "timing_breakdown_ms": {
+    "binary_model_load": 2721.713,
+    "diff": 2.493,
+    "extraction": 1.358,
+    "stage1": 213.461,
+    "total": 2940.812
+  }
+}

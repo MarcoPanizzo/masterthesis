@@ -1,0 +1,12 @@
+[
+  {
+    "commit_id": "23ee3d0b973923c135fa01356c8eaed40b895393",
+    "ground_truth": 0,
+    "row_index": 655
+  },
+  {
+    "commit_id": "456752ebc1ef4c0db980cb5b01a0b3cd0a9e0bae",
+    "ground_truth": 1,
+    "row_index": 4460
+  }
+]

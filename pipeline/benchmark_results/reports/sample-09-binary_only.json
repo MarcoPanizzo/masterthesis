@@ -1,0 +1,122 @@
+{
+  "errors": [],
+  "exit_code": 0,
+  "findings": [
+    {
+      "assigned_tier": null,
+      "binary_prediction": {
+        "inference_ms": 182.70207199748256,
+        "is_vulnerable": true,
+        "method_id": "e74b87442a1dcb526c9efb3084312d7df8ae0bacbb353076d892c1a7f7a8f9f7",
+        "model_id": "best_model:single_vul",
+        "probability": 0.5066190439163158,
+        "raw_logit": 0.026477722451090813,
+        "threshold": 0.47,
+        "token_count": 727,
+        "truncated": true
+      },
+      "fingerprint": "5b650e37da87f4ec81e30918cc985e08eeb4f0773ba6ab37d9c1115ba94576cb",
+      "method_metadata": {
+        "changed_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "char_length": 1528,
+        "end_line": 26,
+        "file_path": "BenchmarkSample04394.java",
+        "language": "java",
+        "method_id": "e74b87442a1dcb526c9efb3084312d7df8ae0bacbb353076d892c1a7f7a8f9f7",
+        "method_name": "copyToDir",
+        "method_signature": "BenchmarkSample04394#copyToDir(Directory,File,String)",
+        "start_line": 2
+      },
+      "resolved_action": "notify",
+      "severity_granularity": null,
+      "severity_prediction": null,
+      "tier_confidence": null
+    }
+  ],
+  "partial_scan": false,
+  "run_metadata": {
+    "base_sha": "f75fffb69e9cee00df0a9704b596324be0ce9671",
+    "commit_sha": "525210a3022fe9aa9c0b2db5ede9caaa1af1a91b",
+    "config": {
+      "enabled": true,
+      "fail_mode": "closed",
+      "languages": {
+        "java": {
+          "binary_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+            "threshold": 0.47
+          },
+          "enabled": true,
+          "severity_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+            "enabled": false,
+            "granularity": "coarse"
+          }
+        }
+      },
+      "limits": {
+        "batch_size": 1,
+        "max_methods_per_mr": 1
+      },
+      "notifications": {
+        "create_issue": false,
+        "issue_labels": [],
+        "mr_comment": false,
+        "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+      },
+      "policy": {
+        "binary_only_action": "notify",
+        "severity_actions": {
+          "high_critical": "notify",
+          "low_medium": "observe"
+        }
+      },
+      "schema_version": "1.0"
+    },
+    "head_sha": "525210a3022fe9aa9c0b2db5ede9caaa1af1a91b",
+    "merge_request_iid": null
+  },
+  "schema_version": "1.0",
+  "summary_counts": {
+    "block": 0,
+    "findings": 1,
+    "methods_scanned": 1,
+    "notify": 1,
+    "observe": 0
+  },
+  "timing_breakdown_ms": {
+    "binary_model_load": 2650.194,
+    "diff": 2.218,
+    "extraction": 1.25,
+    "stage1": 185.16,
+    "total": 2840.544
+  }
+}

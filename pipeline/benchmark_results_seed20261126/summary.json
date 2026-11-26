@@ -1,0 +1,408 @@
+{
+  "environment": {
+    "binary_checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+    "checkpoint_artifact_sha256": {
+      "clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model/model.safetensors": "78282a814a9cd6413cc5863260937542364e4eb0a429b5947cb9501ac6d546e0",
+      "clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model/single_head.pt": "fba215001a510349d733ea5de9790959aff7ef7878f165414167483a3bd185d3",
+      "clusterOperations/bestModels/codebert_java_vul_all/best_model/model.safetensors": "881361d70b8f9090baa48c1fe295e2830562bd099601d3f487d1afa9e58e842a",
+      "clusterOperations/bestModels/codebert_java_vul_all/best_model/single_head.pt": "73f06320bd3bc06c2a6aab813a5ac3ed85d6704c35677c51de7d1ce38091addf"
+    },
+    "cpu_count": 16,
+    "cpu_model": "AMD Ryzen 7 PRO 7840U w/ Radeon 780M Graphics",
+    "dataset": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/testDatasets/output/java/test.csv",
+    "dataset_sha256": "af88ba3e2eb7421eb21be5c47459a1d08af9360ee00cb0ccb684830adc5e86b3",
+    "machine": "x86_64",
+    "package_versions": {
+      "PyYAML": "6.0.4",
+      "torch": "2.14.1",
+      "transformers": "4.57.6",
+      "tree-sitter": "0.23.2",
+      "tree-sitter-java": "0.23.5"
+    },
+    "platform": "Linux-7.2.15-76070215-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "repository_commit": "67753b7c3138a7827f39efc02ddcaba884841427",
+    "samples": 30,
+    "seed": 20261126,
+    "selection_only": false,
+    "severity_checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+    "time_command": "/usr/bin/time",
+    "total_ram_bytes": 29043810304,
+    "vulnscan_executable": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/.venv/bin/vulnscan"
+  },
+  "modes": {
+    "binary_coarse": {
+      "alerts": {
+        "block": 0,
+        "findings": 4,
+        "methods_scanned": 30,
+        "notify": 3,
+        "observe": 1
+      },
+      "invalid_runs": 0,
+      "metrics": {
+        "binary_model_load_ms": {
+          "max": 2860.161,
+          "mean": 2698.2,
+          "median": 2679.07,
+          "min": 2653.374,
+          "n": 30,
+          "p95": 2800.955,
+          "unit": "ms"
+        },
+        "diff_ms": {
+          "max": 3.12,
+          "mean": 2.393,
+          "median": 2.337,
+          "min": 2.057,
+          "n": 30,
+          "p95": 2.873,
+          "unit": "ms"
+        },
+        "extraction_ms": {
+          "max": 2.233,
+          "mean": 1.274,
+          "median": 1.276,
+          "min": 0.892,
+          "n": 30,
+          "p95": 1.538,
+          "unit": "ms"
+        },
+        "peak_rss_mib": {
+          "max": 1472.68,
+          "mean": 1130.154,
+          "median": 1085.713,
+          "min": 1062.438,
+          "n": 30,
+          "p95": 1463.005,
+          "unit": "MiB"
+        },
+        "process_wall_ms": {
+          "max": 4365.693,
+          "mean": 3850.842,
+          "median": 3822.939,
+          "min": 3686.515,
+          "n": 30,
+          "p95": 4144.926,
+          "unit": "ms"
+        },
+        "scanner_total_ms": {
+          "max": 3266.08,
+          "mean": 2852.726,
+          "median": 2821.643,
+          "min": 2709.489,
+          "n": 30,
+          "p95": 3135.261,
+          "unit": "ms"
+        },
+        "severity_model_load_ms": {
+          "max": 101.541,
+          "mean": 97.972,
+          "median": 98.498,
+          "min": 93.352,
+          "n": 4,
+          "p95": 101.508,
+          "unit": "ms"
+        },
+        "stage1_ms": {
+          "max": 214.943,
+          "mean": 115.608,
+          "median": 109.851,
+          "min": 32.791,
+          "n": 30,
+          "p95": 197.523,
+          "unit": "ms"
+        },
+        "stage2_ms": {
+          "max": 190.432,
+          "mean": 153.387,
+          "median": 169.776,
+          "min": 83.563,
+          "n": 4,
+          "p95": 187.568,
+          "unit": "ms"
+        }
+      },
+      "runs": 30,
+      "stage2_runs": 4,
+      "valid_runs": 30
+    },
+    "binary_only": {
+      "alerts": {
+        "block": 0,
+        "findings": 4,
+        "methods_scanned": 30,
+        "notify": 4,
+        "observe": 0
+      },
+      "invalid_runs": 0,
+      "metrics": {
+        "binary_model_load_ms": {
+          "max": 2964.581,
+          "mean": 2698.266,
+          "median": 2687.71,
+          "min": 2628.991,
+          "n": 30,
+          "p95": 2772.918,
+          "unit": "ms"
+        },
+        "diff_ms": {
+          "max": 3.167,
+          "mean": 2.385,
+          "median": 2.354,
+          "min": 2.044,
+          "n": 30,
+          "p95": 2.844,
+          "unit": "ms"
+        },
+        "extraction_ms": {
+          "max": 1.752,
+          "mean": 1.352,
+          "median": 1.348,
+          "min": 0.971,
+          "n": 30,
+          "p95": 1.671,
+          "unit": "ms"
+        },
+        "peak_rss_mib": {
+          "max": 1117.148,
+          "mean": 1080.362,
+          "median": 1076.586,
+          "min": 1062.211,
+          "n": 30,
+          "p95": 1108.706,
+          "unit": "MiB"
+        },
+        "process_wall_ms": {
+          "max": 4155.951,
+          "mean": 3815.907,
+          "median": 3824.513,
+          "min": 3674.769,
+          "n": 30,
+          "p95": 3984.002,
+          "unit": "ms"
+        },
+        "scanner_total_ms": {
+          "max": 3147.499,
+          "mean": 2818.268,
+          "median": 2830.855,
+          "min": 2694.193,
+          "n": 30,
+          "p95": 2949.749,
+          "unit": "ms"
+        },
+        "severity_model_load_ms": {
+          "max": null,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "n": 0,
+          "p95": null,
+          "unit": "ms"
+        },
+        "stage1_ms": {
+          "max": 213.461,
+          "mean": 114.55,
+          "median": 111.136,
+          "min": 32.497,
+          "n": 30,
+          "p95": 192.179,
+          "unit": "ms"
+        },
+        "stage2_ms": {
+          "max": null,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "n": 0,
+          "p95": null,
+          "unit": "ms"
+        }
+      },
+      "runs": 30,
+      "stage2_runs": 0,
+      "valid_runs": 30
+    }
+  },
+  "p95_method": "linear interpolation at (n - 1) * 0.95 (NumPy/R-7)",
+  "paired_deltas": {
+    "binary_model_load_ms": {
+      "max": 169.728,
+      "mean": -0.066,
+      "median": 2.077,
+      "min": -257.348,
+      "n": 30,
+      "p95": 91.833,
+      "unit": "ms"
+    },
+    "diff_ms": {
+      "max": 0.881,
+      "mean": 0.008,
+      "median": 0.011,
+      "min": -0.688,
+      "n": 30,
+      "p95": 0.537,
+      "unit": "ms"
+    },
+    "extraction_ms": {
+      "max": 0.616,
+      "mean": -0.078,
+      "median": -0.05,
+      "min": -0.782,
+      "n": 30,
+      "p95": 0.28,
+      "unit": "ms"
+    },
+    "paired_samples": 30,
+    "peak_rss_mib": {
+      "max": 378.871,
+      "mean": 49.792,
+      "median": 0.459,
+      "min": -22.66,
+      "n": 30,
+      "p95": 367.729,
+      "unit": "MiB"
+    },
+    "process_wall_ms": {
+      "max": 387.336,
+      "mean": 34.935,
+      "median": 19.652,
+      "min": -175.015,
+      "n": 30,
+      "p95": 201.602,
+      "unit": "ms"
+    },
+    "scanner_total_ms": {
+      "max": 309.018,
+      "mean": 34.458,
+      "median": 10.601,
+      "min": -73.215,
+      "n": 30,
+      "p95": 196.734,
+      "unit": "ms"
+    },
+    "severity_model_load_ms": {
+      "max": null,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "n": 0,
+      "p95": null,
+      "unit": "ms"
+    },
+    "stage1_ms": {
+      "max": 41.485,
+      "mean": 1.059,
+      "median": 0.128,
+      "min": -34.286,
+      "n": 30,
+      "p95": 20.05,
+      "unit": "ms"
+    },
+    "stage2_ms": {
+      "max": null,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "n": 0,
+      "p95": null,
+      "unit": "ms"
+    }
+  },
+  "sample_design": {
+    "balanced_by_ground_truth": true,
+    "clean": 15,
+    "samples": 30,
+    "vulnerable": 15
+  },
+  "schema_version": "1.0",
+  "stage2_triggered_paired_deltas": {
+    "binary_model_load_ms": {
+      "max": 31.721,
+      "mean": -66.023,
+      "median": -19.233,
+      "min": -257.348,
+      "n": 4,
+      "p95": 29.378,
+      "unit": "ms"
+    },
+    "diff_ms": {
+      "max": 0.881,
+      "mean": 0.063,
+      "median": -0.171,
+      "min": -0.287,
+      "n": 4,
+      "p95": 0.725,
+      "unit": "ms"
+    },
+    "extraction_ms": {
+      "max": -0.037,
+      "mean": -0.053,
+      "median": -0.05,
+      "min": -0.076,
+      "n": 4,
+      "p95": -0.038,
+      "unit": "ms"
+    },
+    "paired_samples": 4,
+    "peak_rss_mib": {
+      "max": 378.871,
+      "mean": 366.51,
+      "median": 366.631,
+      "min": 353.906,
+      "n": 4,
+      "p95": 378.682,
+      "unit": "MiB"
+    },
+    "process_wall_ms": {
+      "max": 387.336,
+      "mean": 200.186,
+      "median": 198.781,
+      "min": 15.847,
+      "n": 4,
+      "p95": 363.283,
+      "unit": "ms"
+    },
+    "scanner_total_ms": {
+      "max": 309.018,
+      "mean": 175.925,
+      "median": 194.545,
+      "min": 5.591,
+      "n": 4,
+      "p95": 295.13,
+      "unit": "ms"
+    },
+    "severity_model_load_ms": {
+      "max": null,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "n": 0,
+      "p95": null,
+      "unit": "ms"
+    },
+    "stage1_ms": {
+      "max": 0.14,
+      "mean": -9.529,
+      "median": -1.985,
+      "min": -34.286,
+      "n": 4,
+      "p95": 0.111,
+      "unit": "ms"
+    },
+    "stage2_ms": {
+      "max": null,
+      "mean": null,
+      "median": null,
+      "min": null,
+      "n": 0,
+      "p95": null,
+      "unit": "ms"
+    }
+  },
+  "validation": {
+    "invalid_runs": 0,
+    "runs": 60,
+    "valid_runs": 60
+  }
+}

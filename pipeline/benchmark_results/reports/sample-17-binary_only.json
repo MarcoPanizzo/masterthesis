@@ -1,0 +1,131 @@
+{
+  "errors": [],
+  "exit_code": 0,
+  "findings": [
+    {
+      "assigned_tier": null,
+      "binary_prediction": {
+        "inference_ms": 175.60771300122724,
+        "is_vulnerable": true,
+        "method_id": "878c779bd73a8f75238a9fb3f6f10a3932a2a890e38fd0eebaddca951f1a06e9",
+        "model_id": "best_model:single_vul",
+        "probability": 0.48446519711107544,
+        "raw_logit": -0.0621592178940773,
+        "threshold": 0.47,
+        "token_count": 981,
+        "truncated": true
+      },
+      "fingerprint": "51da43afd29c6599a4dbbb65f1f289a64dfbc4866a14c92ba7d36dbc3746575f",
+      "method_metadata": {
+        "changed_lines": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "char_length": 1977,
+        "end_line": 35,
+        "file_path": "BenchmarkSample04464.java",
+        "language": "java",
+        "method_id": "878c779bd73a8f75238a9fb3f6f10a3932a2a890e38fd0eebaddca951f1a06e9",
+        "method_name": "getIterator",
+        "method_signature": "BenchmarkSample04464#getIterator(TransactionContext,CollectPhase,CollectTask,boolean)",
+        "start_line": 2
+      },
+      "resolved_action": "notify",
+      "severity_granularity": null,
+      "severity_prediction": null,
+      "tier_confidence": null
+    }
+  ],
+  "partial_scan": false,
+  "run_metadata": {
+    "base_sha": "f72886618339aedd08f8ef8e1e2b7ce1214e5ebc",
+    "commit_sha": "12d1f8e58e209b66b9cde6196093522dca46fa3f",
+    "config": {
+      "enabled": true,
+      "fail_mode": "closed",
+      "languages": {
+        "java": {
+          "binary_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_vul_all/best_model",
+            "threshold": 0.47
+          },
+          "enabled": true,
+          "severity_model": {
+            "adapter": "codebert_custom_head",
+            "checkpoint": "/home/marco-thinkpad/Documents/Master_sweng/3rd_year/thesis/replication/masterthesis/clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model",
+            "enabled": false,
+            "granularity": "coarse"
+          }
+        }
+      },
+      "limits": {
+        "batch_size": 1,
+        "max_methods_per_mr": 1
+      },
+      "notifications": {
+        "create_issue": false,
+        "issue_labels": [],
+        "mr_comment": false,
+        "webhook_url_env": "VULNSCAN_WEBHOOK_URL"
+      },
+      "policy": {
+        "binary_only_action": "notify",
+        "severity_actions": {
+          "high_critical": "notify",
+          "low_medium": "observe"
+        }
+      },
+      "schema_version": "1.0"
+    },
+    "head_sha": "12d1f8e58e209b66b9cde6196093522dca46fa3f",
+    "merge_request_iid": null
+  },
+  "schema_version": "1.0",
+  "summary_counts": {
+    "block": 0,
+    "findings": 1,
+    "methods_scanned": 1,
+    "notify": 1,
+    "observe": 0
+  },
+  "timing_breakdown_ms": {
+    "binary_model_load": 2693.137,
+    "diff": 2.547,
+    "extraction": 1.371,
+    "stage1": 178.036,
+    "total": 2876.897
+  }
+}
