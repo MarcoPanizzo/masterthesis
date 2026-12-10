@@ -1,4 +1,5 @@
 __pycache__/
+.pytest_cache/
 *.pyc
 *.pyo
 *.pyd
@@ -11,8 +12,11 @@ testDatasets/megavul_c.json
 testDatasets/megavul_csv_exports/
 testDatasets/megavul_c_csv_exports/
 testDatasets/output/
+testDatasets/megavul_comparative_exports
+propertiesExtraction/
+clusterOperations/bestModels
 
 propertiesExtraction/token.txt
-tests/
+testProperties/
 papertxts/
 propertiesExtraction/response*
