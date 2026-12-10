@@ -1,0 +1,785 @@
+source_table,source_row,source_column,column_name,value
+01_run_coverage,1,0,Dataset Scope,C/C++
+01_run_coverage,1,1,Task,CVSS score
+01_run_coverage,1,2,Balanced,2
+01_run_coverage,1,3,Unbalanced,0
+01_run_coverage,2,0,Dataset Scope,C/C++
+01_run_coverage,2,1,Task,Severity
+01_run_coverage,2,2,Balanced,2
+01_run_coverage,2,3,Unbalanced,0
+01_run_coverage,3,0,Dataset Scope,C/C++
+01_run_coverage,3,1,Task,Vulnerability
+01_run_coverage,3,2,Balanced,2
+01_run_coverage,3,3,Unbalanced,0
+01_run_coverage,4,0,Dataset Scope,Java
+01_run_coverage,4,1,Task,CVSS score
+01_run_coverage,4,2,Balanced,2
+01_run_coverage,4,3,Unbalanced,2
+01_run_coverage,5,0,Dataset Scope,Java
+01_run_coverage,5,1,Task,CVSS score (8-class)
+01_run_coverage,5,2,Balanced,2
+01_run_coverage,5,3,Unbalanced,0
+01_run_coverage,6,0,Dataset Scope,Java
+01_run_coverage,6,1,Task,Severity
+01_run_coverage,6,2,Balanced,2
+01_run_coverage,6,3,Unbalanced,2
+01_run_coverage,7,0,Dataset Scope,Java
+01_run_coverage,7,1,Task,Vulnerability
+01_run_coverage,7,2,Balanced,2
+01_run_coverage,7,3,Unbalanced,2
+02_headline_metrics,1,0,Task,CVSS score
+02_headline_metrics,1,1,Dataset Scope,C/C++
+02_headline_metrics,1,2,Model,CodeBERT
+02_headline_metrics,1,3,Balance,Balanced
+02_headline_metrics,1,4,Average Precision,0.0993556701030927
+02_headline_metrics,1,5,Average Recall,0.0022953259898779
+02_headline_metrics,1,6,Average F1,0.0044869929581563
+02_headline_metrics,1,7,Accuracy,0.0217876621358126
+02_headline_metrics,1,8,Average Accuracy,0.902164636731003
+02_headline_metrics,2,0,Task,CVSS score
+02_headline_metrics,2,1,Dataset Scope,C/C++
+02_headline_metrics,2,2,Model,RoBERTa
+02_headline_metrics,2,3,Balance,Balanced
+02_headline_metrics,2,4,Average Precision,0.0
+02_headline_metrics,2,5,Average Recall,0.0
+02_headline_metrics,2,6,Average F1,0.0
+02_headline_metrics,2,7,Accuracy,0.0
+02_headline_metrics,2,8,Average Accuracy,0.9
+02_headline_metrics,3,0,Task,CVSS score
+02_headline_metrics,3,1,Dataset Scope,Java
+02_headline_metrics,3,2,Model,CodeBERT
+02_headline_metrics,3,3,Balance,Balanced
+02_headline_metrics,3,4,Average Precision,0.0
+02_headline_metrics,3,5,Average Recall,0.0
+02_headline_metrics,3,6,Average F1,0.0
+02_headline_metrics,3,7,Accuracy,0.0
+02_headline_metrics,3,8,Average Accuracy,0.909090909090909
+02_headline_metrics,4,0,Task,CVSS score
+02_headline_metrics,4,1,Dataset Scope,Java
+02_headline_metrics,4,2,Model,CodeBERT
+02_headline_metrics,4,3,Balance,Unbalanced
+02_headline_metrics,4,4,Average Precision,0.0856214107703976
+02_headline_metrics,4,5,Average Recall,0.0909090909090909
+02_headline_metrics,4,6,Average F1,0.0881860589692654
+02_headline_metrics,4,7,Accuracy,0.941835518474374
+02_headline_metrics,4,8,Average Accuracy,0.989424639722613
+02_headline_metrics,5,0,Task,CVSS score
+02_headline_metrics,5,1,Dataset Scope,Java
+02_headline_metrics,5,2,Model,RoBERTa
+02_headline_metrics,5,3,Balance,Balanced
+02_headline_metrics,5,4,Average Precision,0.0
+02_headline_metrics,5,5,Average Recall,0.0
+02_headline_metrics,5,6,Average F1,0.0
+02_headline_metrics,5,7,Accuracy,0.0
+02_headline_metrics,5,8,Average Accuracy,0.909090909090909
+02_headline_metrics,6,0,Task,CVSS score
+02_headline_metrics,6,1,Dataset Scope,Java
+02_headline_metrics,6,2,Model,RoBERTa
+02_headline_metrics,6,3,Balance,Unbalanced
+02_headline_metrics,6,4,Average Precision,0.0856214107703976
+02_headline_metrics,6,5,Average Recall,0.0909090909090909
+02_headline_metrics,6,6,Average F1,0.0881860589692654
+02_headline_metrics,6,7,Accuracy,0.941835518474374
+02_headline_metrics,6,8,Average Accuracy,0.989424639722613
+02_headline_metrics,7,0,Task,CVSS score (8-class)
+02_headline_metrics,7,1,Dataset Scope,Java
+02_headline_metrics,7,2,Model,CodeBERT
+02_headline_metrics,7,3,Balance,Balanced
+02_headline_metrics,7,4,Average Precision,0.125
+02_headline_metrics,7,5,Average Recall,0.0005062009617818
+02_headline_metrics,7,6,Average F1,0.0010083186286866
+02_headline_metrics,7,7,Accuracy,0.0038213518032003
+02_headline_metrics,7,8,Average Accuracy,0.8754776689754
+02_headline_metrics,8,0,Task,CVSS score (8-class)
+02_headline_metrics,8,1,Dataset Scope,Java
+02_headline_metrics,8,2,Model,RoBERTa
+02_headline_metrics,8,3,Balance,Balanced
+02_headline_metrics,8,4,Average Precision,0.0
+02_headline_metrics,8,5,Average Recall,0.0
+02_headline_metrics,8,6,Average F1,0.0
+02_headline_metrics,8,7,Accuracy,0.0
+02_headline_metrics,8,8,Average Accuracy,0.875
+02_headline_metrics,9,0,Task,Severity
+02_headline_metrics,9,1,Dataset Scope,C/C++
+02_headline_metrics,9,2,Model,CodeBERT
+02_headline_metrics,9,3,Balance,Balanced
+02_headline_metrics,9,4,Average Precision,0.1983426760906653
+02_headline_metrics,9,5,Average Recall,0.0484548972908603
+02_headline_metrics,9,6,Average F1,0.077883051009666
+02_headline_metrics,9,7,Accuracy,0.229971458445192
+02_headline_metrics,9,8,Average Accuracy,0.845609969762907
+02_headline_metrics,10,0,Task,Severity
+02_headline_metrics,10,1,Dataset Scope,C/C++
+02_headline_metrics,10,2,Model,RoBERTa
+02_headline_metrics,10,3,Balance,Balanced
+02_headline_metrics,10,4,Average Precision,0.0
+02_headline_metrics,10,5,Average Recall,0.0
+02_headline_metrics,10,6,Average F1,0.0
+02_headline_metrics,10,7,Accuracy,0.0
+02_headline_metrics,10,8,Average Accuracy,0.8
+02_headline_metrics,11,0,Task,Severity
+02_headline_metrics,11,1,Dataset Scope,Java
+02_headline_metrics,11,2,Model,CodeBERT
+02_headline_metrics,11,3,Balance,Balanced
+02_headline_metrics,11,4,Average Precision,0.2152373620733897
+02_headline_metrics,11,5,Average Recall,0.1398936977980258
+02_headline_metrics,11,6,Average F1,0.1470256320018769
+02_headline_metrics,11,7,Accuracy,0.408581644815256
+02_headline_metrics,11,8,Average Accuracy,0.878712753277712
+02_headline_metrics,12,0,Task,Severity
+02_headline_metrics,12,1,Dataset Scope,Java
+02_headline_metrics,12,2,Model,CodeBERT
+02_headline_metrics,12,3,Balance,Unbalanced
+02_headline_metrics,12,4,Average Precision,0.1883671036948748
+02_headline_metrics,12,5,Average Recall,0.2
+02_headline_metrics,12,6,Average F1,0.194009329732384
+02_headline_metrics,12,7,Accuracy,0.941835518474374
+02_headline_metrics,12,8,Average Accuracy,0.97673420738975
+02_headline_metrics,13,0,Task,Severity
+02_headline_metrics,13,1,Dataset Scope,Java
+02_headline_metrics,13,2,Model,RoBERTa
+02_headline_metrics,13,3,Balance,Balanced
+02_headline_metrics,13,4,Average Precision,0.1973293768545994
+02_headline_metrics,13,5,Average Recall,0.0336623639584915
+02_headline_metrics,13,6,Average F1,0.0575135135135135
+02_headline_metrics,13,7,Accuracy,0.158522050059595
+02_headline_metrics,13,8,Average Accuracy,0.831275327771156
+02_headline_metrics,14,0,Task,Severity
+02_headline_metrics,14,1,Dataset Scope,Java
+02_headline_metrics,14,2,Model,RoBERTa
+02_headline_metrics,14,3,Balance,Unbalanced
+02_headline_metrics,14,4,Average Precision,0.1883671036948748
+02_headline_metrics,14,5,Average Recall,0.2
+02_headline_metrics,14,6,Average F1,0.194009329732384
+02_headline_metrics,14,7,Accuracy,0.941835518474374
+02_headline_metrics,14,8,Average Accuracy,0.97673420738975
+02_headline_metrics,15,0,Task,Vulnerability
+02_headline_metrics,15,1,Dataset Scope,C/C++
+02_headline_metrics,15,2,Model,CodeBERT
+02_headline_metrics,15,3,Balance,Balanced
+02_headline_metrics,15,4,Average Precision,0.5495697356108441
+02_headline_metrics,15,5,Average Recall,0.7178009543543099
+02_headline_metrics,15,6,Average F1,0.5180936416568827
+02_headline_metrics,15,7,Accuracy,0.720744906321531
+02_headline_metrics,15,8,Average Accuracy,0.720179727018397
+02_headline_metrics,16,0,Task,Vulnerability
+02_headline_metrics,16,1,Dataset Scope,C/C++
+02_headline_metrics,16,2,Model,RoBERTa
+02_headline_metrics,16,3,Balance,Balanced
+02_headline_metrics,16,4,Average Precision,0.0
+02_headline_metrics,16,5,Average Recall,0.0
+02_headline_metrics,16,6,Average F1,0.0
+02_headline_metrics,16,7,Accuracy,0.0
+02_headline_metrics,16,8,Average Accuracy,0.5
+02_headline_metrics,17,0,Task,Vulnerability
+02_headline_metrics,17,1,Dataset Scope,Java
+02_headline_metrics,17,2,Model,CodeBERT
+02_headline_metrics,17,3,Balance,Balanced
+02_headline_metrics,17,4,Average Precision,0.5922509920136622
+02_headline_metrics,17,5,Average Recall,0.7895495433818374
+02_headline_metrics,17,6,Average F1,0.6046275083676386
+02_headline_metrics,17,7,Accuracy,0.810011918951132
+02_headline_metrics,17,8,Average Accuracy,0.810131108462455
+02_headline_metrics,18,0,Task,Vulnerability
+02_headline_metrics,18,1,Dataset Scope,Java
+02_headline_metrics,18,2,Model,CodeBERT
+02_headline_metrics,18,3,Balance,Unbalanced
+02_headline_metrics,18,4,Average Precision,0.4709177592371871
+02_headline_metrics,18,5,Average Recall,0.5
+02_headline_metrics,18,6,Average F1,0.48502332433096
+02_headline_metrics,18,7,Accuracy,0.941835518474374
+02_headline_metrics,18,8,Average Accuracy,0.941835518474374
+02_headline_metrics,19,0,Task,Vulnerability
+02_headline_metrics,19,1,Dataset Scope,Java
+02_headline_metrics,19,2,Model,RoBERTa
+02_headline_metrics,19,3,Balance,Balanced
+02_headline_metrics,19,4,Average Precision,0.5442348522748217
+02_headline_metrics,19,5,Average Recall,0.691628701594533
+02_headline_metrics,19,6,Average F1,0.4817478747850865
+02_headline_metrics,19,7,Accuracy,0.640047675804529
+02_headline_metrics,19,8,Average Accuracy,0.640286054827175
+02_headline_metrics,20,0,Task,Vulnerability
+02_headline_metrics,20,1,Dataset Scope,Java
+02_headline_metrics,20,2,Model,RoBERTa
+02_headline_metrics,20,3,Balance,Unbalanced
+02_headline_metrics,20,4,Average Precision,0.4709177592371871
+02_headline_metrics,20,5,Average Recall,0.5
+02_headline_metrics,20,6,Average F1,0.48502332433096
+02_headline_metrics,20,7,Accuracy,0.941835518474374
+02_headline_metrics,20,8,Average Accuracy,0.941835518474374
+03_average_f1_heatmap,1,0,Task,CVSS score
+03_average_f1_heatmap,1,1,Dataset Scope,C/C++
+03_average_f1_heatmap,1,2,Balance,Balanced
+03_average_f1_heatmap,1,3,CodeBERT,0.0044869929581563
+03_average_f1_heatmap,1,4,RoBERTa,0.0
+03_average_f1_heatmap,2,0,Task,CVSS score
+03_average_f1_heatmap,2,1,Dataset Scope,Java
+03_average_f1_heatmap,2,2,Balance,Balanced
+03_average_f1_heatmap,2,3,CodeBERT,0.0
+03_average_f1_heatmap,2,4,RoBERTa,0.0
+03_average_f1_heatmap,3,0,Task,CVSS score
+03_average_f1_heatmap,3,1,Dataset Scope,Java
+03_average_f1_heatmap,3,2,Balance,Unbalanced
+03_average_f1_heatmap,3,3,CodeBERT,0.0881860589692654
+03_average_f1_heatmap,3,4,RoBERTa,0.0881860589692654
+03_average_f1_heatmap,4,0,Task,CVSS score (8-class)
+03_average_f1_heatmap,4,1,Dataset Scope,Java
+03_average_f1_heatmap,4,2,Balance,Balanced
+03_average_f1_heatmap,4,3,CodeBERT,0.0010083186286866
+03_average_f1_heatmap,4,4,RoBERTa,0.0
+03_average_f1_heatmap,5,0,Task,Severity
+03_average_f1_heatmap,5,1,Dataset Scope,C/C++
+03_average_f1_heatmap,5,2,Balance,Balanced
+03_average_f1_heatmap,5,3,CodeBERT,0.077883051009666
+03_average_f1_heatmap,5,4,RoBERTa,0.0
+03_average_f1_heatmap,6,0,Task,Severity
+03_average_f1_heatmap,6,1,Dataset Scope,Java
+03_average_f1_heatmap,6,2,Balance,Balanced
+03_average_f1_heatmap,6,3,CodeBERT,0.1470256320018769
+03_average_f1_heatmap,6,4,RoBERTa,0.0575135135135135
+03_average_f1_heatmap,7,0,Task,Severity
+03_average_f1_heatmap,7,1,Dataset Scope,Java
+03_average_f1_heatmap,7,2,Balance,Unbalanced
+03_average_f1_heatmap,7,3,CodeBERT,0.194009329732384
+03_average_f1_heatmap,7,4,RoBERTa,0.194009329732384
+03_average_f1_heatmap,8,0,Task,Vulnerability
+03_average_f1_heatmap,8,1,Dataset Scope,C/C++
+03_average_f1_heatmap,8,2,Balance,Balanced
+03_average_f1_heatmap,8,3,CodeBERT,0.5180936416568827
+03_average_f1_heatmap,8,4,RoBERTa,0.0
+03_average_f1_heatmap,9,0,Task,Vulnerability
+03_average_f1_heatmap,9,1,Dataset Scope,Java
+03_average_f1_heatmap,9,2,Balance,Balanced
+03_average_f1_heatmap,9,3,CodeBERT,0.6046275083676386
+03_average_f1_heatmap,9,4,RoBERTa,0.4817478747850865
+03_average_f1_heatmap,10,0,Task,Vulnerability
+03_average_f1_heatmap,10,1,Dataset Scope,Java
+03_average_f1_heatmap,10,2,Balance,Unbalanced
+03_average_f1_heatmap,10,3,CodeBERT,0.48502332433096
+03_average_f1_heatmap,10,4,RoBERTa,0.48502332433096
+04_balanced_minus_unbalanced,1,0,Task,CVSS score
+04_balanced_minus_unbalanced,1,1,Model,CodeBERT
+04_balanced_minus_unbalanced,1,2,Average Precision,-0.0856214107703976
+04_balanced_minus_unbalanced,1,3,Average Recall,-0.0909090909090909
+04_balanced_minus_unbalanced,1,4,Average F1,-0.0881860589692654
+04_balanced_minus_unbalanced,1,5,Accuracy,-0.941835518474374
+04_balanced_minus_unbalanced,2,0,Task,Severity
+04_balanced_minus_unbalanced,2,1,Model,CodeBERT
+04_balanced_minus_unbalanced,2,2,Average Precision,0.026870258378514894
+04_balanced_minus_unbalanced,2,3,Average Recall,-0.060106302201974215
+04_balanced_minus_unbalanced,2,4,Average F1,-0.04698369773050709
+04_balanced_minus_unbalanced,2,5,Accuracy,-0.5332538736591179
+04_balanced_minus_unbalanced,3,0,Task,Vulnerability
+04_balanced_minus_unbalanced,3,1,Model,CodeBERT
+04_balanced_minus_unbalanced,3,2,Average Precision,0.12133323277647506
+04_balanced_minus_unbalanced,3,3,Average Recall,0.28954954338183736
+04_balanced_minus_unbalanced,3,4,Average F1,0.11960418403667855
+04_balanced_minus_unbalanced,3,5,Accuracy,-0.13182359952324196
+04_balanced_minus_unbalanced,4,0,Task,CVSS score
+04_balanced_minus_unbalanced,4,1,Model,RoBERTa
+04_balanced_minus_unbalanced,4,2,Average Precision,-0.0856214107703976
+04_balanced_minus_unbalanced,4,3,Average Recall,-0.0909090909090909
+04_balanced_minus_unbalanced,4,4,Average F1,-0.0881860589692654
+04_balanced_minus_unbalanced,4,5,Accuracy,-0.941835518474374
+04_balanced_minus_unbalanced,5,0,Task,Severity
+04_balanced_minus_unbalanced,5,1,Model,RoBERTa
+04_balanced_minus_unbalanced,5,2,Average Precision,0.008962273159724587
+04_balanced_minus_unbalanced,5,3,Average Recall,-0.1663376360415085
+04_balanced_minus_unbalanced,5,4,Average F1,-0.1364958162188705
+04_balanced_minus_unbalanced,5,5,Accuracy,-0.783313468414779
+04_balanced_minus_unbalanced,6,0,Task,Vulnerability
+04_balanced_minus_unbalanced,6,1,Model,RoBERTa
+04_balanced_minus_unbalanced,6,2,Average Precision,0.07331709303763462
+04_balanced_minus_unbalanced,6,3,Average Recall,0.19162870159453305
+04_balanced_minus_unbalanced,6,4,Average F1,-0.003275449545873499
+04_balanced_minus_unbalanced,6,5,Accuracy,-0.30178784266984493
+05_collapse_diagnostic,1,0,Dataset Scope,Java
+05_collapse_diagnostic,1,1,Task,CVSS score
+05_collapse_diagnostic,1,2,Model,CodeBERT
+05_collapse_diagnostic,1,3,Balance,Unbalanced
+05_collapse_diagnostic,1,4,Average F1,0.0881860589692654
+05_collapse_diagnostic,1,5,Accuracy,0.941835518474374
+05_collapse_diagnostic,1,6,Average Accuracy,0.989424639722613
+05_collapse_diagnostic,1,7,Accuracy-F1 gap,0.8536494595051085
+05_collapse_diagnostic,1,8,Collapse flag,False
+05_collapse_diagnostic,2,0,Dataset Scope,Java
+05_collapse_diagnostic,2,1,Task,CVSS score
+05_collapse_diagnostic,2,2,Model,RoBERTa
+05_collapse_diagnostic,2,3,Balance,Unbalanced
+05_collapse_diagnostic,2,4,Average F1,0.0881860589692654
+05_collapse_diagnostic,2,5,Accuracy,0.941835518474374
+05_collapse_diagnostic,2,6,Average Accuracy,0.989424639722613
+05_collapse_diagnostic,2,7,Accuracy-F1 gap,0.8536494595051085
+05_collapse_diagnostic,2,8,Collapse flag,False
+05_collapse_diagnostic,3,0,Dataset Scope,Java
+05_collapse_diagnostic,3,1,Task,Severity
+05_collapse_diagnostic,3,2,Model,CodeBERT
+05_collapse_diagnostic,3,3,Balance,Unbalanced
+05_collapse_diagnostic,3,4,Average F1,0.194009329732384
+05_collapse_diagnostic,3,5,Accuracy,0.941835518474374
+05_collapse_diagnostic,3,6,Average Accuracy,0.97673420738975
+05_collapse_diagnostic,3,7,Accuracy-F1 gap,0.7478261887419899
+05_collapse_diagnostic,3,8,Collapse flag,False
+05_collapse_diagnostic,4,0,Dataset Scope,Java
+05_collapse_diagnostic,4,1,Task,Severity
+05_collapse_diagnostic,4,2,Model,RoBERTa
+05_collapse_diagnostic,4,3,Balance,Unbalanced
+05_collapse_diagnostic,4,4,Average F1,0.194009329732384
+05_collapse_diagnostic,4,5,Accuracy,0.941835518474374
+05_collapse_diagnostic,4,6,Average Accuracy,0.97673420738975
+05_collapse_diagnostic,4,7,Accuracy-F1 gap,0.7478261887419899
+05_collapse_diagnostic,4,8,Collapse flag,False
+05_collapse_diagnostic,5,0,Dataset Scope,Java
+05_collapse_diagnostic,5,1,Task,Vulnerability
+05_collapse_diagnostic,5,2,Model,CodeBERT
+05_collapse_diagnostic,5,3,Balance,Unbalanced
+05_collapse_diagnostic,5,4,Average F1,0.48502332433096
+05_collapse_diagnostic,5,5,Accuracy,0.941835518474374
+05_collapse_diagnostic,5,6,Average Accuracy,0.941835518474374
+05_collapse_diagnostic,5,7,Accuracy-F1 gap,0.45681219414341395
+05_collapse_diagnostic,5,8,Collapse flag,False
+05_collapse_diagnostic,6,0,Dataset Scope,Java
+05_collapse_diagnostic,6,1,Task,Vulnerability
+05_collapse_diagnostic,6,2,Model,RoBERTa
+05_collapse_diagnostic,6,3,Balance,Unbalanced
+05_collapse_diagnostic,6,4,Average F1,0.48502332433096
+05_collapse_diagnostic,6,5,Accuracy,0.941835518474374
+05_collapse_diagnostic,6,6,Average Accuracy,0.941835518474374
+05_collapse_diagnostic,6,7,Accuracy-F1 gap,0.45681219414341395
+05_collapse_diagnostic,6,8,Collapse flag,False
+05_collapse_diagnostic,7,0,Dataset Scope,Java
+05_collapse_diagnostic,7,1,Task,Severity
+05_collapse_diagnostic,7,2,Model,CodeBERT
+05_collapse_diagnostic,7,3,Balance,Balanced
+05_collapse_diagnostic,7,4,Average F1,0.1470256320018769
+05_collapse_diagnostic,7,5,Accuracy,0.408581644815256
+05_collapse_diagnostic,7,6,Average Accuracy,0.878712753277712
+05_collapse_diagnostic,7,7,Accuracy-F1 gap,0.2615560128133791
+05_collapse_diagnostic,7,8,Collapse flag,False
+05_collapse_diagnostic,8,0,Dataset Scope,Java
+05_collapse_diagnostic,8,1,Task,Vulnerability
+05_collapse_diagnostic,8,2,Model,CodeBERT
+05_collapse_diagnostic,8,3,Balance,Balanced
+05_collapse_diagnostic,8,4,Average F1,0.6046275083676386
+05_collapse_diagnostic,8,5,Accuracy,0.810011918951132
+05_collapse_diagnostic,8,6,Average Accuracy,0.810131108462455
+05_collapse_diagnostic,8,7,Accuracy-F1 gap,0.20538441058349344
+05_collapse_diagnostic,8,8,Collapse flag,False
+05_collapse_diagnostic,9,0,Dataset Scope,C/C++
+05_collapse_diagnostic,9,1,Task,Vulnerability
+05_collapse_diagnostic,9,2,Model,CodeBERT
+05_collapse_diagnostic,9,3,Balance,Balanced
+05_collapse_diagnostic,9,4,Average F1,0.5180936416568827
+05_collapse_diagnostic,9,5,Accuracy,0.720744906321531
+05_collapse_diagnostic,9,6,Average Accuracy,0.720179727018397
+05_collapse_diagnostic,9,7,Accuracy-F1 gap,0.20265126466464833
+05_collapse_diagnostic,9,8,Collapse flag,False
+05_collapse_diagnostic,10,0,Dataset Scope,Java
+05_collapse_diagnostic,10,1,Task,Vulnerability
+05_collapse_diagnostic,10,2,Model,RoBERTa
+05_collapse_diagnostic,10,3,Balance,Balanced
+05_collapse_diagnostic,10,4,Average F1,0.4817478747850865
+05_collapse_diagnostic,10,5,Accuracy,0.640047675804529
+05_collapse_diagnostic,10,6,Average Accuracy,0.640286054827175
+05_collapse_diagnostic,10,7,Accuracy-F1 gap,0.15829980101944252
+05_collapse_diagnostic,10,8,Collapse flag,False
+05_collapse_diagnostic,11,0,Dataset Scope,C/C++
+05_collapse_diagnostic,11,1,Task,Severity
+05_collapse_diagnostic,11,2,Model,CodeBERT
+05_collapse_diagnostic,11,3,Balance,Balanced
+05_collapse_diagnostic,11,4,Average F1,0.077883051009666
+05_collapse_diagnostic,11,5,Accuracy,0.229971458445192
+05_collapse_diagnostic,11,6,Average Accuracy,0.845609969762907
+05_collapse_diagnostic,11,7,Accuracy-F1 gap,0.152088407435526
+05_collapse_diagnostic,11,8,Collapse flag,False
+05_collapse_diagnostic,12,0,Dataset Scope,Java
+05_collapse_diagnostic,12,1,Task,Severity
+05_collapse_diagnostic,12,2,Model,RoBERTa
+05_collapse_diagnostic,12,3,Balance,Balanced
+05_collapse_diagnostic,12,4,Average F1,0.0575135135135135
+05_collapse_diagnostic,12,5,Accuracy,0.158522050059595
+05_collapse_diagnostic,12,6,Average Accuracy,0.831275327771156
+05_collapse_diagnostic,12,7,Accuracy-F1 gap,0.1010085365460815
+05_collapse_diagnostic,12,8,Collapse flag,False
+05_collapse_diagnostic,13,0,Dataset Scope,C/C++
+05_collapse_diagnostic,13,1,Task,CVSS score
+05_collapse_diagnostic,13,2,Model,CodeBERT
+05_collapse_diagnostic,13,3,Balance,Balanced
+05_collapse_diagnostic,13,4,Average F1,0.0044869929581563
+05_collapse_diagnostic,13,5,Accuracy,0.0217876621358126
+05_collapse_diagnostic,13,6,Average Accuracy,0.902164636731003
+05_collapse_diagnostic,13,7,Accuracy-F1 gap,0.0173006691776563
+05_collapse_diagnostic,13,8,Collapse flag,False
+05_collapse_diagnostic,14,0,Dataset Scope,Java
+05_collapse_diagnostic,14,1,Task,CVSS score (8-class)
+05_collapse_diagnostic,14,2,Model,CodeBERT
+05_collapse_diagnostic,14,3,Balance,Balanced
+05_collapse_diagnostic,14,4,Average F1,0.0010083186286866
+05_collapse_diagnostic,14,5,Accuracy,0.0038213518032003
+05_collapse_diagnostic,14,6,Average Accuracy,0.8754776689754
+05_collapse_diagnostic,14,7,Accuracy-F1 gap,0.0028130331745137
+05_collapse_diagnostic,14,8,Collapse flag,False
+05_collapse_diagnostic,15,0,Dataset Scope,Java
+05_collapse_diagnostic,15,1,Task,CVSS score
+05_collapse_diagnostic,15,2,Model,CodeBERT
+05_collapse_diagnostic,15,3,Balance,Balanced
+05_collapse_diagnostic,15,4,Average F1,0.0
+05_collapse_diagnostic,15,5,Accuracy,0.0
+05_collapse_diagnostic,15,6,Average Accuracy,0.909090909090909
+05_collapse_diagnostic,15,7,Accuracy-F1 gap,0.0
+05_collapse_diagnostic,15,8,Collapse flag,False
+05_collapse_diagnostic,16,0,Dataset Scope,Java
+05_collapse_diagnostic,16,1,Task,CVSS score
+05_collapse_diagnostic,16,2,Model,RoBERTa
+05_collapse_diagnostic,16,3,Balance,Balanced
+05_collapse_diagnostic,16,4,Average F1,0.0
+05_collapse_diagnostic,16,5,Accuracy,0.0
+05_collapse_diagnostic,16,6,Average Accuracy,0.909090909090909
+05_collapse_diagnostic,16,7,Accuracy-F1 gap,0.0
+05_collapse_diagnostic,16,8,Collapse flag,False
+05_collapse_diagnostic,17,0,Dataset Scope,Java
+05_collapse_diagnostic,17,1,Task,CVSS score (8-class)
+05_collapse_diagnostic,17,2,Model,RoBERTa
+05_collapse_diagnostic,17,3,Balance,Balanced
+05_collapse_diagnostic,17,4,Average F1,0.0
+05_collapse_diagnostic,17,5,Accuracy,0.0
+05_collapse_diagnostic,17,6,Average Accuracy,0.875
+05_collapse_diagnostic,17,7,Accuracy-F1 gap,0.0
+05_collapse_diagnostic,17,8,Collapse flag,False
+05_collapse_diagnostic,18,0,Dataset Scope,C/C++
+05_collapse_diagnostic,18,1,Task,Vulnerability
+05_collapse_diagnostic,18,2,Model,RoBERTa
+05_collapse_diagnostic,18,3,Balance,Balanced
+05_collapse_diagnostic,18,4,Average F1,0.0
+05_collapse_diagnostic,18,5,Accuracy,0.0
+05_collapse_diagnostic,18,6,Average Accuracy,0.5
+05_collapse_diagnostic,18,7,Accuracy-F1 gap,0.0
+05_collapse_diagnostic,18,8,Collapse flag,False
+05_collapse_diagnostic,19,0,Dataset Scope,C/C++
+05_collapse_diagnostic,19,1,Task,CVSS score
+05_collapse_diagnostic,19,2,Model,RoBERTa
+05_collapse_diagnostic,19,3,Balance,Balanced
+05_collapse_diagnostic,19,4,Average F1,0.0
+05_collapse_diagnostic,19,5,Accuracy,0.0
+05_collapse_diagnostic,19,6,Average Accuracy,0.9
+05_collapse_diagnostic,19,7,Accuracy-F1 gap,0.0
+05_collapse_diagnostic,19,8,Collapse flag,False
+05_collapse_diagnostic,20,0,Dataset Scope,C/C++
+05_collapse_diagnostic,20,1,Task,Severity
+05_collapse_diagnostic,20,2,Model,RoBERTa
+05_collapse_diagnostic,20,3,Balance,Balanced
+05_collapse_diagnostic,20,4,Average F1,0.0
+05_collapse_diagnostic,20,5,Accuracy,0.0
+05_collapse_diagnostic,20,6,Average Accuracy,0.8
+05_collapse_diagnostic,20,7,Accuracy-F1 gap,0.0
+05_collapse_diagnostic,20,8,Collapse flag,False
+06_per_class_f1,1,0,Run,CodeBERT · Java · Vulnerability · Balanced
+06_per_class_f1,1,1,C0,0.3196581196581197
+06_per_class_f1,1,2,C1,0.8895968970771575
+06_per_class_f1,2,0,Run,CodeBERT · Java · CVSS score · Balanced
+06_per_class_f1,2,1,C0,0.0
+06_per_class_f1,2,2,C1,0.0
+06_per_class_f1,2,3,C2,0.0
+06_per_class_f1,2,4,C3,0.0
+06_per_class_f1,2,5,C4,0.0
+06_per_class_f1,2,6,C5,0.0
+06_per_class_f1,2,7,C6,0.0
+06_per_class_f1,2,8,C7,0.0
+06_per_class_f1,2,9,C8,0.0
+06_per_class_f1,2,10,C9,0.0
+06_per_class_f1,2,11,C10,0.0
+06_per_class_f1,3,0,Run,CodeBERT · Java · CVSS score (8-class) · Balanced
+06_per_class_f1,3,1,C0,0.0080665490294933
+06_per_class_f1,3,2,C1,0.0
+06_per_class_f1,3,3,C2,0.0
+06_per_class_f1,3,4,C3,0.0
+06_per_class_f1,3,5,C4,0.0
+06_per_class_f1,3,6,C5,0.0
+06_per_class_f1,3,7,C6,0.0
+06_per_class_f1,3,8,C7,0.0
+06_per_class_f1,4,0,Run,CodeBERT · Java · Severity · Balanced
+06_per_class_f1,4,1,C0,0.6017948266760513
+06_per_class_f1,4,2,C1,0.0
+06_per_class_f1,4,3,C2,0.0
+06_per_class_f1,4,4,C3,0.0
+06_per_class_f1,4,5,C4,0.1333333333333333
+06_per_class_f1,5,0,Run,CodeBERT · Java · Vulnerability · Unbalanced
+06_per_class_f1,5,1,C0,0.0
+06_per_class_f1,5,2,C1,0.97004664866192
+06_per_class_f1,6,0,Run,CodeBERT · Java · CVSS score · Unbalanced
+06_per_class_f1,6,1,C0,0.97004664866192
+06_per_class_f1,6,2,C1,0.0
+06_per_class_f1,6,3,C2,0.0
+06_per_class_f1,6,4,C3,0.0
+06_per_class_f1,6,5,C4,0.0
+06_per_class_f1,6,6,C5,0.0
+06_per_class_f1,6,7,C6,0.0
+06_per_class_f1,6,8,C7,0.0
+06_per_class_f1,6,9,C8,0.0
+06_per_class_f1,6,10,C9,0.0
+06_per_class_f1,6,11,C10,0.0
+06_per_class_f1,7,0,Run,CodeBERT · Java · Severity · Unbalanced
+06_per_class_f1,7,1,C0,0.97004664866192
+06_per_class_f1,7,2,C1,0.0
+06_per_class_f1,7,3,C2,0.0
+06_per_class_f1,7,4,C3,0.0
+06_per_class_f1,7,5,C4,0.0
+06_per_class_f1,8,0,Run,RoBERTa · Java · Vulnerability · Balanced
+06_per_class_f1,8,1,C0,0.1953041622198505
+06_per_class_f1,8,2,C1,0.7681915873503224
+06_per_class_f1,9,0,Run,RoBERTa · Java · CVSS score · Balanced
+06_per_class_f1,9,1,C0,0.0
+06_per_class_f1,9,2,C1,0.0
+06_per_class_f1,9,3,C2,0.0
+06_per_class_f1,9,4,C3,0.0
+06_per_class_f1,9,5,C4,0.0
+06_per_class_f1,9,6,C5,0.0
+06_per_class_f1,9,7,C6,0.0
+06_per_class_f1,9,8,C7,0.0
+06_per_class_f1,9,9,C8,0.0
+06_per_class_f1,9,10,C9,0.0
+06_per_class_f1,9,11,C10,0.0
+06_per_class_f1,10,0,Run,RoBERTa · Java · CVSS score (8-class) · Balanced
+06_per_class_f1,10,1,C0,0.0
+06_per_class_f1,10,2,C1,0.0
+06_per_class_f1,10,3,C2,0.0
+06_per_class_f1,10,4,C3,0.0
+06_per_class_f1,10,5,C4,0.0
+06_per_class_f1,10,6,C5,0.0
+06_per_class_f1,10,7,C6,0.0
+06_per_class_f1,10,8,C7,0.0
+06_per_class_f1,11,0,Run,RoBERTa · Java · Severity · Balanced
+06_per_class_f1,11,1,C0,0.2875675675675675
+06_per_class_f1,11,2,C1,0.0
+06_per_class_f1,11,3,C2,0.0
+06_per_class_f1,11,4,C3,0.0
+06_per_class_f1,11,5,C4,0.0
+06_per_class_f1,12,0,Run,RoBERTa · Java · Vulnerability · Unbalanced
+06_per_class_f1,12,1,C0,0.0
+06_per_class_f1,12,2,C1,0.97004664866192
+06_per_class_f1,13,0,Run,RoBERTa · Java · CVSS score · Unbalanced
+06_per_class_f1,13,1,C0,0.97004664866192
+06_per_class_f1,13,2,C1,0.0
+06_per_class_f1,13,3,C2,0.0
+06_per_class_f1,13,4,C3,0.0
+06_per_class_f1,13,5,C4,0.0
+06_per_class_f1,13,6,C5,0.0
+06_per_class_f1,13,7,C6,0.0
+06_per_class_f1,13,8,C7,0.0
+06_per_class_f1,13,9,C8,0.0
+06_per_class_f1,13,10,C9,0.0
+06_per_class_f1,13,11,C10,0.0
+06_per_class_f1,14,0,Run,RoBERTa · Java · Severity · Unbalanced
+06_per_class_f1,14,1,C0,0.97004664866192
+06_per_class_f1,14,2,C1,0.0
+06_per_class_f1,14,3,C2,0.0
+06_per_class_f1,14,4,C3,0.0
+06_per_class_f1,14,5,C4,0.0
+06_per_class_f1,15,0,Run,CodeBERT · C/C++ · Vulnerability · Balanced
+06_per_class_f1,15,1,C0,0.205719778899303
+06_per_class_f1,15,2,C1,0.8304675044144623
+06_per_class_f1,16,0,Run,CodeBERT · C/C++ · CVSS score · Balanced
+06_per_class_f1,16,1,C0,0.0448699295815631
+06_per_class_f1,16,2,C1,0.0
+06_per_class_f1,16,3,C2,0.0
+06_per_class_f1,16,4,C3,0.0
+06_per_class_f1,16,5,C4,0.0
+06_per_class_f1,16,6,C5,0.0
+06_per_class_f1,16,7,C6,0.0
+06_per_class_f1,16,8,C7,0.0
+06_per_class_f1,16,9,C8,0.0
+06_per_class_f1,16,10,C9,0.0
+06_per_class_f1,17,0,Run,CodeBERT · C/C++ · Severity · Balanced
+06_per_class_f1,17,1,C0,0.3894152550483299
+06_per_class_f1,17,2,C1,0.0
+06_per_class_f1,17,3,C2,0.0
+06_per_class_f1,17,4,C3,0.0
+06_per_class_f1,17,5,C4,0.0
+06_per_class_f1,18,0,Run,RoBERTa · C/C++ · Vulnerability · Balanced
+06_per_class_f1,18,1,C0,0.0
+06_per_class_f1,18,2,C1,0.0
+06_per_class_f1,19,0,Run,RoBERTa · C/C++ · CVSS score · Balanced
+06_per_class_f1,19,1,C0,0.0
+06_per_class_f1,19,2,C1,0.0
+06_per_class_f1,19,3,C2,0.0
+06_per_class_f1,19,4,C3,0.0
+06_per_class_f1,19,5,C4,0.0
+06_per_class_f1,19,6,C5,0.0
+06_per_class_f1,19,7,C6,0.0
+06_per_class_f1,19,8,C7,0.0
+06_per_class_f1,19,9,C8,0.0
+06_per_class_f1,19,10,C9,0.0
+06_per_class_f1,20,0,Run,RoBERTa · C/C++ · Severity · Balanced
+06_per_class_f1,20,1,C0,0.0
+06_per_class_f1,20,2,C1,0.0
+06_per_class_f1,20,3,C2,0.0
+06_per_class_f1,20,4,C3,0.0
+06_per_class_f1,20,5,C4,0.0
+07_java_model_metrics,1,0,Task,CVSS score
+07_java_model_metrics,1,1,Balance,Balanced
+07_java_model_metrics,1,2,Model,CodeBERT
+07_java_model_metrics,1,3,Average Precision,0.0
+07_java_model_metrics,1,4,Average Recall,0.0
+07_java_model_metrics,1,5,Average F1,0.0
+07_java_model_metrics,1,6,Accuracy,0.0
+07_java_model_metrics,2,0,Task,CVSS score
+07_java_model_metrics,2,1,Balance,Balanced
+07_java_model_metrics,2,2,Model,RoBERTa
+07_java_model_metrics,2,3,Average Precision,0.0
+07_java_model_metrics,2,4,Average Recall,0.0
+07_java_model_metrics,2,5,Average F1,0.0
+07_java_model_metrics,2,6,Accuracy,0.0
+07_java_model_metrics,3,0,Task,CVSS score
+07_java_model_metrics,3,1,Balance,Unbalanced
+07_java_model_metrics,3,2,Model,CodeBERT
+07_java_model_metrics,3,3,Average Precision,0.0856214107703976
+07_java_model_metrics,3,4,Average Recall,0.0909090909090909
+07_java_model_metrics,3,5,Average F1,0.0881860589692654
+07_java_model_metrics,3,6,Accuracy,0.941835518474374
+07_java_model_metrics,4,0,Task,CVSS score
+07_java_model_metrics,4,1,Balance,Unbalanced
+07_java_model_metrics,4,2,Model,RoBERTa
+07_java_model_metrics,4,3,Average Precision,0.0856214107703976
+07_java_model_metrics,4,4,Average Recall,0.0909090909090909
+07_java_model_metrics,4,5,Average F1,0.0881860589692654
+07_java_model_metrics,4,6,Accuracy,0.941835518474374
+07_java_model_metrics,5,0,Task,CVSS score (8-class)
+07_java_model_metrics,5,1,Balance,Balanced
+07_java_model_metrics,5,2,Model,CodeBERT
+07_java_model_metrics,5,3,Average Precision,0.125
+07_java_model_metrics,5,4,Average Recall,0.0005062009617818
+07_java_model_metrics,5,5,Average F1,0.0010083186286866
+07_java_model_metrics,5,6,Accuracy,0.0038213518032003
+07_java_model_metrics,6,0,Task,CVSS score (8-class)
+07_java_model_metrics,6,1,Balance,Balanced
+07_java_model_metrics,6,2,Model,RoBERTa
+07_java_model_metrics,6,3,Average Precision,0.0
+07_java_model_metrics,6,4,Average Recall,0.0
+07_java_model_metrics,6,5,Average F1,0.0
+07_java_model_metrics,6,6,Accuracy,0.0
+07_java_model_metrics,7,0,Task,Severity
+07_java_model_metrics,7,1,Balance,Balanced
+07_java_model_metrics,7,2,Model,CodeBERT
+07_java_model_metrics,7,3,Average Precision,0.2152373620733897
+07_java_model_metrics,7,4,Average Recall,0.1398936977980258
+07_java_model_metrics,7,5,Average F1,0.1470256320018769
+07_java_model_metrics,7,6,Accuracy,0.408581644815256
+07_java_model_metrics,8,0,Task,Severity
+07_java_model_metrics,8,1,Balance,Balanced
+07_java_model_metrics,8,2,Model,RoBERTa
+07_java_model_metrics,8,3,Average Precision,0.1973293768545994
+07_java_model_metrics,8,4,Average Recall,0.0336623639584915
+07_java_model_metrics,8,5,Average F1,0.0575135135135135
+07_java_model_metrics,8,6,Accuracy,0.158522050059595
+07_java_model_metrics,9,0,Task,Severity
+07_java_model_metrics,9,1,Balance,Unbalanced
+07_java_model_metrics,9,2,Model,CodeBERT
+07_java_model_metrics,9,3,Average Precision,0.1883671036948748
+07_java_model_metrics,9,4,Average Recall,0.2
+07_java_model_metrics,9,5,Average F1,0.194009329732384
+07_java_model_metrics,9,6,Accuracy,0.941835518474374
+07_java_model_metrics,10,0,Task,Severity
+07_java_model_metrics,10,1,Balance,Unbalanced
+07_java_model_metrics,10,2,Model,RoBERTa
+07_java_model_metrics,10,3,Average Precision,0.1883671036948748
+07_java_model_metrics,10,4,Average Recall,0.2
+07_java_model_metrics,10,5,Average F1,0.194009329732384
+07_java_model_metrics,10,6,Accuracy,0.941835518474374
+07_java_model_metrics,11,0,Task,Vulnerability
+07_java_model_metrics,11,1,Balance,Balanced
+07_java_model_metrics,11,2,Model,CodeBERT
+07_java_model_metrics,11,3,Average Precision,0.5922509920136622
+07_java_model_metrics,11,4,Average Recall,0.7895495433818374
+07_java_model_metrics,11,5,Average F1,0.6046275083676386
+07_java_model_metrics,11,6,Accuracy,0.810011918951132
+07_java_model_metrics,12,0,Task,Vulnerability
+07_java_model_metrics,12,1,Balance,Balanced
+07_java_model_metrics,12,2,Model,RoBERTa
+07_java_model_metrics,12,3,Average Precision,0.5442348522748217
+07_java_model_metrics,12,4,Average Recall,0.691628701594533
+07_java_model_metrics,12,5,Average F1,0.4817478747850865
+07_java_model_metrics,12,6,Accuracy,0.640047675804529
+07_java_model_metrics,13,0,Task,Vulnerability
+07_java_model_metrics,13,1,Balance,Unbalanced
+07_java_model_metrics,13,2,Model,CodeBERT
+07_java_model_metrics,13,3,Average Precision,0.4709177592371871
+07_java_model_metrics,13,4,Average Recall,0.5
+07_java_model_metrics,13,5,Average F1,0.48502332433096
+07_java_model_metrics,13,6,Accuracy,0.941835518474374
+07_java_model_metrics,14,0,Task,Vulnerability
+07_java_model_metrics,14,1,Balance,Unbalanced
+07_java_model_metrics,14,2,Model,RoBERTa
+07_java_model_metrics,14,3,Average Precision,0.4709177592371871
+07_java_model_metrics,14,4,Average Recall,0.5
+07_java_model_metrics,14,5,Average F1,0.48502332433096
+07_java_model_metrics,14,6,Accuracy,0.941835518474374
+08_java_codebert_minus_roberta,1,0,Task,CVSS score
+08_java_codebert_minus_roberta,1,1,Balance,Balanced
+08_java_codebert_minus_roberta,1,2,Average Precision,0.0
+08_java_codebert_minus_roberta,1,3,Average Recall,0.0
+08_java_codebert_minus_roberta,1,4,Average F1,0.0
+08_java_codebert_minus_roberta,1,5,Accuracy,0.0
+08_java_codebert_minus_roberta,2,0,Task,CVSS score
+08_java_codebert_minus_roberta,2,1,Balance,Unbalanced
+08_java_codebert_minus_roberta,2,2,Average Precision,0.0
+08_java_codebert_minus_roberta,2,3,Average Recall,0.0
+08_java_codebert_minus_roberta,2,4,Average F1,0.0
+08_java_codebert_minus_roberta,2,5,Accuracy,0.0
+08_java_codebert_minus_roberta,3,0,Task,CVSS score (8-class)
+08_java_codebert_minus_roberta,3,1,Balance,Balanced
+08_java_codebert_minus_roberta,3,2,Average Precision,0.125
+08_java_codebert_minus_roberta,3,3,Average Recall,0.0005062009617818
+08_java_codebert_minus_roberta,3,4,Average F1,0.0010083186286866
+08_java_codebert_minus_roberta,3,5,Accuracy,0.0038213518032003
+08_java_codebert_minus_roberta,4,0,Task,Severity
+08_java_codebert_minus_roberta,4,1,Balance,Balanced
+08_java_codebert_minus_roberta,4,2,Average Precision,0.017907985218790307
+08_java_codebert_minus_roberta,4,3,Average Recall,0.10623133383953429
+08_java_codebert_minus_roberta,4,4,Average F1,0.0895121184883634
+08_java_codebert_minus_roberta,4,5,Accuracy,0.250059594755661
+08_java_codebert_minus_roberta,5,0,Task,Severity
+08_java_codebert_minus_roberta,5,1,Balance,Unbalanced
+08_java_codebert_minus_roberta,5,2,Average Precision,0.0
+08_java_codebert_minus_roberta,5,3,Average Recall,0.0
+08_java_codebert_minus_roberta,5,4,Average F1,0.0
+08_java_codebert_minus_roberta,5,5,Accuracy,0.0
+08_java_codebert_minus_roberta,6,0,Task,Vulnerability
+08_java_codebert_minus_roberta,6,1,Balance,Balanced
+08_java_codebert_minus_roberta,6,2,Average Precision,0.048016139738840447
+08_java_codebert_minus_roberta,6,3,Average Recall,0.09792084178730431
+08_java_codebert_minus_roberta,6,4,Average F1,0.12287963358255205
+08_java_codebert_minus_roberta,6,5,Accuracy,0.16996424314660297
+08_java_codebert_minus_roberta,7,0,Task,Vulnerability
+08_java_codebert_minus_roberta,7,1,Balance,Unbalanced
+08_java_codebert_minus_roberta,7,2,Average Precision,0.0
+08_java_codebert_minus_roberta,7,3,Average Recall,0.0
+08_java_codebert_minus_roberta,7,4,Average F1,0.0
+08_java_codebert_minus_roberta,7,5,Accuracy,0.0
+09_best_run_per_scope_task,1,0,Dataset Scope,C/C++
+09_best_run_per_scope_task,1,1,Task,CVSS score
+09_best_run_per_scope_task,1,2,Training Name,c_megavul/CodeBERT_balanced_score
+09_best_run_per_scope_task,1,3,Average F1,0.0044869929581563
+09_best_run_per_scope_task,2,0,Dataset Scope,C/C++
+09_best_run_per_scope_task,2,1,Task,Severity
+09_best_run_per_scope_task,2,2,Training Name,c_megavul/CodeBERT_balanced_severity
+09_best_run_per_scope_task,2,3,Average F1,0.077883051009666
+09_best_run_per_scope_task,3,0,Dataset Scope,C/C++
+09_best_run_per_scope_task,3,1,Task,Vulnerability
+09_best_run_per_scope_task,3,2,Training Name,c_megavul/CodeBERT_balanced_is_vul
+09_best_run_per_scope_task,3,3,Average F1,0.5180936416568827
+09_best_run_per_scope_task,4,0,Dataset Scope,Java
+09_best_run_per_scope_task,4,1,Task,CVSS score
+09_best_run_per_scope_task,4,2,Training Name,CodeBERT_unbalanced_score
+09_best_run_per_scope_task,4,3,Average F1,0.0881860589692654
+09_best_run_per_scope_task,5,0,Dataset Scope,Java
+09_best_run_per_scope_task,5,1,Task,CVSS score (8-class)
+09_best_run_per_scope_task,5,2,Training Name,CodeBERT_balanced_score_8class
+09_best_run_per_scope_task,5,3,Average F1,0.0010083186286866
+09_best_run_per_scope_task,6,0,Dataset Scope,Java
+09_best_run_per_scope_task,6,1,Task,Severity
+09_best_run_per_scope_task,6,2,Training Name,CodeBERT_unbalanced_severity
+09_best_run_per_scope_task,6,3,Average F1,0.194009329732384
+09_best_run_per_scope_task,7,0,Dataset Scope,Java
+09_best_run_per_scope_task,7,1,Task,Vulnerability
+09_best_run_per_scope_task,7,2,Training Name,CodeBERT_balanced_is_vul
+09_best_run_per_scope_task,7,3,Average F1,0.6046275083676386

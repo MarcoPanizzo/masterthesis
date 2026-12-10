@@ -1,0 +1,14 @@
+**
+!pipeline/
+!pipeline/**
+!clusterOperations/
+!clusterOperations/dual_head_training/
+!clusterOperations/dual_head_training/dual_head_common.py
+!clusterOperations/bestModels/
+!clusterOperations/bestModels/codebert_java_vul_all/
+!clusterOperations/bestModels/codebert_java_vul_all/best_model/
+!clusterOperations/bestModels/codebert_java_vul_all/best_model/**
+!clusterOperations/bestModels/codebert_java_severity_vulnerable/
+!clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model/
+!clusterOperations/bestModels/codebert_java_severity_vulnerable/best_model/**
+

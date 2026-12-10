@@ -1,0 +1,23 @@
+model,balance,macro_precision,macro_recall,macro_f1,accuracy,dataset,scope,source,configuration
+CodeBERT,Balanced,0.215237,0.139894,0.147026,0.408582,Combined/legacy,Legacy formulation,Beyond Balance,CodeBERT – Balanced
+CodeBERT,Unbalanced,0.188367,0.2,0.194009,0.941836,Combined/legacy,Legacy formulation,Beyond Balance,CodeBERT – Unbalanced
+RoBERTa,Balanced,0.197329,0.033662,0.057514,0.158522,Combined/legacy,Legacy formulation,Beyond Balance,RoBERTa – Balanced
+RoBERTa,Unbalanced,0.188367,0.2,0.194009,0.941836,Combined/legacy,Legacy formulation,Beyond Balance,RoBERTa – Unbalanced
+,Balanced,0.198343,0.048455,0.077883,0.229971,Combined/legacy,Legacy formulation,Beyond Balance,
+,Balanced,0.0,0.0,0.0,0.0,Combined/legacy,Legacy formulation,Beyond Balance,
+CodeBERT,Unweighted,0.290483,0.301885,0.193318,0.365401,C/C++,Vulnerable only,New single-task,CodeBERT – C/C++ – Vulnerable only – Unweighted
+CodeBERT,Unweighted,0.192999,0.277778,0.210445,0.438202,Java,Vulnerable only,New single-task,CodeBERT – Java – Vulnerable only – Unweighted
+RoBERTa,Unweighted,0.284571,0.308877,0.21126,0.376371,C/C++,Vulnerable only,New single-task,RoBERTa – C/C++ – Vulnerable only – Unweighted
+RoBERTa,Unweighted,0.245328,0.317361,0.264076,0.488764,Java,Vulnerable only,New single-task,RoBERTa – Java – Vulnerable only – Unweighted
+CodeBERT,Focal,0.261543,0.256833,0.230371,0.933276,C/C++,All data,New single-task,CodeBERT – C/C++ – All data – Focal
+CodeBERT,Focal,0.24472,0.325779,0.200699,0.347679,C/C++,Vulnerable only,New single-task,CodeBERT – C/C++ – Vulnerable only – Focal
+CodeBERT,Focal,0.224739,0.222844,0.223442,0.937952,Java,All data,New single-task,CodeBERT – Java – All data – Focal
+CodeBERT,Focal,0.413681,0.337738,0.324138,0.477528,Java,Vulnerable only,New single-task,CodeBERT – Java – Vulnerable only – Focal
+RoBERTa,Focal,0.23683,0.231507,0.221589,0.941865,C/C++,All data,New single-task,RoBERTa – C/C++ – All data – Focal
+RoBERTa,Focal,0.269261,0.284105,0.206709,0.337553,C/C++,Vulnerable only,New single-task,RoBERTa – C/C++ – Vulnerable only – Focal
+RoBERTa,Focal,0.230931,0.213862,0.218471,0.940802,Java,All data,New single-task,RoBERTa – Java – All data – Focal
+RoBERTa,Focal,0.337192,0.294583,0.280277,0.421348,Java,Vulnerable only,New single-task,RoBERTa – Java – Vulnerable only – Focal
+CodeBERT,Unweighted,0.228549,0.20275,0.201804,0.965499,C/C++,All data,New single-task,CodeBERT – C/C++ – All data – Unweighted
+CodeBERT,Unweighted,0.19223,0.199817,0.19595,0.960096,Java,All data,New single-task,CodeBERT – Java – All data – Unweighted
+RoBERTa,Unweighted,0.243191,0.200929,0.198394,0.965788,C/C++,All data,New single-task,RoBERTa – C/C++ – All data – Unweighted
+RoBERTa,Unweighted,0.192195,0.2,0.19602,0.960973,Java,All data,New single-task,RoBERTa – Java – All data – Unweighted

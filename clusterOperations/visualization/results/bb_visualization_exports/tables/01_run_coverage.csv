@@ -1,0 +1,8 @@
+Dataset Scope,Task,Balanced,Unbalanced
+C/C++,CVSS score,2,0
+C/C++,Severity,2,0
+C/C++,Vulnerability,2,0
+Java,CVSS score,2,2
+Java,CVSS score (8-class),2,0
+Java,Severity,2,2
+Java,Vulnerability,2,2

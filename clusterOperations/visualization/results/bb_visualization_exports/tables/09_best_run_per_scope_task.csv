@@ -1,0 +1,8 @@
+Dataset Scope,Task,Training Name,Average F1
+C/C++,CVSS score,c_megavul/CodeBERT_balanced_score,0.0044869929581563
+C/C++,Severity,c_megavul/CodeBERT_balanced_severity,0.077883051009666
+C/C++,Vulnerability,c_megavul/CodeBERT_balanced_is_vul,0.5180936416568827
+Java,CVSS score,CodeBERT_unbalanced_score,0.0881860589692654
+Java,CVSS score (8-class),CodeBERT_balanced_score_8class,0.0010083186286866
+Java,Severity,CodeBERT_unbalanced_severity,0.194009329732384
+Java,Vulnerability,CodeBERT_balanced_is_vul,0.6046275083676386

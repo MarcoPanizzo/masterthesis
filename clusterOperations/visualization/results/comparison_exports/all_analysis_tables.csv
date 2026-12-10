@@ -1,0 +1,1831 @@
+source_table,source_row,source_field,field_value
+best_configurations_by_metric.csv,0,task_family,CVSS score
+best_configurations_by_metric.csv,1,task_family,CVSS score
+best_configurations_by_metric.csv,2,task_family,CVSS score
+best_configurations_by_metric.csv,3,task_family,CVSS score
+best_configurations_by_metric.csv,4,task_family,Severity
+best_configurations_by_metric.csv,5,task_family,Severity
+best_configurations_by_metric.csv,6,task_family,Severity
+best_configurations_by_metric.csv,7,task_family,Severity
+best_configurations_by_metric.csv,8,task_family,Vulnerability
+best_configurations_by_metric.csv,9,task_family,Vulnerability
+best_configurations_by_metric.csv,10,task_family,Vulnerability
+best_configurations_by_metric.csv,11,task_family,Vulnerability
+best_configurations_by_metric.csv,0,dataset,C/C++
+best_configurations_by_metric.csv,1,dataset,Java
+best_configurations_by_metric.csv,2,dataset,C/C++
+best_configurations_by_metric.csv,3,dataset,Java
+best_configurations_by_metric.csv,4,dataset,C/C++
+best_configurations_by_metric.csv,5,dataset,Java
+best_configurations_by_metric.csv,6,dataset,C/C++
+best_configurations_by_metric.csv,7,dataset,Java
+best_configurations_by_metric.csv,8,dataset,C/C++
+best_configurations_by_metric.csv,9,dataset,Java
+best_configurations_by_metric.csv,10,dataset,C/C++
+best_configurations_by_metric.csv,11,dataset,Java
+best_configurations_by_metric.csv,0,selection_metric,MAE (CVSS)
+best_configurations_by_metric.csv,1,selection_metric,MAE (CVSS)
+best_configurations_by_metric.csv,2,selection_metric,Spearman ρ
+best_configurations_by_metric.csv,3,selection_metric,Spearman ρ
+best_configurations_by_metric.csv,4,selection_metric,MCC
+best_configurations_by_metric.csv,5,selection_metric,MCC
+best_configurations_by_metric.csv,6,selection_metric,Macro F1
+best_configurations_by_metric.csv,7,selection_metric,Macro F1
+best_configurations_by_metric.csv,8,selection_metric,F1
+best_configurations_by_metric.csv,9,selection_metric,F1
+best_configurations_by_metric.csv,10,selection_metric,PR-AUC
+best_configurations_by_metric.csv,11,selection_metric,PR-AUC
+best_configurations_by_metric.csv,0,model,CodeBERT
+best_configurations_by_metric.csv,1,model,CodeBERT
+best_configurations_by_metric.csv,2,model,CodeBERT
+best_configurations_by_metric.csv,3,model,CodeBERT
+best_configurations_by_metric.csv,4,model,CodeBERT
+best_configurations_by_metric.csv,5,model,RoBERTa
+best_configurations_by_metric.csv,6,model,CodeBERT
+best_configurations_by_metric.csv,7,model,CodeBERT
+best_configurations_by_metric.csv,8,model,CodeBERT
+best_configurations_by_metric.csv,9,model,CodeBERT
+best_configurations_by_metric.csv,10,model,CodeBERT
+best_configurations_by_metric.csv,11,model,CodeBERT
+best_configurations_by_metric.csv,0,scope,Vulnerable only
+best_configurations_by_metric.csv,1,scope,Vulnerable only
+best_configurations_by_metric.csv,2,scope,Vulnerable only
+best_configurations_by_metric.csv,3,scope,All data
+best_configurations_by_metric.csv,4,scope,All data
+best_configurations_by_metric.csv,5,scope,Vulnerable only
+best_configurations_by_metric.csv,6,scope,All data
+best_configurations_by_metric.csv,7,scope,Vulnerable only
+best_configurations_by_metric.csv,8,scope,All data
+best_configurations_by_metric.csv,9,scope,All data
+best_configurations_by_metric.csv,10,scope,All data
+best_configurations_by_metric.csv,11,scope,All data
+best_configurations_by_metric.csv,0,balance,Focal
+best_configurations_by_metric.csv,1,balance,Unweighted
+best_configurations_by_metric.csv,2,balance,Unweighted
+best_configurations_by_metric.csv,3,balance,Unweighted
+best_configurations_by_metric.csv,4,balance,Focal
+best_configurations_by_metric.csv,5,balance,Unweighted
+best_configurations_by_metric.csv,6,balance,Focal
+best_configurations_by_metric.csv,7,balance,Focal
+best_configurations_by_metric.csv,8,balance,Focal
+best_configurations_by_metric.csv,9,balance,Focal
+best_configurations_by_metric.csv,10,balance,Focal
+best_configurations_by_metric.csv,11,balance,Focal
+best_configurations_by_metric.csv,0,value,1.453445
+best_configurations_by_metric.csv,1,value,1.620426
+best_configurations_by_metric.csv,2,value,0.145737
+best_configurations_by_metric.csv,3,value,0.261162
+best_configurations_by_metric.csv,4,value,0.104681
+best_configurations_by_metric.csv,5,value,0.199281
+best_configurations_by_metric.csv,6,value,0.230371
+best_configurations_by_metric.csv,7,value,0.324138
+best_configurations_by_metric.csv,8,value,0.215622
+best_configurations_by_metric.csv,9,value,0.257511
+best_configurations_by_metric.csv,10,value,0.144455
+best_configurations_by_metric.csv,11,value,0.167453
+best_configurations_by_metric.csv,0,run_id,results_single_task_comparison/codebert_c_cpp_score_vulnerable
+best_configurations_by_metric.csv,1,run_id,results_vuln_only_unbalanced/codebert_java_score
+best_configurations_by_metric.csv,2,run_id,results_vuln_only_score/codebert_c_cpp_single_score
+best_configurations_by_metric.csv,3,run_id,results_single_task/codebert_java_single_score
+best_configurations_by_metric.csv,4,run_id,results_single_task_comparison/codebert_c_cpp_severity_all
+best_configurations_by_metric.csv,5,run_id,results_vuln_only_unbalanced/roberta_java_severity
+best_configurations_by_metric.csv,6,run_id,results_single_task_comparison/codebert_c_cpp_severity_all
+best_configurations_by_metric.csv,7,run_id,results_single_task_comparison/codebert_java_severity_vulnerable
+best_configurations_by_metric.csv,8,run_id,results_single_task_comparison/codebert_c_cpp_vul_all
+best_configurations_by_metric.csv,9,run_id,results_single_task_comparison/codebert_java_vul_all
+best_configurations_by_metric.csv,10,run_id,results_single_task_comparison/codebert_c_cpp_vul_all
+best_configurations_by_metric.csv,11,run_id,results_single_task_comparison/codebert_java_vul_all
+beyond_balance_severity_comparison.csv,0,model,CodeBERT
+beyond_balance_severity_comparison.csv,1,model,CodeBERT
+beyond_balance_severity_comparison.csv,2,model,RoBERTa
+beyond_balance_severity_comparison.csv,3,model,RoBERTa
+beyond_balance_severity_comparison.csv,4,model,
+beyond_balance_severity_comparison.csv,5,model,
+beyond_balance_severity_comparison.csv,6,model,CodeBERT
+beyond_balance_severity_comparison.csv,7,model,CodeBERT
+beyond_balance_severity_comparison.csv,8,model,RoBERTa
+beyond_balance_severity_comparison.csv,9,model,RoBERTa
+beyond_balance_severity_comparison.csv,10,model,CodeBERT
+beyond_balance_severity_comparison.csv,11,model,CodeBERT
+beyond_balance_severity_comparison.csv,12,model,CodeBERT
+beyond_balance_severity_comparison.csv,13,model,CodeBERT
+beyond_balance_severity_comparison.csv,14,model,RoBERTa
+beyond_balance_severity_comparison.csv,15,model,RoBERTa
+beyond_balance_severity_comparison.csv,16,model,RoBERTa
+beyond_balance_severity_comparison.csv,17,model,RoBERTa
+beyond_balance_severity_comparison.csv,18,model,CodeBERT
+beyond_balance_severity_comparison.csv,19,model,CodeBERT
+beyond_balance_severity_comparison.csv,20,model,RoBERTa
+beyond_balance_severity_comparison.csv,21,model,RoBERTa
+beyond_balance_severity_comparison.csv,0,balance,Balanced
+beyond_balance_severity_comparison.csv,1,balance,Unbalanced
+beyond_balance_severity_comparison.csv,2,balance,Balanced
+beyond_balance_severity_comparison.csv,3,balance,Unbalanced
+beyond_balance_severity_comparison.csv,4,balance,Balanced
+beyond_balance_severity_comparison.csv,5,balance,Balanced
+beyond_balance_severity_comparison.csv,6,balance,Unweighted
+beyond_balance_severity_comparison.csv,7,balance,Unweighted
+beyond_balance_severity_comparison.csv,8,balance,Unweighted
+beyond_balance_severity_comparison.csv,9,balance,Unweighted
+beyond_balance_severity_comparison.csv,10,balance,Focal
+beyond_balance_severity_comparison.csv,11,balance,Focal
+beyond_balance_severity_comparison.csv,12,balance,Focal
+beyond_balance_severity_comparison.csv,13,balance,Focal
+beyond_balance_severity_comparison.csv,14,balance,Focal
+beyond_balance_severity_comparison.csv,15,balance,Focal
+beyond_balance_severity_comparison.csv,16,balance,Focal
+beyond_balance_severity_comparison.csv,17,balance,Focal
+beyond_balance_severity_comparison.csv,18,balance,Unweighted
+beyond_balance_severity_comparison.csv,19,balance,Unweighted
+beyond_balance_severity_comparison.csv,20,balance,Unweighted
+beyond_balance_severity_comparison.csv,21,balance,Unweighted
+beyond_balance_severity_comparison.csv,0,macro_precision,0.215237
+beyond_balance_severity_comparison.csv,1,macro_precision,0.188367
+beyond_balance_severity_comparison.csv,2,macro_precision,0.197329
+beyond_balance_severity_comparison.csv,3,macro_precision,0.188367
+beyond_balance_severity_comparison.csv,4,macro_precision,0.198343
+beyond_balance_severity_comparison.csv,5,macro_precision,0.0
+beyond_balance_severity_comparison.csv,6,macro_precision,0.290483
+beyond_balance_severity_comparison.csv,7,macro_precision,0.192999
+beyond_balance_severity_comparison.csv,8,macro_precision,0.284571
+beyond_balance_severity_comparison.csv,9,macro_precision,0.245328
+beyond_balance_severity_comparison.csv,10,macro_precision,0.261543
+beyond_balance_severity_comparison.csv,11,macro_precision,0.24472
+beyond_balance_severity_comparison.csv,12,macro_precision,0.224739
+beyond_balance_severity_comparison.csv,13,macro_precision,0.413681
+beyond_balance_severity_comparison.csv,14,macro_precision,0.23683
+beyond_balance_severity_comparison.csv,15,macro_precision,0.269261
+beyond_balance_severity_comparison.csv,16,macro_precision,0.230931
+beyond_balance_severity_comparison.csv,17,macro_precision,0.337192
+beyond_balance_severity_comparison.csv,18,macro_precision,0.228549
+beyond_balance_severity_comparison.csv,19,macro_precision,0.19223
+beyond_balance_severity_comparison.csv,20,macro_precision,0.243191
+beyond_balance_severity_comparison.csv,21,macro_precision,0.192195
+beyond_balance_severity_comparison.csv,0,macro_recall,0.139894
+beyond_balance_severity_comparison.csv,1,macro_recall,0.2
+beyond_balance_severity_comparison.csv,2,macro_recall,0.033662
+beyond_balance_severity_comparison.csv,3,macro_recall,0.2
+beyond_balance_severity_comparison.csv,4,macro_recall,0.048455
+beyond_balance_severity_comparison.csv,5,macro_recall,0.0
+beyond_balance_severity_comparison.csv,6,macro_recall,0.301885
+beyond_balance_severity_comparison.csv,7,macro_recall,0.277778
+beyond_balance_severity_comparison.csv,8,macro_recall,0.308877
+beyond_balance_severity_comparison.csv,9,macro_recall,0.317361
+beyond_balance_severity_comparison.csv,10,macro_recall,0.256833
+beyond_balance_severity_comparison.csv,11,macro_recall,0.325779
+beyond_balance_severity_comparison.csv,12,macro_recall,0.222844
+beyond_balance_severity_comparison.csv,13,macro_recall,0.337738
+beyond_balance_severity_comparison.csv,14,macro_recall,0.231507
+beyond_balance_severity_comparison.csv,15,macro_recall,0.284105
+beyond_balance_severity_comparison.csv,16,macro_recall,0.213862
+beyond_balance_severity_comparison.csv,17,macro_recall,0.294583
+beyond_balance_severity_comparison.csv,18,macro_recall,0.20275
+beyond_balance_severity_comparison.csv,19,macro_recall,0.199817
+beyond_balance_severity_comparison.csv,20,macro_recall,0.200929
+beyond_balance_severity_comparison.csv,21,macro_recall,0.2
+beyond_balance_severity_comparison.csv,0,macro_f1,0.147026
+beyond_balance_severity_comparison.csv,1,macro_f1,0.194009
+beyond_balance_severity_comparison.csv,2,macro_f1,0.057514
+beyond_balance_severity_comparison.csv,3,macro_f1,0.194009
+beyond_balance_severity_comparison.csv,4,macro_f1,0.077883
+beyond_balance_severity_comparison.csv,5,macro_f1,0.0
+beyond_balance_severity_comparison.csv,6,macro_f1,0.193318
+beyond_balance_severity_comparison.csv,7,macro_f1,0.210445
+beyond_balance_severity_comparison.csv,8,macro_f1,0.21126
+beyond_balance_severity_comparison.csv,9,macro_f1,0.264076
+beyond_balance_severity_comparison.csv,10,macro_f1,0.230371
+beyond_balance_severity_comparison.csv,11,macro_f1,0.200699
+beyond_balance_severity_comparison.csv,12,macro_f1,0.223442
+beyond_balance_severity_comparison.csv,13,macro_f1,0.324138
+beyond_balance_severity_comparison.csv,14,macro_f1,0.221589
+beyond_balance_severity_comparison.csv,15,macro_f1,0.206709
+beyond_balance_severity_comparison.csv,16,macro_f1,0.218471
+beyond_balance_severity_comparison.csv,17,macro_f1,0.280277
+beyond_balance_severity_comparison.csv,18,macro_f1,0.201804
+beyond_balance_severity_comparison.csv,19,macro_f1,0.19595
+beyond_balance_severity_comparison.csv,20,macro_f1,0.198394
+beyond_balance_severity_comparison.csv,21,macro_f1,0.19602
+beyond_balance_severity_comparison.csv,0,accuracy,0.408582
+beyond_balance_severity_comparison.csv,1,accuracy,0.941836
+beyond_balance_severity_comparison.csv,2,accuracy,0.158522
+beyond_balance_severity_comparison.csv,3,accuracy,0.941836
+beyond_balance_severity_comparison.csv,4,accuracy,0.229971
+beyond_balance_severity_comparison.csv,5,accuracy,0.0
+beyond_balance_severity_comparison.csv,6,accuracy,0.365401
+beyond_balance_severity_comparison.csv,7,accuracy,0.438202
+beyond_balance_severity_comparison.csv,8,accuracy,0.376371
+beyond_balance_severity_comparison.csv,9,accuracy,0.488764
+beyond_balance_severity_comparison.csv,10,accuracy,0.933276
+beyond_balance_severity_comparison.csv,11,accuracy,0.347679
+beyond_balance_severity_comparison.csv,12,accuracy,0.937952
+beyond_balance_severity_comparison.csv,13,accuracy,0.477528
+beyond_balance_severity_comparison.csv,14,accuracy,0.941865
+beyond_balance_severity_comparison.csv,15,accuracy,0.337553
+beyond_balance_severity_comparison.csv,16,accuracy,0.940802
+beyond_balance_severity_comparison.csv,17,accuracy,0.421348
+beyond_balance_severity_comparison.csv,18,accuracy,0.965499
+beyond_balance_severity_comparison.csv,19,accuracy,0.960096
+beyond_balance_severity_comparison.csv,20,accuracy,0.965788
+beyond_balance_severity_comparison.csv,21,accuracy,0.960973
+beyond_balance_severity_comparison.csv,0,dataset,Combined/legacy
+beyond_balance_severity_comparison.csv,1,dataset,Combined/legacy
+beyond_balance_severity_comparison.csv,2,dataset,Combined/legacy
+beyond_balance_severity_comparison.csv,3,dataset,Combined/legacy
+beyond_balance_severity_comparison.csv,4,dataset,Combined/legacy
+beyond_balance_severity_comparison.csv,5,dataset,Combined/legacy
+beyond_balance_severity_comparison.csv,6,dataset,C/C++
+beyond_balance_severity_comparison.csv,7,dataset,Java
+beyond_balance_severity_comparison.csv,8,dataset,C/C++
+beyond_balance_severity_comparison.csv,9,dataset,Java
+beyond_balance_severity_comparison.csv,10,dataset,C/C++
+beyond_balance_severity_comparison.csv,11,dataset,C/C++
+beyond_balance_severity_comparison.csv,12,dataset,Java
+beyond_balance_severity_comparison.csv,13,dataset,Java
+beyond_balance_severity_comparison.csv,14,dataset,C/C++
+beyond_balance_severity_comparison.csv,15,dataset,C/C++
+beyond_balance_severity_comparison.csv,16,dataset,Java
+beyond_balance_severity_comparison.csv,17,dataset,Java
+beyond_balance_severity_comparison.csv,18,dataset,C/C++
+beyond_balance_severity_comparison.csv,19,dataset,Java
+beyond_balance_severity_comparison.csv,20,dataset,C/C++
+beyond_balance_severity_comparison.csv,21,dataset,Java
+beyond_balance_severity_comparison.csv,0,scope,Legacy formulation
+beyond_balance_severity_comparison.csv,1,scope,Legacy formulation
+beyond_balance_severity_comparison.csv,2,scope,Legacy formulation
+beyond_balance_severity_comparison.csv,3,scope,Legacy formulation
+beyond_balance_severity_comparison.csv,4,scope,Legacy formulation
+beyond_balance_severity_comparison.csv,5,scope,Legacy formulation
+beyond_balance_severity_comparison.csv,6,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,7,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,8,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,9,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,10,scope,All data
+beyond_balance_severity_comparison.csv,11,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,12,scope,All data
+beyond_balance_severity_comparison.csv,13,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,14,scope,All data
+beyond_balance_severity_comparison.csv,15,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,16,scope,All data
+beyond_balance_severity_comparison.csv,17,scope,Vulnerable only
+beyond_balance_severity_comparison.csv,18,scope,All data
+beyond_balance_severity_comparison.csv,19,scope,All data
+beyond_balance_severity_comparison.csv,20,scope,All data
+beyond_balance_severity_comparison.csv,21,scope,All data
+beyond_balance_severity_comparison.csv,0,source,Beyond Balance
+beyond_balance_severity_comparison.csv,1,source,Beyond Balance
+beyond_balance_severity_comparison.csv,2,source,Beyond Balance
+beyond_balance_severity_comparison.csv,3,source,Beyond Balance
+beyond_balance_severity_comparison.csv,4,source,Beyond Balance
+beyond_balance_severity_comparison.csv,5,source,Beyond Balance
+beyond_balance_severity_comparison.csv,6,source,New single-task
+beyond_balance_severity_comparison.csv,7,source,New single-task
+beyond_balance_severity_comparison.csv,8,source,New single-task
+beyond_balance_severity_comparison.csv,9,source,New single-task
+beyond_balance_severity_comparison.csv,10,source,New single-task
+beyond_balance_severity_comparison.csv,11,source,New single-task
+beyond_balance_severity_comparison.csv,12,source,New single-task
+beyond_balance_severity_comparison.csv,13,source,New single-task
+beyond_balance_severity_comparison.csv,14,source,New single-task
+beyond_balance_severity_comparison.csv,15,source,New single-task
+beyond_balance_severity_comparison.csv,16,source,New single-task
+beyond_balance_severity_comparison.csv,17,source,New single-task
+beyond_balance_severity_comparison.csv,18,source,New single-task
+beyond_balance_severity_comparison.csv,19,source,New single-task
+beyond_balance_severity_comparison.csv,20,source,New single-task
+beyond_balance_severity_comparison.csv,21,source,New single-task
+beyond_balance_severity_comparison.csv,0,configuration,CodeBERT – Balanced
+beyond_balance_severity_comparison.csv,1,configuration,CodeBERT – Unbalanced
+beyond_balance_severity_comparison.csv,2,configuration,RoBERTa – Balanced
+beyond_balance_severity_comparison.csv,3,configuration,RoBERTa – Unbalanced
+beyond_balance_severity_comparison.csv,4,configuration,
+beyond_balance_severity_comparison.csv,5,configuration,
+beyond_balance_severity_comparison.csv,6,configuration,CodeBERT – C/C++ – Vulnerable only – Unweighted
+beyond_balance_severity_comparison.csv,7,configuration,CodeBERT – Java – Vulnerable only – Unweighted
+beyond_balance_severity_comparison.csv,8,configuration,RoBERTa – C/C++ – Vulnerable only – Unweighted
+beyond_balance_severity_comparison.csv,9,configuration,RoBERTa – Java – Vulnerable only – Unweighted
+beyond_balance_severity_comparison.csv,10,configuration,CodeBERT – C/C++ – All data – Focal
+beyond_balance_severity_comparison.csv,11,configuration,CodeBERT – C/C++ – Vulnerable only – Focal
+beyond_balance_severity_comparison.csv,12,configuration,CodeBERT – Java – All data – Focal
+beyond_balance_severity_comparison.csv,13,configuration,CodeBERT – Java – Vulnerable only – Focal
+beyond_balance_severity_comparison.csv,14,configuration,RoBERTa – C/C++ – All data – Focal
+beyond_balance_severity_comparison.csv,15,configuration,RoBERTa – C/C++ – Vulnerable only – Focal
+beyond_balance_severity_comparison.csv,16,configuration,RoBERTa – Java – All data – Focal
+beyond_balance_severity_comparison.csv,17,configuration,RoBERTa – Java – Vulnerable only – Focal
+beyond_balance_severity_comparison.csv,18,configuration,CodeBERT – C/C++ – All data – Unweighted
+beyond_balance_severity_comparison.csv,19,configuration,CodeBERT – Java – All data – Unweighted
+beyond_balance_severity_comparison.csv,20,configuration,RoBERTa – C/C++ – All data – Unweighted
+beyond_balance_severity_comparison.csv,21,configuration,RoBERTa – Java – All data – Unweighted
+beyond_balance_vulnerability_comparison.csv,0,model,CodeBERT
+beyond_balance_vulnerability_comparison.csv,1,model,CodeBERT
+beyond_balance_vulnerability_comparison.csv,2,model,RoBERTa
+beyond_balance_vulnerability_comparison.csv,3,model,RoBERTa
+beyond_balance_vulnerability_comparison.csv,4,model,
+beyond_balance_vulnerability_comparison.csv,5,model,
+beyond_balance_vulnerability_comparison.csv,6,model,CodeBERT
+beyond_balance_vulnerability_comparison.csv,7,model,CodeBERT
+beyond_balance_vulnerability_comparison.csv,8,model,RoBERTa
+beyond_balance_vulnerability_comparison.csv,9,model,RoBERTa
+beyond_balance_vulnerability_comparison.csv,10,model,CodeBERT
+beyond_balance_vulnerability_comparison.csv,11,model,CodeBERT
+beyond_balance_vulnerability_comparison.csv,12,model,RoBERTa
+beyond_balance_vulnerability_comparison.csv,13,model,RoBERTa
+beyond_balance_vulnerability_comparison.csv,0,balance,Balanced
+beyond_balance_vulnerability_comparison.csv,1,balance,Unbalanced
+beyond_balance_vulnerability_comparison.csv,2,balance,Balanced
+beyond_balance_vulnerability_comparison.csv,3,balance,Unbalanced
+beyond_balance_vulnerability_comparison.csv,4,balance,Balanced
+beyond_balance_vulnerability_comparison.csv,5,balance,Balanced
+beyond_balance_vulnerability_comparison.csv,6,balance,Focal
+beyond_balance_vulnerability_comparison.csv,7,balance,Focal
+beyond_balance_vulnerability_comparison.csv,8,balance,Focal
+beyond_balance_vulnerability_comparison.csv,9,balance,Focal
+beyond_balance_vulnerability_comparison.csv,10,balance,Unweighted
+beyond_balance_vulnerability_comparison.csv,11,balance,Unweighted
+beyond_balance_vulnerability_comparison.csv,12,balance,Unweighted
+beyond_balance_vulnerability_comparison.csv,13,balance,Unweighted
+beyond_balance_vulnerability_comparison.csv,0,macro_precision,0.592251
+beyond_balance_vulnerability_comparison.csv,1,macro_precision,0.470918
+beyond_balance_vulnerability_comparison.csv,2,macro_precision,0.544235
+beyond_balance_vulnerability_comparison.csv,3,macro_precision,0.470918
+beyond_balance_vulnerability_comparison.csv,4,macro_precision,0.54957
+beyond_balance_vulnerability_comparison.csv,5,macro_precision,0.0
+beyond_balance_vulnerability_comparison.csv,6,macro_precision,0.570539
+beyond_balance_vulnerability_comparison.csv,7,macro_precision,0.590359
+beyond_balance_vulnerability_comparison.csv,8,macro_precision,0.558209
+beyond_balance_vulnerability_comparison.csv,9,macro_precision,0.569219
+beyond_balance_vulnerability_comparison.csv,10,macro_precision,0.609555
+beyond_balance_vulnerability_comparison.csv,11,macro_precision,0.583413
+beyond_balance_vulnerability_comparison.csv,12,macro_precision,0.586978
+beyond_balance_vulnerability_comparison.csv,13,macro_precision,0.573891
+beyond_balance_vulnerability_comparison.csv,0,macro_recall,0.78955
+beyond_balance_vulnerability_comparison.csv,1,macro_recall,0.5
+beyond_balance_vulnerability_comparison.csv,2,macro_recall,0.691629
+beyond_balance_vulnerability_comparison.csv,3,macro_recall,0.5
+beyond_balance_vulnerability_comparison.csv,4,macro_recall,0.717801
+beyond_balance_vulnerability_comparison.csv,5,macro_recall,0.0
+beyond_balance_vulnerability_comparison.csv,6,macro_recall,0.626023
+beyond_balance_vulnerability_comparison.csv,7,macro_recall,0.64253
+beyond_balance_vulnerability_comparison.csv,8,macro_recall,0.634696
+beyond_balance_vulnerability_comparison.csv,9,macro_recall,0.696954
+beyond_balance_vulnerability_comparison.csv,10,macro_recall,0.572344
+beyond_balance_vulnerability_comparison.csv,11,macro_recall,0.575286
+beyond_balance_vulnerability_comparison.csv,12,macro_recall,0.577022
+beyond_balance_vulnerability_comparison.csv,13,macro_recall,0.564278
+beyond_balance_vulnerability_comparison.csv,0,macro_f1,0.604628
+beyond_balance_vulnerability_comparison.csv,1,macro_f1,0.485023
+beyond_balance_vulnerability_comparison.csv,2,macro_f1,0.481748
+beyond_balance_vulnerability_comparison.csv,3,macro_f1,0.485023
+beyond_balance_vulnerability_comparison.csv,4,macro_f1,0.518094
+beyond_balance_vulnerability_comparison.csv,5,macro_f1,0.0
+beyond_balance_vulnerability_comparison.csv,6,macro_f1,0.587811
+beyond_balance_vulnerability_comparison.csv,7,macro_f1,0.608769
+beyond_balance_vulnerability_comparison.csv,8,macro_f1,0.574946
+beyond_balance_vulnerability_comparison.csv,9,macro_f1,0.588569
+beyond_balance_vulnerability_comparison.csv,10,macro_f1,0.586388
+beyond_balance_vulnerability_comparison.csv,11,macro_f1,0.579078
+beyond_balance_vulnerability_comparison.csv,12,macro_f1,0.581622
+beyond_balance_vulnerability_comparison.csv,13,macro_f1,0.568638
+beyond_balance_vulnerability_comparison.csv,0,accuracy,0.810012
+beyond_balance_vulnerability_comparison.csv,1,accuracy,0.941836
+beyond_balance_vulnerability_comparison.csv,2,accuracy,0.640048
+beyond_balance_vulnerability_comparison.csv,3,accuracy,0.941836
+beyond_balance_vulnerability_comparison.csv,4,accuracy,0.720745
+beyond_balance_vulnerability_comparison.csv,5,accuracy,0.0
+beyond_balance_vulnerability_comparison.csv,6,accuracy,0.92388
+beyond_balance_vulnerability_comparison.csv,7,accuracy,0.924139
+beyond_balance_vulnerability_comparison.csv,8,accuracy,0.906038
+beyond_balance_vulnerability_comparison.csv,9,accuracy,0.878535
+beyond_balance_vulnerability_comparison.csv,10,accuracy,0.954633
+beyond_balance_vulnerability_comparison.csv,11,accuracy,0.939925
+beyond_balance_vulnerability_comparison.csv,12,accuracy,0.947946
+beyond_balance_vulnerability_comparison.csv,13,accuracy,0.939487
+beyond_balance_vulnerability_comparison.csv,0,dataset,Combined/legacy
+beyond_balance_vulnerability_comparison.csv,1,dataset,Combined/legacy
+beyond_balance_vulnerability_comparison.csv,2,dataset,Combined/legacy
+beyond_balance_vulnerability_comparison.csv,3,dataset,Combined/legacy
+beyond_balance_vulnerability_comparison.csv,4,dataset,Combined/legacy
+beyond_balance_vulnerability_comparison.csv,5,dataset,Combined/legacy
+beyond_balance_vulnerability_comparison.csv,6,dataset,C/C++
+beyond_balance_vulnerability_comparison.csv,7,dataset,Java
+beyond_balance_vulnerability_comparison.csv,8,dataset,C/C++
+beyond_balance_vulnerability_comparison.csv,9,dataset,Java
+beyond_balance_vulnerability_comparison.csv,10,dataset,C/C++
+beyond_balance_vulnerability_comparison.csv,11,dataset,Java
+beyond_balance_vulnerability_comparison.csv,12,dataset,C/C++
+beyond_balance_vulnerability_comparison.csv,13,dataset,Java
+beyond_balance_vulnerability_comparison.csv,0,source,Beyond Balance
+beyond_balance_vulnerability_comparison.csv,1,source,Beyond Balance
+beyond_balance_vulnerability_comparison.csv,2,source,Beyond Balance
+beyond_balance_vulnerability_comparison.csv,3,source,Beyond Balance
+beyond_balance_vulnerability_comparison.csv,4,source,Beyond Balance
+beyond_balance_vulnerability_comparison.csv,5,source,Beyond Balance
+beyond_balance_vulnerability_comparison.csv,6,source,New single-task
+beyond_balance_vulnerability_comparison.csv,7,source,New single-task
+beyond_balance_vulnerability_comparison.csv,8,source,New single-task
+beyond_balance_vulnerability_comparison.csv,9,source,New single-task
+beyond_balance_vulnerability_comparison.csv,10,source,New single-task
+beyond_balance_vulnerability_comparison.csv,11,source,New single-task
+beyond_balance_vulnerability_comparison.csv,12,source,New single-task
+beyond_balance_vulnerability_comparison.csv,13,source,New single-task
+beyond_balance_vulnerability_comparison.csv,0,configuration,CodeBERT – Balanced
+beyond_balance_vulnerability_comparison.csv,1,configuration,CodeBERT – Unbalanced
+beyond_balance_vulnerability_comparison.csv,2,configuration,RoBERTa – Balanced
+beyond_balance_vulnerability_comparison.csv,3,configuration,RoBERTa – Unbalanced
+beyond_balance_vulnerability_comparison.csv,4,configuration,
+beyond_balance_vulnerability_comparison.csv,5,configuration,
+beyond_balance_vulnerability_comparison.csv,6,configuration,CodeBERT – C/C++ – Focal
+beyond_balance_vulnerability_comparison.csv,7,configuration,CodeBERT – Java – Focal
+beyond_balance_vulnerability_comparison.csv,8,configuration,RoBERTa – C/C++ – Focal
+beyond_balance_vulnerability_comparison.csv,9,configuration,RoBERTa – Java – Focal
+beyond_balance_vulnerability_comparison.csv,10,configuration,CodeBERT – C/C++ – Unweighted
+beyond_balance_vulnerability_comparison.csv,11,configuration,CodeBERT – Java – Unweighted
+beyond_balance_vulnerability_comparison.csv,12,configuration,RoBERTa – C/C++ – Unweighted
+beyond_balance_vulnerability_comparison.csv,13,configuration,RoBERTa – Java – Unweighted
+run_coverage.csv,0,task_family,CVSS score
+run_coverage.csv,1,task_family,CVSS score
+run_coverage.csv,2,task_family,Severity
+run_coverage.csv,3,task_family,Severity
+run_coverage.csv,4,task_family,Vulnerability
+run_coverage.csv,0,scope,All data
+run_coverage.csv,1,scope,Vulnerable only
+run_coverage.csv,2,scope,All data
+run_coverage.csv,3,scope,Vulnerable only
+run_coverage.csv,4,scope,All data
+run_coverage.csv,0,Focal,4
+run_coverage.csv,1,Focal,4
+run_coverage.csv,2,Focal,4
+run_coverage.csv,3,Focal,4
+run_coverage.csv,4,Focal,4
+run_coverage.csv,0,Unweighted,4
+run_coverage.csv,1,Unweighted,4
+run_coverage.csv,2,Unweighted,4
+run_coverage.csv,3,Unweighted,4
+run_coverage.csv,4,Unweighted,4
+score_balance_deltas.csv,0,model,CodeBERT
+score_balance_deltas.csv,1,model,CodeBERT
+score_balance_deltas.csv,2,model,CodeBERT
+score_balance_deltas.csv,3,model,CodeBERT
+score_balance_deltas.csv,4,model,RoBERTa
+score_balance_deltas.csv,5,model,RoBERTa
+score_balance_deltas.csv,6,model,RoBERTa
+score_balance_deltas.csv,7,model,RoBERTa
+score_balance_deltas.csv,0,dataset,C/C++
+score_balance_deltas.csv,1,dataset,C/C++
+score_balance_deltas.csv,2,dataset,Java
+score_balance_deltas.csv,3,dataset,Java
+score_balance_deltas.csv,4,dataset,C/C++
+score_balance_deltas.csv,5,dataset,C/C++
+score_balance_deltas.csv,6,dataset,Java
+score_balance_deltas.csv,7,dataset,Java
+score_balance_deltas.csv,0,scope,All data
+score_balance_deltas.csv,1,scope,Vulnerable only
+score_balance_deltas.csv,2,scope,All data
+score_balance_deltas.csv,3,scope,Vulnerable only
+score_balance_deltas.csv,4,scope,All data
+score_balance_deltas.csv,5,scope,Vulnerable only
+score_balance_deltas.csv,6,scope,All data
+score_balance_deltas.csv,7,scope,Vulnerable only
+score_balance_deltas.csv,0,Derived severity macro F1,0.00916710013703
+score_balance_deltas.csv,1,Derived severity macro F1,-0.0177927105711034
+score_balance_deltas.csv,2,Derived severity macro F1,0.0336782895764842
+score_balance_deltas.csv,3,Derived severity macro F1,0.0
+score_balance_deltas.csv,4,Derived severity macro F1,0.0144489987509379
+score_balance_deltas.csv,5,Derived severity macro F1,0.0232642405586499
+score_balance_deltas.csv,6,Derived severity macro F1,0.0333734561374753
+score_balance_deltas.csv,7,Derived severity macro F1,0.0
+score_balance_deltas.csv,0,High/Critical gate F1,0.0
+score_balance_deltas.csv,1,High/Critical gate F1,-0.0869494467346496
+score_balance_deltas.csv,2,High/Critical gate F1,0.0
+score_balance_deltas.csv,3,High/Critical gate F1,0.0
+score_balance_deltas.csv,4,High/Critical gate F1,0.0
+score_balance_deltas.csv,5,High/Critical gate F1,0.0967741935483871
+score_balance_deltas.csv,6,High/Critical gate F1,0.0
+score_balance_deltas.csv,7,High/Critical gate F1,0.0
+score_balance_deltas.csv,0,MAE (CVSS),-1.3191193342208862
+score_balance_deltas.csv,1,MAE (CVSS),-0.0215283036231994
+score_balance_deltas.csv,2,MAE (CVSS),-1.643119752407074
+score_balance_deltas.csv,3,MAE (CVSS),0.0436146557331083
+score_balance_deltas.csv,4,MAE (CVSS),-1.647474765777588
+score_balance_deltas.csv,5,MAE (CVSS),-0.4761840403079986
+score_balance_deltas.csv,6,MAE (CVSS),-1.887269914150238
+score_balance_deltas.csv,7,MAE (CVSS),0.0143419206142425
+score_balance_deltas.csv,0,Pearson r,0.0292647754081818
+score_balance_deltas.csv,1,Pearson r,-0.0496835706172119
+score_balance_deltas.csv,2,Pearson r,-0.037158915583606
+score_balance_deltas.csv,3,Pearson r,-0.191316595077545
+score_balance_deltas.csv,4,Pearson r,-0.0076259768165843
+score_balance_deltas.csv,5,Pearson r,0.0164832493864707
+score_balance_deltas.csv,6,Pearson r,0.0051928944979375
+score_balance_deltas.csv,7,Pearson r,-0.0211087394929516
+score_balance_deltas.csv,0,RMSE (CVSS),-1.2516447590139688
+score_balance_deltas.csv,1,RMSE (CVSS),-0.0368285625039379
+score_balance_deltas.csv,2,RMSE (CVSS),-1.5209221462842797
+score_balance_deltas.csv,3,RMSE (CVSS),0.048348174640945
+score_balance_deltas.csv,4,RMSE (CVSS),-1.551021158349072
+score_balance_deltas.csv,5,RMSE (CVSS),-0.5320812519550833
+score_balance_deltas.csv,6,RMSE (CVSS),-1.7466775513980668
+score_balance_deltas.csv,7,RMSE (CVSS),-0.0055725845529943
+score_balance_deltas.csv,0,R²,7.884444756862445
+score_balance_deltas.csv,1,R²,0.0648775216980992
+score_balance_deltas.csv,2,R²,4.799813828396738
+score_balance_deltas.csv,3,R²,-0.0527509631377703
+score_balance_deltas.csv,4,R²,9.61291208605424
+score_balance_deltas.csv,5,R²,1.0982696942144223
+score_balance_deltas.csv,6,R²,5.419148682708153
+score_balance_deltas.csv,7,R²,0.0061373986979006
+score_balance_deltas.csv,0,Spearman ρ,0.0014906061239959
+score_balance_deltas.csv,1,Spearman ρ,-0.0588295575283832
+score_balance_deltas.csv,2,Spearman ρ,-0.0627270973479674
+score_balance_deltas.csv,3,Spearman ρ,-0.1438312321763559
+score_balance_deltas.csv,4,Spearman ρ,-0.0414338461061378
+score_balance_deltas.csv,5,Spearman ρ,0.0039044258760791
+score_balance_deltas.csv,6,Spearman ρ,-0.0096761820418319
+score_balance_deltas.csv,7,Spearman ρ,-0.0067544846760253
+score_calibration_bins.csv,0,model,CodeBERT
+score_calibration_bins.csv,1,model,CodeBERT
+score_calibration_bins.csv,2,model,CodeBERT
+score_calibration_bins.csv,3,model,CodeBERT
+score_calibration_bins.csv,4,model,CodeBERT
+score_calibration_bins.csv,5,model,CodeBERT
+score_calibration_bins.csv,6,model,CodeBERT
+score_calibration_bins.csv,7,model,CodeBERT
+score_calibration_bins.csv,8,model,CodeBERT
+score_calibration_bins.csv,9,model,CodeBERT
+score_calibration_bins.csv,10,model,CodeBERT
+score_calibration_bins.csv,11,model,CodeBERT
+score_calibration_bins.csv,12,model,CodeBERT
+score_calibration_bins.csv,13,model,CodeBERT
+score_calibration_bins.csv,14,model,CodeBERT
+score_calibration_bins.csv,15,model,CodeBERT
+score_calibration_bins.csv,16,model,CodeBERT
+score_calibration_bins.csv,17,model,CodeBERT
+score_calibration_bins.csv,18,model,CodeBERT
+score_calibration_bins.csv,19,model,CodeBERT
+score_calibration_bins.csv,20,model,CodeBERT
+score_calibration_bins.csv,21,model,CodeBERT
+score_calibration_bins.csv,22,model,CodeBERT
+score_calibration_bins.csv,23,model,CodeBERT
+score_calibration_bins.csv,24,model,CodeBERT
+score_calibration_bins.csv,25,model,CodeBERT
+score_calibration_bins.csv,26,model,CodeBERT
+score_calibration_bins.csv,27,model,CodeBERT
+score_calibration_bins.csv,28,model,CodeBERT
+score_calibration_bins.csv,29,model,CodeBERT
+score_calibration_bins.csv,30,model,CodeBERT
+score_calibration_bins.csv,31,model,RoBERTa
+score_calibration_bins.csv,32,model,RoBERTa
+score_calibration_bins.csv,33,model,RoBERTa
+score_calibration_bins.csv,34,model,RoBERTa
+score_calibration_bins.csv,35,model,RoBERTa
+score_calibration_bins.csv,36,model,RoBERTa
+score_calibration_bins.csv,37,model,RoBERTa
+score_calibration_bins.csv,38,model,RoBERTa
+score_calibration_bins.csv,39,model,RoBERTa
+score_calibration_bins.csv,40,model,RoBERTa
+score_calibration_bins.csv,41,model,RoBERTa
+score_calibration_bins.csv,42,model,RoBERTa
+score_calibration_bins.csv,43,model,RoBERTa
+score_calibration_bins.csv,44,model,RoBERTa
+score_calibration_bins.csv,45,model,RoBERTa
+score_calibration_bins.csv,46,model,RoBERTa
+score_calibration_bins.csv,47,model,RoBERTa
+score_calibration_bins.csv,48,model,RoBERTa
+score_calibration_bins.csv,49,model,RoBERTa
+score_calibration_bins.csv,50,model,RoBERTa
+score_calibration_bins.csv,51,model,RoBERTa
+score_calibration_bins.csv,52,model,RoBERTa
+score_calibration_bins.csv,53,model,RoBERTa
+score_calibration_bins.csv,54,model,RoBERTa
+score_calibration_bins.csv,55,model,RoBERTa
+score_calibration_bins.csv,56,model,RoBERTa
+score_calibration_bins.csv,57,model,RoBERTa
+score_calibration_bins.csv,58,model,RoBERTa
+score_calibration_bins.csv,59,model,RoBERTa
+score_calibration_bins.csv,60,model,RoBERTa
+score_calibration_bins.csv,0,dataset,C/C++
+score_calibration_bins.csv,1,dataset,C/C++
+score_calibration_bins.csv,2,dataset,C/C++
+score_calibration_bins.csv,3,dataset,C/C++
+score_calibration_bins.csv,4,dataset,C/C++
+score_calibration_bins.csv,5,dataset,C/C++
+score_calibration_bins.csv,6,dataset,C/C++
+score_calibration_bins.csv,7,dataset,C/C++
+score_calibration_bins.csv,8,dataset,C/C++
+score_calibration_bins.csv,9,dataset,C/C++
+score_calibration_bins.csv,10,dataset,C/C++
+score_calibration_bins.csv,11,dataset,C/C++
+score_calibration_bins.csv,12,dataset,C/C++
+score_calibration_bins.csv,13,dataset,C/C++
+score_calibration_bins.csv,14,dataset,C/C++
+score_calibration_bins.csv,15,dataset,C/C++
+score_calibration_bins.csv,16,dataset,C/C++
+score_calibration_bins.csv,17,dataset,C/C++
+score_calibration_bins.csv,18,dataset,C/C++
+score_calibration_bins.csv,19,dataset,C/C++
+score_calibration_bins.csv,20,dataset,Java
+score_calibration_bins.csv,21,dataset,Java
+score_calibration_bins.csv,22,dataset,Java
+score_calibration_bins.csv,23,dataset,Java
+score_calibration_bins.csv,24,dataset,Java
+score_calibration_bins.csv,25,dataset,Java
+score_calibration_bins.csv,26,dataset,Java
+score_calibration_bins.csv,27,dataset,Java
+score_calibration_bins.csv,28,dataset,Java
+score_calibration_bins.csv,29,dataset,Java
+score_calibration_bins.csv,30,dataset,Java
+score_calibration_bins.csv,31,dataset,C/C++
+score_calibration_bins.csv,32,dataset,C/C++
+score_calibration_bins.csv,33,dataset,C/C++
+score_calibration_bins.csv,34,dataset,C/C++
+score_calibration_bins.csv,35,dataset,C/C++
+score_calibration_bins.csv,36,dataset,C/C++
+score_calibration_bins.csv,37,dataset,C/C++
+score_calibration_bins.csv,38,dataset,C/C++
+score_calibration_bins.csv,39,dataset,C/C++
+score_calibration_bins.csv,40,dataset,C/C++
+score_calibration_bins.csv,41,dataset,C/C++
+score_calibration_bins.csv,42,dataset,C/C++
+score_calibration_bins.csv,43,dataset,C/C++
+score_calibration_bins.csv,44,dataset,C/C++
+score_calibration_bins.csv,45,dataset,C/C++
+score_calibration_bins.csv,46,dataset,C/C++
+score_calibration_bins.csv,47,dataset,C/C++
+score_calibration_bins.csv,48,dataset,Java
+score_calibration_bins.csv,49,dataset,Java
+score_calibration_bins.csv,50,dataset,Java
+score_calibration_bins.csv,51,dataset,Java
+score_calibration_bins.csv,52,dataset,Java
+score_calibration_bins.csv,53,dataset,Java
+score_calibration_bins.csv,54,dataset,Java
+score_calibration_bins.csv,55,dataset,Java
+score_calibration_bins.csv,56,dataset,Java
+score_calibration_bins.csv,57,dataset,Java
+score_calibration_bins.csv,58,dataset,Java
+score_calibration_bins.csv,59,dataset,Java
+score_calibration_bins.csv,60,dataset,Java
+score_calibration_bins.csv,0,scope,All data
+score_calibration_bins.csv,1,scope,All data
+score_calibration_bins.csv,2,scope,All data
+score_calibration_bins.csv,3,scope,All data
+score_calibration_bins.csv,4,scope,All data
+score_calibration_bins.csv,5,scope,All data
+score_calibration_bins.csv,6,scope,All data
+score_calibration_bins.csv,7,scope,All data
+score_calibration_bins.csv,8,scope,All data
+score_calibration_bins.csv,9,scope,All data
+score_calibration_bins.csv,10,scope,Vulnerable only
+score_calibration_bins.csv,11,scope,Vulnerable only
+score_calibration_bins.csv,12,scope,Vulnerable only
+score_calibration_bins.csv,13,scope,Vulnerable only
+score_calibration_bins.csv,14,scope,Vulnerable only
+score_calibration_bins.csv,15,scope,Vulnerable only
+score_calibration_bins.csv,16,scope,Vulnerable only
+score_calibration_bins.csv,17,scope,Vulnerable only
+score_calibration_bins.csv,18,scope,Vulnerable only
+score_calibration_bins.csv,19,scope,Vulnerable only
+score_calibration_bins.csv,20,scope,All data
+score_calibration_bins.csv,21,scope,All data
+score_calibration_bins.csv,22,scope,All data
+score_calibration_bins.csv,23,scope,All data
+score_calibration_bins.csv,24,scope,All data
+score_calibration_bins.csv,25,scope,All data
+score_calibration_bins.csv,26,scope,All data
+score_calibration_bins.csv,27,scope,Vulnerable only
+score_calibration_bins.csv,28,scope,Vulnerable only
+score_calibration_bins.csv,29,scope,Vulnerable only
+score_calibration_bins.csv,30,scope,Vulnerable only
+score_calibration_bins.csv,31,scope,All data
+score_calibration_bins.csv,32,scope,All data
+score_calibration_bins.csv,33,scope,All data
+score_calibration_bins.csv,34,scope,All data
+score_calibration_bins.csv,35,scope,All data
+score_calibration_bins.csv,36,scope,All data
+score_calibration_bins.csv,37,scope,All data
+score_calibration_bins.csv,38,scope,All data
+score_calibration_bins.csv,39,scope,All data
+score_calibration_bins.csv,40,scope,Vulnerable only
+score_calibration_bins.csv,41,scope,Vulnerable only
+score_calibration_bins.csv,42,scope,Vulnerable only
+score_calibration_bins.csv,43,scope,Vulnerable only
+score_calibration_bins.csv,44,scope,Vulnerable only
+score_calibration_bins.csv,45,scope,Vulnerable only
+score_calibration_bins.csv,46,scope,Vulnerable only
+score_calibration_bins.csv,47,scope,Vulnerable only
+score_calibration_bins.csv,48,scope,All data
+score_calibration_bins.csv,49,scope,All data
+score_calibration_bins.csv,50,scope,All data
+score_calibration_bins.csv,51,scope,All data
+score_calibration_bins.csv,52,scope,All data
+score_calibration_bins.csv,53,scope,All data
+score_calibration_bins.csv,54,scope,All data
+score_calibration_bins.csv,55,scope,All data
+score_calibration_bins.csv,56,scope,All data
+score_calibration_bins.csv,57,scope,Vulnerable only
+score_calibration_bins.csv,58,scope,Vulnerable only
+score_calibration_bins.csv,59,scope,Vulnerable only
+score_calibration_bins.csv,60,scope,Vulnerable only
+score_calibration_bins.csv,0,balance,Focal
+score_calibration_bins.csv,1,balance,Focal
+score_calibration_bins.csv,2,balance,Focal
+score_calibration_bins.csv,3,balance,Focal
+score_calibration_bins.csv,4,balance,Focal
+score_calibration_bins.csv,5,balance,Focal
+score_calibration_bins.csv,6,balance,Unweighted
+score_calibration_bins.csv,7,balance,Unweighted
+score_calibration_bins.csv,8,balance,Unweighted
+score_calibration_bins.csv,9,balance,Unweighted
+score_calibration_bins.csv,10,balance,Focal
+score_calibration_bins.csv,11,balance,Focal
+score_calibration_bins.csv,12,balance,Focal
+score_calibration_bins.csv,13,balance,Focal
+score_calibration_bins.csv,14,balance,Unweighted
+score_calibration_bins.csv,15,balance,Unweighted
+score_calibration_bins.csv,16,balance,Unweighted
+score_calibration_bins.csv,17,balance,Unweighted
+score_calibration_bins.csv,18,balance,Unweighted
+score_calibration_bins.csv,19,balance,Unweighted
+score_calibration_bins.csv,20,balance,Focal
+score_calibration_bins.csv,21,balance,Focal
+score_calibration_bins.csv,22,balance,Focal
+score_calibration_bins.csv,23,balance,Focal
+score_calibration_bins.csv,24,balance,Focal
+score_calibration_bins.csv,25,balance,Unweighted
+score_calibration_bins.csv,26,balance,Unweighted
+score_calibration_bins.csv,27,balance,Focal
+score_calibration_bins.csv,28,balance,Focal
+score_calibration_bins.csv,29,balance,Unweighted
+score_calibration_bins.csv,30,balance,Unweighted
+score_calibration_bins.csv,31,balance,Focal
+score_calibration_bins.csv,32,balance,Focal
+score_calibration_bins.csv,33,balance,Focal
+score_calibration_bins.csv,34,balance,Focal
+score_calibration_bins.csv,35,balance,Focal
+score_calibration_bins.csv,36,balance,Focal
+score_calibration_bins.csv,37,balance,Unweighted
+score_calibration_bins.csv,38,balance,Unweighted
+score_calibration_bins.csv,39,balance,Unweighted
+score_calibration_bins.csv,40,balance,Focal
+score_calibration_bins.csv,41,balance,Focal
+score_calibration_bins.csv,42,balance,Focal
+score_calibration_bins.csv,43,balance,Focal
+score_calibration_bins.csv,44,balance,Focal
+score_calibration_bins.csv,45,balance,Unweighted
+score_calibration_bins.csv,46,balance,Unweighted
+score_calibration_bins.csv,47,balance,Unweighted
+score_calibration_bins.csv,48,balance,Focal
+score_calibration_bins.csv,49,balance,Focal
+score_calibration_bins.csv,50,balance,Focal
+score_calibration_bins.csv,51,balance,Focal
+score_calibration_bins.csv,52,balance,Focal
+score_calibration_bins.csv,53,balance,Unweighted
+score_calibration_bins.csv,54,balance,Unweighted
+score_calibration_bins.csv,55,balance,Unweighted
+score_calibration_bins.csv,56,balance,Unweighted
+score_calibration_bins.csv,57,balance,Focal
+score_calibration_bins.csv,58,balance,Focal
+score_calibration_bins.csv,59,balance,Unweighted
+score_calibration_bins.csv,60,balance,Unweighted
+score_calibration_bins.csv,0,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,1,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,2,prediction_bin,"(2.0, 3.0]"
+score_calibration_bins.csv,3,prediction_bin,"(3.0, 4.0]"
+score_calibration_bins.csv,4,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,5,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,6,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,7,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,8,prediction_bin,"(2.0, 3.0]"
+score_calibration_bins.csv,9,prediction_bin,"(3.0, 4.0]"
+score_calibration_bins.csv,10,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,11,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,12,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,13,prediction_bin,"(7.0, 8.0]"
+score_calibration_bins.csv,14,prediction_bin,"(3.0, 4.0]"
+score_calibration_bins.csv,15,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,16,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,17,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,18,prediction_bin,"(7.0, 8.0]"
+score_calibration_bins.csv,19,prediction_bin,"(8.0, 9.0]"
+score_calibration_bins.csv,20,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,21,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,22,prediction_bin,"(2.0, 3.0]"
+score_calibration_bins.csv,23,prediction_bin,"(3.0, 4.0]"
+score_calibration_bins.csv,24,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,25,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,26,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,27,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,28,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,29,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,30,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,31,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,32,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,33,prediction_bin,"(2.0, 3.0]"
+score_calibration_bins.csv,34,prediction_bin,"(3.0, 4.0]"
+score_calibration_bins.csv,35,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,36,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,37,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,38,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,39,prediction_bin,"(2.0, 3.0]"
+score_calibration_bins.csv,40,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,41,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,42,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,43,prediction_bin,"(7.0, 8.0]"
+score_calibration_bins.csv,44,prediction_bin,"(8.0, 9.0]"
+score_calibration_bins.csv,45,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,46,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,47,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,48,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,49,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,50,prediction_bin,"(2.0, 3.0]"
+score_calibration_bins.csv,51,prediction_bin,"(3.0, 4.0]"
+score_calibration_bins.csv,52,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,53,prediction_bin,"(-0.001, 1.0]"
+score_calibration_bins.csv,54,prediction_bin,"(1.0, 2.0]"
+score_calibration_bins.csv,55,prediction_bin,"(3.0, 4.0]"
+score_calibration_bins.csv,56,prediction_bin,"(4.0, 5.0]"
+score_calibration_bins.csv,57,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,58,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,59,prediction_bin,"(5.0, 6.0]"
+score_calibration_bins.csv,60,prediction_bin,"(6.0, 7.0]"
+score_calibration_bins.csv,0,mean_predicted,0.823823
+score_calibration_bins.csv,1,mean_predicted,1.434429
+score_calibration_bins.csv,2,mean_predicted,2.445401
+score_calibration_bins.csv,3,mean_predicted,3.379192
+score_calibration_bins.csv,4,mean_predicted,4.392982
+score_calibration_bins.csv,5,mean_predicted,5.339146
+score_calibration_bins.csv,6,mean_predicted,0.194307
+score_calibration_bins.csv,7,mean_predicted,1.388162
+score_calibration_bins.csv,8,mean_predicted,2.454394
+score_calibration_bins.csv,9,mean_predicted,3.048119
+score_calibration_bins.csv,10,mean_predicted,4.568412
+score_calibration_bins.csv,11,mean_predicted,5.623103
+score_calibration_bins.csv,12,mean_predicted,6.423596
+score_calibration_bins.csv,13,mean_predicted,7.142815
+score_calibration_bins.csv,14,mean_predicted,3.738959
+score_calibration_bins.csv,15,mean_predicted,4.75811
+score_calibration_bins.csv,16,mean_predicted,5.585067
+score_calibration_bins.csv,17,mean_predicted,6.426898
+score_calibration_bins.csv,18,mean_predicted,7.333947
+score_calibration_bins.csv,19,mean_predicted,8.114772
+score_calibration_bins.csv,20,mean_predicted,0.724634
+score_calibration_bins.csv,21,mean_predicted,1.426599
+score_calibration_bins.csv,22,mean_predicted,2.460066
+score_calibration_bins.csv,23,mean_predicted,3.472394
+score_calibration_bins.csv,24,mean_predicted,4.374609
+score_calibration_bins.csv,25,mean_predicted,0.247165
+score_calibration_bins.csv,26,mean_predicted,1.686941
+score_calibration_bins.csv,27,mean_predicted,5.927711
+score_calibration_bins.csv,28,mean_predicted,6.249181
+score_calibration_bins.csv,29,mean_predicted,5.870275
+score_calibration_bins.csv,30,mean_predicted,6.342028
+score_calibration_bins.csv,31,mean_predicted,0.885714
+score_calibration_bins.csv,32,mean_predicted,1.531307
+score_calibration_bins.csv,33,mean_predicted,2.409874
+score_calibration_bins.csv,34,mean_predicted,3.404471
+score_calibration_bins.csv,35,mean_predicted,4.283116
+score_calibration_bins.csv,36,mean_predicted,5.2951
+score_calibration_bins.csv,37,mean_predicted,0.206694
+score_calibration_bins.csv,38,mean_predicted,1.411889
+score_calibration_bins.csv,39,mean_predicted,2.188093
+score_calibration_bins.csv,40,mean_predicted,4.581092
+score_calibration_bins.csv,41,mean_predicted,5.657001
+score_calibration_bins.csv,42,mean_predicted,6.367446
+score_calibration_bins.csv,43,mean_predicted,7.226578
+score_calibration_bins.csv,44,mean_predicted,8.175975
+score_calibration_bins.csv,45,mean_predicted,4.916745
+score_calibration_bins.csv,46,mean_predicted,5.331334
+score_calibration_bins.csv,47,mean_predicted,6.012093
+score_calibration_bins.csv,48,mean_predicted,0.827663
+score_calibration_bins.csv,49,mean_predicted,1.5014
+score_calibration_bins.csv,50,mean_predicted,2.495896
+score_calibration_bins.csv,51,mean_predicted,3.365014
+score_calibration_bins.csv,52,mean_predicted,4.429673
+score_calibration_bins.csv,53,mean_predicted,0.196087
+score_calibration_bins.csv,54,mean_predicted,1.273445
+score_calibration_bins.csv,55,mean_predicted,3.213031
+score_calibration_bins.csv,56,mean_predicted,4.601276
+score_calibration_bins.csv,57,mean_predicted,5.979589
+score_calibration_bins.csv,58,mean_predicted,6.22858
+score_calibration_bins.csv,59,mean_predicted,5.967507
+score_calibration_bins.csv,60,mean_predicted,6.181164
+score_calibration_bins.csv,0,mean_true,7.192683
+score_calibration_bins.csv,1,mean_true,7.084667
+score_calibration_bins.csv,2,mean_true,7.2232
+score_calibration_bins.csv,3,mean_true,6.985294
+score_calibration_bins.csv,4,mean_true,7.3
+score_calibration_bins.csv,5,mean_true,7.34
+score_calibration_bins.csv,6,mean_true,7.147719
+score_calibration_bins.csv,7,mean_true,7.092135
+score_calibration_bins.csv,8,mean_true,6.909302
+score_calibration_bins.csv,9,mean_true,6.8
+score_calibration_bins.csv,10,mean_true,7.433333
+score_calibration_bins.csv,11,mean_true,6.966496
+score_calibration_bins.csv,12,mean_true,7.204178
+score_calibration_bins.csv,13,mean_true,7.3975
+score_calibration_bins.csv,14,mean_true,7.5
+score_calibration_bins.csv,15,mean_true,7.067742
+score_calibration_bins.csv,16,mean_true,6.912371
+score_calibration_bins.csv,17,mean_true,7.229725
+score_calibration_bins.csv,18,mean_true,7.755952
+score_calibration_bins.csv,19,mean_true,8.1
+score_calibration_bins.csv,20,mean_true,6.0
+score_calibration_bins.csv,21,mean_true,6.247297
+score_calibration_bins.csv,22,mean_true,6.931707
+score_calibration_bins.csv,23,mean_true,7.436842
+score_calibration_bins.csv,24,mean_true,6.85
+score_calibration_bins.csv,25,mean_true,6.500571
+score_calibration_bins.csv,26,mean_true,7.566667
+score_calibration_bins.csv,27,mean_true,6.23125
+score_calibration_bins.csv,28,mean_true,6.546914
+score_calibration_bins.csv,29,mean_true,5.38125
+score_calibration_bins.csv,30,mean_true,6.630864
+score_calibration_bins.csv,31,mean_true,7.219608
+score_calibration_bins.csv,32,mean_true,7.103987
+score_calibration_bins.csv,33,mean_true,7.152147
+score_calibration_bins.csv,34,mean_true,7.147368
+score_calibration_bins.csv,35,mean_true,7.263333
+score_calibration_bins.csv,36,mean_true,7.08
+score_calibration_bins.csv,37,mean_true,7.146337
+score_calibration_bins.csv,38,mean_true,6.946591
+score_calibration_bins.csv,39,mean_true,7.88
+score_calibration_bins.csv,40,mean_true,7.142857
+score_calibration_bins.csv,41,mean_true,7.030019
+score_calibration_bins.csv,42,mean_true,7.191267
+score_calibration_bins.csv,43,mean_true,7.478431
+score_calibration_bins.csv,44,mean_true,8.8
+score_calibration_bins.csv,45,mean_true,6.731677
+score_calibration_bins.csv,46,mean_true,7.195793
+score_calibration_bins.csv,47,mean_true,8.3
+score_calibration_bins.csv,48,mean_true,6.185714
+score_calibration_bins.csv,49,mean_true,6.158974
+score_calibration_bins.csv,50,mean_true,6.9
+score_calibration_bins.csv,51,mean_true,6.973077
+score_calibration_bins.csv,52,mean_true,6.7
+score_calibration_bins.csv,53,mean_true,6.484971
+score_calibration_bins.csv,54,mean_true,7.85
+score_calibration_bins.csv,55,mean_true,6.45
+score_calibration_bins.csv,56,mean_true,9.8
+score_calibration_bins.csv,57,mean_true,5.933333
+score_calibration_bins.csv,58,mean_true,6.538953
+score_calibration_bins.csv,59,mean_true,6.560606
+score_calibration_bins.csv,60,mean_true,6.508965
+score_calibration_bins.csv,0,samples,246
+score_calibration_bins.csv,1,samples,600
+score_calibration_bins.csv,2,samples,250
+score_calibration_bins.csv,3,samples,68
+score_calibration_bins.csv,4,samples,16
+score_calibration_bins.csv,5,samples,5
+score_calibration_bins.csv,6,samples,1052
+score_calibration_bins.csv,7,samples,89
+score_calibration_bins.csv,8,samples,43
+score_calibration_bins.csv,9,samples,1
+score_calibration_bins.csv,10,samples,12
+score_calibration_bins.csv,11,samples,391
+score_calibration_bins.csv,12,samples,742
+score_calibration_bins.csv,13,samples,40
+score_calibration_bins.csv,14,samples,1
+score_calibration_bins.csv,15,samples,31
+score_calibration_bins.csv,16,samples,485
+score_calibration_bins.csv,17,samples,582
+score_calibration_bins.csv,18,samples,84
+score_calibration_bins.csv,19,samples,2
+score_calibration_bins.csv,20,samples,34
+score_calibration_bins.csv,21,samples,74
+score_calibration_bins.csv,22,samples,41
+score_calibration_bins.csv,23,samples,19
+score_calibration_bins.csv,24,samples,10
+score_calibration_bins.csv,25,samples,175
+score_calibration_bins.csv,26,samples,3
+score_calibration_bins.csv,27,samples,16
+score_calibration_bins.csv,28,samples,162
+score_calibration_bins.csv,29,samples,16
+score_calibration_bins.csv,30,samples,162
+score_calibration_bins.csv,31,samples,102
+score_calibration_bins.csv,32,samples,627
+score_calibration_bins.csv,33,samples,326
+score_calibration_bins.csv,34,samples,95
+score_calibration_bins.csv,35,samples,30
+score_calibration_bins.csv,36,samples,5
+score_calibration_bins.csv,37,samples,1092
+score_calibration_bins.csv,38,samples,88
+score_calibration_bins.csv,39,samples,5
+score_calibration_bins.csv,40,samples,14
+score_calibration_bins.csv,41,samples,533
+score_calibration_bins.csv,42,samples,584
+score_calibration_bins.csv,43,samples,51
+score_calibration_bins.csv,44,samples,3
+score_calibration_bins.csv,45,samples,161
+score_calibration_bins.csv,46,samples,1022
+score_calibration_bins.csv,47,samples,2
+score_calibration_bins.csv,48,samples,14
+score_calibration_bins.csv,49,samples,78
+score_calibration_bins.csv,50,samples,50
+score_calibration_bins.csv,51,samples,26
+score_calibration_bins.csv,52,samples,10
+score_calibration_bins.csv,53,samples,173
+score_calibration_bins.csv,54,samples,2
+score_calibration_bins.csv,55,samples,2
+score_calibration_bins.csv,56,samples,1
+score_calibration_bins.csv,57,samples,6
+score_calibration_bins.csv,58,samples,172
+score_calibration_bins.csv,59,samples,33
+score_calibration_bins.csv,60,samples,145
+score_model_vs_baselines.csv,0,model,CodeBERT
+score_model_vs_baselines.csv,1,model,CodeBERT
+score_model_vs_baselines.csv,2,model,RoBERTa
+score_model_vs_baselines.csv,3,model,RoBERTa
+score_model_vs_baselines.csv,4,model,CodeBERT
+score_model_vs_baselines.csv,5,model,CodeBERT
+score_model_vs_baselines.csv,6,model,RoBERTa
+score_model_vs_baselines.csv,7,model,RoBERTa
+score_model_vs_baselines.csv,8,model,CodeBERT
+score_model_vs_baselines.csv,9,model,CodeBERT
+score_model_vs_baselines.csv,10,model,CodeBERT
+score_model_vs_baselines.csv,11,model,CodeBERT
+score_model_vs_baselines.csv,12,model,RoBERTa
+score_model_vs_baselines.csv,13,model,RoBERTa
+score_model_vs_baselines.csv,14,model,RoBERTa
+score_model_vs_baselines.csv,15,model,RoBERTa
+score_model_vs_baselines.csv,0,dataset,C/C++
+score_model_vs_baselines.csv,1,dataset,Java
+score_model_vs_baselines.csv,2,dataset,C/C++
+score_model_vs_baselines.csv,3,dataset,Java
+score_model_vs_baselines.csv,4,dataset,C/C++
+score_model_vs_baselines.csv,5,dataset,Java
+score_model_vs_baselines.csv,6,dataset,C/C++
+score_model_vs_baselines.csv,7,dataset,Java
+score_model_vs_baselines.csv,8,dataset,C/C++
+score_model_vs_baselines.csv,9,dataset,C/C++
+score_model_vs_baselines.csv,10,dataset,Java
+score_model_vs_baselines.csv,11,dataset,Java
+score_model_vs_baselines.csv,12,dataset,C/C++
+score_model_vs_baselines.csv,13,dataset,C/C++
+score_model_vs_baselines.csv,14,dataset,Java
+score_model_vs_baselines.csv,15,dataset,Java
+score_model_vs_baselines.csv,0,scope,All data
+score_model_vs_baselines.csv,1,scope,All data
+score_model_vs_baselines.csv,2,scope,All data
+score_model_vs_baselines.csv,3,scope,All data
+score_model_vs_baselines.csv,4,scope,Vulnerable only
+score_model_vs_baselines.csv,5,scope,Vulnerable only
+score_model_vs_baselines.csv,6,scope,Vulnerable only
+score_model_vs_baselines.csv,7,scope,Vulnerable only
+score_model_vs_baselines.csv,8,scope,All data
+score_model_vs_baselines.csv,9,scope,Vulnerable only
+score_model_vs_baselines.csv,10,scope,All data
+score_model_vs_baselines.csv,11,scope,Vulnerable only
+score_model_vs_baselines.csv,12,scope,All data
+score_model_vs_baselines.csv,13,scope,Vulnerable only
+score_model_vs_baselines.csv,14,scope,All data
+score_model_vs_baselines.csv,15,scope,Vulnerable only
+score_model_vs_baselines.csv,0,balance,Unweighted
+score_model_vs_baselines.csv,1,balance,Unweighted
+score_model_vs_baselines.csv,2,balance,Unweighted
+score_model_vs_baselines.csv,3,balance,Unweighted
+score_model_vs_baselines.csv,4,balance,Unweighted
+score_model_vs_baselines.csv,5,balance,Unweighted
+score_model_vs_baselines.csv,6,balance,Unweighted
+score_model_vs_baselines.csv,7,balance,Unweighted
+score_model_vs_baselines.csv,8,balance,Focal
+score_model_vs_baselines.csv,9,balance,Focal
+score_model_vs_baselines.csv,10,balance,Focal
+score_model_vs_baselines.csv,11,balance,Focal
+score_model_vs_baselines.csv,12,balance,Focal
+score_model_vs_baselines.csv,13,balance,Focal
+score_model_vs_baselines.csv,14,balance,Focal
+score_model_vs_baselines.csv,15,balance,Focal
+score_model_vs_baselines.csv,0,Model MAE,6.766207
+score_model_vs_baselines.csv,1,Model MAE,6.247108
+score_model_vs_baselines.csv,2,Model MAE,6.830045
+score_model_vs_baselines.csv,3,Model MAE,6.251701
+score_model_vs_baselines.csv,4,Model MAE,1.474973
+score_model_vs_baselines.csv,5,Model MAE,1.620426
+score_model_vs_baselines.csv,6,Model MAE,1.982469
+score_model_vs_baselines.csv,7,Model MAE,1.643662
+score_model_vs_baselines.csv,8,Model MAE,5.447087
+score_model_vs_baselines.csv,9,Model MAE,1.453445
+score_model_vs_baselines.csv,10,Model MAE,4.603988
+score_model_vs_baselines.csv,11,Model MAE,1.664041
+score_model_vs_baselines.csv,12,Model MAE,5.18257
+score_model_vs_baselines.csv,13,Model MAE,1.506284
+score_model_vs_baselines.csv,14,Model MAE,4.364431
+score_model_vs_baselines.csv,15,Model MAE,1.658004
+score_model_vs_baselines.csv,0,Model RMSE,6.938491
+score_model_vs_baselines.csv,1,Model RMSE,6.515546
+score_model_vs_baselines.csv,2,Model RMSE,6.98649
+score_model_vs_baselines.csv,3,Model RMSE,6.531205
+score_model_vs_baselines.csv,4,Model RMSE,1.783768
+score_model_vs_baselines.csv,5,Model RMSE,1.96551
+score_model_vs_baselines.csv,6,Model RMSE,2.334533
+score_model_vs_baselines.csv,7,Model RMSE,2.011271
+score_model_vs_baselines.csv,8,Model RMSE,5.686846
+score_model_vs_baselines.csv,9,Model RMSE,1.74694
+score_model_vs_baselines.csv,10,Model RMSE,4.994624
+score_model_vs_baselines.csv,11,Model RMSE,2.013859
+score_model_vs_baselines.csv,12,Model RMSE,5.435469
+score_model_vs_baselines.csv,13,Model RMSE,1.802452
+score_model_vs_baselines.csv,14,Model RMSE,4.784527
+score_model_vs_baselines.csv,15,Model RMSE,2.005698
+score_model_vs_baselines.csv,0,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,1,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,2,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,3,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,4,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,5,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,6,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,7,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,8,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,9,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,10,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,11,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,12,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,13,Mean baseline MAE,1.691496
+score_model_vs_baselines.csv,14,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,15,Mean baseline MAE,1.60558
+score_model_vs_baselines.csv,0,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,1,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,2,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,3,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,4,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,5,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,6,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,7,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,8,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,9,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,10,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,11,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,12,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,13,Median baseline MAE,2.222025
+score_model_vs_baselines.csv,14,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,15,Median baseline MAE,1.611798
+score_model_vs_baselines.csv,0,Improvement over mean,-5.074711
+score_model_vs_baselines.csv,1,Improvement over mean,-4.641528
+score_model_vs_baselines.csv,2,Improvement over mean,-5.138549
+score_model_vs_baselines.csv,3,Improvement over mean,-4.646121
+score_model_vs_baselines.csv,4,Improvement over mean,0.216523
+score_model_vs_baselines.csv,5,Improvement over mean,-0.014847
+score_model_vs_baselines.csv,6,Improvement over mean,-0.290972
+score_model_vs_baselines.csv,7,Improvement over mean,-0.038083
+score_model_vs_baselines.csv,8,Improvement over mean,-3.755591
+score_model_vs_baselines.csv,9,Improvement over mean,0.238051
+score_model_vs_baselines.csv,10,Improvement over mean,-2.998409
+score_model_vs_baselines.csv,11,Improvement over mean,-0.058461
+score_model_vs_baselines.csv,12,Improvement over mean,-3.491074
+score_model_vs_baselines.csv,13,Improvement over mean,0.185212
+score_model_vs_baselines.csv,14,Improvement over mean,-2.758851
+score_model_vs_baselines.csv,15,Improvement over mean,-0.052425
+score_model_vs_baselines.csv,0,Improvement over median,-4.544181
+score_model_vs_baselines.csv,1,Improvement over median,-4.63531
+score_model_vs_baselines.csv,2,Improvement over median,-4.60802
+score_model_vs_baselines.csv,3,Improvement over median,-4.639903
+score_model_vs_baselines.csv,4,Improvement over median,0.747052
+score_model_vs_baselines.csv,5,Improvement over median,-0.008629
+score_model_vs_baselines.csv,6,Improvement over median,0.239557
+score_model_vs_baselines.csv,7,Improvement over median,-0.031865
+score_model_vs_baselines.csv,8,Improvement over median,-3.225062
+score_model_vs_baselines.csv,9,Improvement over median,0.76858
+score_model_vs_baselines.csv,10,Improvement over median,-2.992191
+score_model_vs_baselines.csv,11,Improvement over median,-0.052243
+score_model_vs_baselines.csv,12,Improvement over median,-2.960545
+score_model_vs_baselines.csv,13,Improvement over median,0.715741
+score_model_vs_baselines.csv,14,Improvement over median,-2.752633
+score_model_vs_baselines.csv,15,Improvement over median,-0.046207
+score_prediction_range_summary.csv,0,model,CodeBERT
+score_prediction_range_summary.csv,1,model,CodeBERT
+score_prediction_range_summary.csv,2,model,CodeBERT
+score_prediction_range_summary.csv,3,model,CodeBERT
+score_prediction_range_summary.csv,4,model,CodeBERT
+score_prediction_range_summary.csv,5,model,CodeBERT
+score_prediction_range_summary.csv,6,model,CodeBERT
+score_prediction_range_summary.csv,7,model,CodeBERT
+score_prediction_range_summary.csv,8,model,RoBERTa
+score_prediction_range_summary.csv,9,model,RoBERTa
+score_prediction_range_summary.csv,10,model,RoBERTa
+score_prediction_range_summary.csv,11,model,RoBERTa
+score_prediction_range_summary.csv,12,model,RoBERTa
+score_prediction_range_summary.csv,13,model,RoBERTa
+score_prediction_range_summary.csv,14,model,RoBERTa
+score_prediction_range_summary.csv,15,model,RoBERTa
+score_prediction_range_summary.csv,0,dataset,C/C++
+score_prediction_range_summary.csv,1,dataset,C/C++
+score_prediction_range_summary.csv,2,dataset,C/C++
+score_prediction_range_summary.csv,3,dataset,C/C++
+score_prediction_range_summary.csv,4,dataset,Java
+score_prediction_range_summary.csv,5,dataset,Java
+score_prediction_range_summary.csv,6,dataset,Java
+score_prediction_range_summary.csv,7,dataset,Java
+score_prediction_range_summary.csv,8,dataset,C/C++
+score_prediction_range_summary.csv,9,dataset,C/C++
+score_prediction_range_summary.csv,10,dataset,C/C++
+score_prediction_range_summary.csv,11,dataset,C/C++
+score_prediction_range_summary.csv,12,dataset,Java
+score_prediction_range_summary.csv,13,dataset,Java
+score_prediction_range_summary.csv,14,dataset,Java
+score_prediction_range_summary.csv,15,dataset,Java
+score_prediction_range_summary.csv,0,scope,All data
+score_prediction_range_summary.csv,1,scope,All data
+score_prediction_range_summary.csv,2,scope,Vulnerable only
+score_prediction_range_summary.csv,3,scope,Vulnerable only
+score_prediction_range_summary.csv,4,scope,All data
+score_prediction_range_summary.csv,5,scope,All data
+score_prediction_range_summary.csv,6,scope,Vulnerable only
+score_prediction_range_summary.csv,7,scope,Vulnerable only
+score_prediction_range_summary.csv,8,scope,All data
+score_prediction_range_summary.csv,9,scope,All data
+score_prediction_range_summary.csv,10,scope,Vulnerable only
+score_prediction_range_summary.csv,11,scope,Vulnerable only
+score_prediction_range_summary.csv,12,scope,All data
+score_prediction_range_summary.csv,13,scope,All data
+score_prediction_range_summary.csv,14,scope,Vulnerable only
+score_prediction_range_summary.csv,15,scope,Vulnerable only
+score_prediction_range_summary.csv,0,balance,Focal
+score_prediction_range_summary.csv,1,balance,Unweighted
+score_prediction_range_summary.csv,2,balance,Focal
+score_prediction_range_summary.csv,3,balance,Unweighted
+score_prediction_range_summary.csv,4,balance,Focal
+score_prediction_range_summary.csv,5,balance,Unweighted
+score_prediction_range_summary.csv,6,balance,Focal
+score_prediction_range_summary.csv,7,balance,Unweighted
+score_prediction_range_summary.csv,8,balance,Focal
+score_prediction_range_summary.csv,9,balance,Unweighted
+score_prediction_range_summary.csv,10,balance,Focal
+score_prediction_range_summary.csv,11,balance,Unweighted
+score_prediction_range_summary.csv,12,balance,Focal
+score_prediction_range_summary.csv,13,balance,Unweighted
+score_prediction_range_summary.csv,14,balance,Focal
+score_prediction_range_summary.csv,15,balance,Unweighted
+score_prediction_range_summary.csv,0,run_label,CodeBERT – C/C++ | All data | Focal
+score_prediction_range_summary.csv,1,run_label,CodeBERT – C/C++ | All data | Unweighted
+score_prediction_range_summary.csv,2,run_label,CodeBERT – C/C++ | Vulnerable only | Focal
+score_prediction_range_summary.csv,3,run_label,CodeBERT – C/C++ | Vulnerable only | Unweighted
+score_prediction_range_summary.csv,4,run_label,CodeBERT – Java | All data | Focal
+score_prediction_range_summary.csv,5,run_label,CodeBERT – Java | All data | Unweighted
+score_prediction_range_summary.csv,6,run_label,CodeBERT – Java | Vulnerable only | Focal
+score_prediction_range_summary.csv,7,run_label,CodeBERT – Java | Vulnerable only | Unweighted
+score_prediction_range_summary.csv,8,run_label,RoBERTa – C/C++ | All data | Focal
+score_prediction_range_summary.csv,9,run_label,RoBERTa – C/C++ | All data | Unweighted
+score_prediction_range_summary.csv,10,run_label,RoBERTa – C/C++ | Vulnerable only | Focal
+score_prediction_range_summary.csv,11,run_label,RoBERTa – C/C++ | Vulnerable only | Unweighted
+score_prediction_range_summary.csv,12,run_label,RoBERTa – Java | All data | Focal
+score_prediction_range_summary.csv,13,run_label,RoBERTa – Java | All data | Unweighted
+score_prediction_range_summary.csv,14,run_label,RoBERTa – Java | Vulnerable only | Focal
+score_prediction_range_summary.csv,15,run_label,RoBERTa – Java | Vulnerable only | Unweighted
+score_prediction_range_summary.csv,0,samples,1185
+score_prediction_range_summary.csv,1,samples,1185
+score_prediction_range_summary.csv,2,samples,1185
+score_prediction_range_summary.csv,3,samples,1185
+score_prediction_range_summary.csv,4,samples,178
+score_prediction_range_summary.csv,5,samples,178
+score_prediction_range_summary.csv,6,samples,178
+score_prediction_range_summary.csv,7,samples,178
+score_prediction_range_summary.csv,8,samples,1185
+score_prediction_range_summary.csv,9,samples,1185
+score_prediction_range_summary.csv,10,samples,1185
+score_prediction_range_summary.csv,11,samples,1185
+score_prediction_range_summary.csv,12,samples,178
+score_prediction_range_summary.csv,13,samples,178
+score_prediction_range_summary.csv,14,samples,178
+score_prediction_range_summary.csv,15,samples,178
+score_prediction_range_summary.csv,0,true_mean,7.134599
+score_prediction_range_summary.csv,1,true_mean,7.134599
+score_prediction_range_summary.csv,2,true_mean,7.134599
+score_prediction_range_summary.csv,3,true_mean,7.134599
+score_prediction_range_summary.csv,4,true_mean,6.518539
+score_prediction_range_summary.csv,5,true_mean,6.518539
+score_prediction_range_summary.csv,6,true_mean,6.518539
+score_prediction_range_summary.csv,7,true_mean,6.518539
+score_prediction_range_summary.csv,8,true_mean,7.134599
+score_prediction_range_summary.csv,9,true_mean,7.134599
+score_prediction_range_summary.csv,10,true_mean,7.134599
+score_prediction_range_summary.csv,11,true_mean,7.134599
+score_prediction_range_summary.csv,12,true_mean,6.518539
+score_prediction_range_summary.csv,13,true_mean,6.518539
+score_prediction_range_summary.csv,14,true_mean,6.518539
+score_prediction_range_summary.csv,15,true_mean,6.518539
+score_prediction_range_summary.csv,0,predicted_mean,1.688976
+score_prediction_range_summary.csv,1,predicted_mean,0.368392
+score_prediction_range_summary.csv,2,predicted_mean,6.164958
+score_prediction_range_summary.csv,3,predicted_mean,6.103573
+score_prediction_range_summary.csv,4,predicted_mean,1.914551
+score_prediction_range_summary.csv,5,predicted_mean,0.271431
+score_prediction_range_summary.csv,6,predicted_mean,6.220284
+score_prediction_range_summary.csv,7,predicted_mean,6.299623
+score_prediction_range_summary.csv,8,predicted_mean,1.953152
+score_prediction_range_summary.csv,9,predicted_mean,0.304554
+score_prediction_range_summary.csv,10,predicted_mean,6.068345
+score_prediction_range_summary.csv,11,predicted_mean,5.276155
+score_prediction_range_summary.csv,12,predicted_mean,2.164485
+score_prediction_range_summary.csv,13,predicted_mean,0.266839
+score_prediction_range_summary.csv,14,predicted_mean,6.220187
+score_prediction_range_summary.csv,15,predicted_mean,6.141554
+score_prediction_range_summary.csv,0,true_std,1.416315
+score_prediction_range_summary.csv,1,true_std,1.416315
+score_prediction_range_summary.csv,2,true_std,1.416315
+score_prediction_range_summary.csv,3,true_std,1.416315
+score_prediction_range_summary.csv,4,true_std,1.915162
+score_prediction_range_summary.csv,5,true_std,1.915162
+score_prediction_range_summary.csv,6,true_std,1.915162
+score_prediction_range_summary.csv,7,true_std,1.915162
+score_prediction_range_summary.csv,8,true_std,1.416315
+score_prediction_range_summary.csv,9,true_std,1.416315
+score_prediction_range_summary.csv,10,true_std,1.416315
+score_prediction_range_summary.csv,11,true_std,1.416315
+score_prediction_range_summary.csv,12,true_std,1.915162
+score_prediction_range_summary.csv,13,true_std,1.915162
+score_prediction_range_summary.csv,14,true_std,1.915162
+score_prediction_range_summary.csv,15,true_std,1.915162
+score_prediction_range_summary.csv,0,predicted_std,0.833434
+score_prediction_range_summary.csv,1,predicted_std,0.564847
+score_prediction_range_summary.csv,2,predicted_std,0.513746
+score_prediction_range_summary.csv,3,predicted_std,0.627955
+score_prediction_range_summary.csv,4,predicted_std,1.054251
+score_prediction_range_summary.csv,5,predicted_std,0.267655
+score_prediction_range_summary.csv,6,predicted_std,0.225693
+score_prediction_range_summary.csv,7,predicted_std,0.239848
+score_prediction_range_summary.csv,8,predicted_std,0.819935
+score_prediction_range_summary.csv,9,predicted_std,0.394763
+score_prediction_range_summary.csv,10,predicted_std,0.526738
+score_prediction_range_summary.csv,11,predicted_std,0.242302
+score_prediction_range_summary.csv,12,predicted_std,0.970706
+score_prediction_range_summary.csv,13,predicted_std,0.506046
+score_prediction_range_summary.csv,14,predicted_std,0.195293
+score_prediction_range_summary.csv,15,predicted_std,0.185738
+score_prediction_range_summary.csv,0,predicted_min,0.483861
+score_prediction_range_summary.csv,1,predicted_min,0.021067
+score_prediction_range_summary.csv,2,predicted_min,4.211012
+score_prediction_range_summary.csv,3,predicted_min,3.738959
+score_prediction_range_summary.csv,4,predicted_min,0.397295
+score_prediction_range_summary.csv,5,predicted_min,0.033286
+score_prediction_range_summary.csv,6,predicted_min,5.771238
+score_prediction_range_summary.csv,7,predicted_min,5.640368
+score_prediction_range_summary.csv,8,predicted_min,0.743373
+score_prediction_range_summary.csv,9,predicted_min,0.029912
+score_prediction_range_summary.csv,10,predicted_min,4.137033
+score_prediction_range_summary.csv,11,predicted_min,4.686568
+score_prediction_range_summary.csv,12,predicted_min,0.66754
+score_prediction_range_summary.csv,13,predicted_min,0.04714
+score_prediction_range_summary.csv,14,predicted_min,5.952817
+score_prediction_range_summary.csv,15,predicted_min,5.878413
+score_prediction_range_summary.csv,0,predicted_q05,0.735811
+score_prediction_range_summary.csv,1,predicted_q05,0.02753
+score_prediction_range_summary.csv,2,predicted_q05,5.255658
+score_prediction_range_summary.csv,3,predicted_q05,5.173635
+score_prediction_range_summary.csv,4,predicted_q05,0.591287
+score_prediction_range_summary.csv,5,predicted_q05,0.042054
+score_prediction_range_summary.csv,6,predicted_q05,5.952129
+score_prediction_range_summary.csv,7,predicted_q05,5.91698
+score_prediction_range_summary.csv,8,predicted_q05,0.910306
+score_prediction_range_summary.csv,9,predicted_q05,0.033598
+score_prediction_range_summary.csv,10,predicted_q05,5.248456
+score_prediction_range_summary.csv,11,predicted_q05,4.905022
+score_prediction_range_summary.csv,12,predicted_q05,0.862261
+score_prediction_range_summary.csv,13,predicted_q05,0.051854
+score_prediction_range_summary.csv,14,predicted_q05,6.033673
+score_prediction_range_summary.csv,15,predicted_q05,5.956139
+score_prediction_range_summary.csv,0,predicted_q25,1.070778
+score_prediction_range_summary.csv,1,predicted_q25,0.064226
+score_prediction_range_summary.csv,2,predicted_q25,5.847714
+score_prediction_range_summary.csv,3,predicted_q25,5.633995
+score_prediction_range_summary.csv,4,predicted_q25,1.102306
+score_prediction_range_summary.csv,5,predicted_q25,0.073473
+score_prediction_range_summary.csv,6,predicted_q25,6.077803
+score_prediction_range_summary.csv,7,predicted_q25,6.135163
+score_prediction_range_summary.csv,8,predicted_q25,1.365181
+score_prediction_range_summary.csv,9,predicted_q25,0.089437
+score_prediction_range_summary.csv,10,predicted_q25,5.720847
+score_prediction_range_summary.csv,11,predicted_q25,5.09037
+score_prediction_range_summary.csv,12,predicted_q25,1.385812
+score_prediction_range_summary.csv,13,predicted_q25,0.057261
+score_prediction_range_summary.csv,14,predicted_q25,6.100681
+score_prediction_range_summary.csv,15,predicted_q25,6.016472
+score_prediction_range_summary.csv,0,predicted_median,1.480613
+score_prediction_range_summary.csv,1,predicted_median,0.110775
+score_prediction_range_summary.csv,2,predicted_median,6.209128
+score_prediction_range_summary.csv,3,predicted_median,6.104872
+score_prediction_range_summary.csv,4,predicted_median,1.63409
+score_prediction_range_summary.csv,5,predicted_median,0.188945
+score_prediction_range_summary.csv,6,predicted_median,6.150804
+score_prediction_range_summary.csv,7,predicted_median,6.277237
+score_prediction_range_summary.csv,8,predicted_median,1.786451
+score_prediction_range_summary.csv,9,predicted_median,0.140909
+score_prediction_range_summary.csv,10,predicted_median,6.045686
+score_prediction_range_summary.csv,11,predicted_median,5.266836
+score_prediction_range_summary.csv,12,predicted_median,1.975994
+score_prediction_range_summary.csv,13,predicted_median,0.12759
+score_prediction_range_summary.csv,14,predicted_median,6.156341
+score_prediction_range_summary.csv,15,predicted_median,6.076884
+score_prediction_range_summary.csv,0,predicted_q75,2.128699
+score_prediction_range_summary.csv,1,predicted_q75,0.39893
+score_prediction_range_summary.csv,2,predicted_q75,6.518356
+score_prediction_range_summary.csv,3,predicted_q75,6.5318
+score_prediction_range_summary.csv,4,predicted_q75,2.538566
+score_prediction_range_summary.csv,5,predicted_q75,0.373627
+score_prediction_range_summary.csv,6,predicted_q75,6.301425
+score_prediction_range_summary.csv,7,predicted_q75,6.474559
+score_prediction_range_summary.csv,8,predicted_q75,2.363115
+score_prediction_range_summary.csv,9,predicted_q75,0.339249
+score_prediction_range_summary.csv,10,predicted_q75,6.385622
+score_prediction_range_summary.csv,11,predicted_q75,5.455938
+score_prediction_range_summary.csv,12,predicted_q75,2.84006
+score_prediction_range_summary.csv,13,predicted_q75,0.285878
+score_prediction_range_summary.csv,14,predicted_q75,6.248154
+score_prediction_range_summary.csv,15,predicted_q75,6.194576
+score_prediction_range_summary.csv,0,predicted_q95,3.283861
+score_prediction_range_summary.csv,1,predicted_q95,1.619677
+score_prediction_range_summary.csv,2,predicted_q95,6.935312
+score_prediction_range_summary.csv,3,predicted_q95,7.133633
+score_prediction_range_summary.csv,4,predicted_q95,4.037501
+score_prediction_range_summary.csv,5,predicted_q95,0.622653
+score_prediction_range_summary.csv,6,predicted_q95,6.687513
+score_prediction_range_summary.csv,7,predicted_q95,6.686151
+score_prediction_range_summary.csv,8,predicted_q95,3.636438
+score_prediction_range_summary.csv,9,predicted_q95,1.271297
+score_prediction_range_summary.csv,10,predicted_q95,6.982108
+score_prediction_range_summary.csv,11,predicted_q95,5.684716
+score_prediction_range_summary.csv,12,predicted_q95,4.046367
+score_prediction_range_summary.csv,13,predicted_q95,0.719089
+score_prediction_range_summary.csv,14,predicted_q95,6.658913
+score_prediction_range_summary.csv,15,predicted_q95,6.618221
+score_prediction_range_summary.csv,0,predicted_max,5.618362
+score_prediction_range_summary.csv,1,predicted_max,3.048119
+score_prediction_range_summary.csv,2,predicted_max,7.553514
+score_prediction_range_summary.csv,3,predicted_max,8.124133
+score_prediction_range_summary.csv,4,predicted_max,4.91744
+score_prediction_range_summary.csv,5,predicted_max,1.93062
+score_prediction_range_summary.csv,6,predicted_max,6.818884
+score_prediction_range_summary.csv,7,predicted_max,6.843832
+score_prediction_range_summary.csv,8,predicted_max,5.505968
+score_prediction_range_summary.csv,9,predicted_max,2.58366
+score_prediction_range_summary.csv,10,predicted_max,8.224768
+score_prediction_range_summary.csv,11,predicted_max,6.018603
+score_prediction_range_summary.csv,12,predicted_max,4.960303
+score_prediction_range_summary.csv,13,predicted_max,4.601276
+score_prediction_range_summary.csv,14,predicted_max,6.77528
+score_prediction_range_summary.csv,15,predicted_max,6.824109
+score_prediction_range_summary.csv,0,std_ratio,0.588453
+score_prediction_range_summary.csv,1,std_ratio,0.398814
+score_prediction_range_summary.csv,2,std_ratio,0.362734
+score_prediction_range_summary.csv,3,std_ratio,0.443373
+score_prediction_range_summary.csv,4,std_ratio,0.550476
+score_prediction_range_summary.csv,5,std_ratio,0.139756
+score_prediction_range_summary.csv,6,std_ratio,0.117845
+score_prediction_range_summary.csv,7,std_ratio,0.125237
+score_prediction_range_summary.csv,8,std_ratio,0.578922
+score_prediction_range_summary.csv,9,std_ratio,0.278726
+score_prediction_range_summary.csv,10,std_ratio,0.371907
+score_prediction_range_summary.csv,11,std_ratio,0.171079
+score_prediction_range_summary.csv,12,std_ratio,0.506853
+score_prediction_range_summary.csv,13,std_ratio,0.264231
+score_prediction_range_summary.csv,14,std_ratio,0.101972
+score_prediction_range_summary.csv,15,std_ratio,0.096983
+score_scope_deltas.csv,0,model,CodeBERT
+score_scope_deltas.csv,1,model,CodeBERT
+score_scope_deltas.csv,2,model,CodeBERT
+score_scope_deltas.csv,3,model,CodeBERT
+score_scope_deltas.csv,4,model,RoBERTa
+score_scope_deltas.csv,5,model,RoBERTa
+score_scope_deltas.csv,6,model,RoBERTa
+score_scope_deltas.csv,7,model,RoBERTa
+score_scope_deltas.csv,0,dataset,C/C++
+score_scope_deltas.csv,1,dataset,C/C++
+score_scope_deltas.csv,2,dataset,Java
+score_scope_deltas.csv,3,dataset,Java
+score_scope_deltas.csv,4,dataset,C/C++
+score_scope_deltas.csv,5,dataset,C/C++
+score_scope_deltas.csv,6,dataset,Java
+score_scope_deltas.csv,7,dataset,Java
+score_scope_deltas.csv,0,balance,Focal
+score_scope_deltas.csv,1,balance,Unweighted
+score_scope_deltas.csv,2,balance,Focal
+score_scope_deltas.csv,3,balance,Unweighted
+score_scope_deltas.csv,4,balance,Focal
+score_scope_deltas.csv,5,balance,Unweighted
+score_scope_deltas.csv,6,balance,Focal
+score_scope_deltas.csv,7,balance,Unweighted
+score_scope_deltas.csv,0,Derived severity macro F1,0.1305734428616056
+score_scope_deltas.csv,1,Derived severity macro F1,0.1575332535697391
+score_scope_deltas.csv,2,Derived severity macro F1,0.0487453557437128
+score_scope_deltas.csv,3,Derived severity macro F1,0.082423645320197
+score_scope_deltas.csv,4,Derived severity macro F1,0.1342306537871794
+score_scope_deltas.csv,5,Derived severity macro F1,0.1254154119794674
+score_scope_deltas.csv,6,Derived severity macro F1,0.0487453557437128
+score_scope_deltas.csv,7,Derived severity macro F1,0.0821188118811881
+score_scope_deltas.csv,0,High/Critical gate F1,0.0681818181818181
+score_scope_deltas.csv,1,High/Critical gate F1,0.1551312649164677
+score_scope_deltas.csv,2,High/Critical gate F1,0.0
+score_scope_deltas.csv,3,High/Critical gate F1,0.0
+score_scope_deltas.csv,4,High/Critical gate F1,0.0967741935483871
+score_scope_deltas.csv,5,High/Critical gate F1,0.0
+score_scope_deltas.csv,6,High/Critical gate F1,0.0
+score_scope_deltas.csv,7,High/Critical gate F1,0.0
+score_scope_deltas.csv,0,MAE (CVSS),-3.9936423301696777
+score_scope_deltas.csv,1,MAE (CVSS),-5.2912333607673645
+score_scope_deltas.csv,2,MAE (CVSS),-2.9399473965168
+score_scope_deltas.csv,3,MAE (CVSS),-4.626681804656982
+score_scope_deltas.csv,4,MAE (CVSS),-3.676285743713379
+score_scope_deltas.csv,5,MAE (CVSS),-4.847576469182968
+score_scope_deltas.csv,6,MAE (CVSS),-2.7064262330532074
+score_scope_deltas.csv,7,MAE (CVSS),-4.608038067817688
+score_scope_deltas.csv,0,Pearson r,0.1020892980134777
+score_scope_deltas.csv,1,Pearson r,0.1810376440388715
+score_scope_deltas.csv,2,Pearson r,-0.5624280641782217
+score_scope_deltas.csv,3,Pearson r,-0.4082703846842828
+score_scope_deltas.csv,4,Pearson r,0.1227507738103685
+score_scope_deltas.csv,5,Pearson r,0.0986415476073135
+score_scope_deltas.csv,6,Pearson r,-0.5101639370895867
+score_scope_deltas.csv,7,Pearson r,-0.4838623030986976
+score_scope_deltas.csv,0,RMSE (CVSS),-3.939906676321317
+score_scope_deltas.csv,1,RMSE (CVSS),-5.154722872831347
+score_scope_deltas.csv,2,RMSE (CVSS),-2.980765186355936
+score_scope_deltas.csv,3,RMSE (CVSS),-4.5500355072811605
+score_scope_deltas.csv,4,RMSE (CVSS),-3.633017478814289
+score_scope_deltas.csv,5,RMSE (CVSS),-4.651957385208278
+score_scope_deltas.csv,6,RMSE (CVSS),-2.778829503116921
+score_scope_deltas.csv,7,RMSE (CVSS),-4.519934469961993
+score_scope_deltas.csv,0,R²,14.613126438547312
+score_scope_deltas.csv,1,R²,22.432693673711658
+score_scope_deltas.csv,2,R²,5.7277929929314055
+score_scope_deltas.csv,3,R²,10.580357784465914
+score_scope_deltas.csv,4,R²,13.119837732643791
+score_scope_deltas.csv,5,R²,21.63448012448361
+score_scope_deltas.csv,6,R²,5.17346689435638
+score_scope_deltas.csv,7,R²,10.586478178366631
+score_scope_deltas.csv,0,Spearman ρ,0.0838554008206137
+score_scope_deltas.csv,1,Spearman ρ,0.1441755644729929
+score_scope_deltas.csv,2,Spearman ρ,-0.4179932920648608
+score_scope_deltas.csv,3,Spearman ρ,-0.3368891572364723
+score_scope_deltas.csv,4,Spearman ρ,0.0963208837273467
+score_scope_deltas.csv,5,Spearman ρ,0.0509826117451298
+score_scope_deltas.csv,6,Spearman ρ,-0.3279816738786452
+score_scope_deltas.csv,7,Spearman ρ,-0.3309033712444518
+severity_balance_deltas.csv,0,model,CodeBERT
+severity_balance_deltas.csv,1,model,CodeBERT
+severity_balance_deltas.csv,2,model,CodeBERT
+severity_balance_deltas.csv,3,model,CodeBERT
+severity_balance_deltas.csv,4,model,RoBERTa
+severity_balance_deltas.csv,5,model,RoBERTa
+severity_balance_deltas.csv,6,model,RoBERTa
+severity_balance_deltas.csv,7,model,RoBERTa
+severity_balance_deltas.csv,0,dataset,C/C++
+severity_balance_deltas.csv,1,dataset,C/C++
+severity_balance_deltas.csv,2,dataset,Java
+severity_balance_deltas.csv,3,dataset,Java
+severity_balance_deltas.csv,4,dataset,C/C++
+severity_balance_deltas.csv,5,dataset,C/C++
+severity_balance_deltas.csv,6,dataset,Java
+severity_balance_deltas.csv,7,dataset,Java
+severity_balance_deltas.csv,0,scope,All data
+severity_balance_deltas.csv,1,scope,Vulnerable only
+severity_balance_deltas.csv,2,scope,All data
+severity_balance_deltas.csv,3,scope,Vulnerable only
+severity_balance_deltas.csv,4,scope,All data
+severity_balance_deltas.csv,5,scope,Vulnerable only
+severity_balance_deltas.csv,6,scope,All data
+severity_balance_deltas.csv,7,scope,Vulnerable only
+severity_balance_deltas.csv,0,Accuracy,-0.0322236633520681
+severity_balance_deltas.csv,1,Accuracy,-0.0177215189873418
+severity_balance_deltas.csv,2,Accuracy,-0.0221442666081997
+severity_balance_deltas.csv,3,Accuracy,0.0393258426966292
+severity_balance_deltas.csv,4,Accuracy,-0.0239227554402652
+severity_balance_deltas.csv,5,Accuracy,-0.0388185654008439
+severity_balance_deltas.csv,6,Accuracy,-0.0201710151282615
+severity_balance_deltas.csv,7,Accuracy,-0.0674157303370787
+severity_balance_deltas.csv,0,MCC,0.053141971692237
+severity_balance_deltas.csv,1,MCC,-0.0191049566194888
+severity_balance_deltas.csv,2,MCC,0.0802237901884488
+severity_balance_deltas.csv,3,MCC,0.0944805241773155
+severity_balance_deltas.csv,4,MCC,0.069402183018605
+severity_balance_deltas.csv,5,MCC,-0.0632721024779048
+severity_balance_deltas.csv,6,MCC,0.0677102217507446
+severity_balance_deltas.csv,7,MCC,-0.1081789095526063
+severity_balance_deltas.csv,0,Macro F1,0.0285673883080453
+severity_balance_deltas.csv,1,Macro F1,0.007380348490689
+severity_balance_deltas.csv,2,Macro F1,0.0274918739735138
+severity_balance_deltas.csv,3,Macro F1,0.1136920762928827
+severity_balance_deltas.csv,4,Macro F1,0.0231948069775125
+severity_balance_deltas.csv,5,Macro F1,-0.004551120568839
+severity_balance_deltas.csv,6,Macro F1,0.0224511759662044
+severity_balance_deltas.csv,7,Macro F1,0.0162013901529853
+severity_balance_deltas.csv,0,Macro precision,0.0329941886315658
+severity_balance_deltas.csv,1,Macro precision,-0.0457628124934798
+severity_balance_deltas.csv,2,Macro precision,0.0325089591338379
+severity_balance_deltas.csv,3,Macro precision,0.2206822650277732
+severity_balance_deltas.csv,4,Macro precision,-0.0063608727482243
+severity_balance_deltas.csv,5,Macro precision,-0.0153098109620652
+severity_balance_deltas.csv,6,Macro precision,0.0387365468041612
+severity_balance_deltas.csv,7,Macro precision,0.0918633548023792
+severity_balance_deltas.csv,0,Macro recall,0.0540834738815833
+severity_balance_deltas.csv,1,Macro recall,0.023894128618538
+severity_balance_deltas.csv,2,Macro recall,0.0230262377367099
+severity_balance_deltas.csv,3,Macro recall,0.0599603174603174
+severity_balance_deltas.csv,4,Macro recall,0.0305787451453218
+severity_balance_deltas.csv,5,Macro recall,-0.0247717833347753
+severity_balance_deltas.csv,6,Macro recall,0.0138615103810174
+severity_balance_deltas.csv,7,Macro recall,-0.0227777777777777
+severity_balance_deltas.csv,0,Quadratic weighted κ,0.1185623070744003
+severity_balance_deltas.csv,1,Quadratic weighted κ,0.0309999967248785
+severity_balance_deltas.csv,2,Quadratic weighted κ,0.1365291372461625
+severity_balance_deltas.csv,3,Quadratic weighted κ,0.1741172913172633
+severity_balance_deltas.csv,4,Quadratic weighted κ,0.1196466112839541
+severity_balance_deltas.csv,5,Quadratic weighted κ,0.0039030917193147
+severity_balance_deltas.csv,6,Quadratic weighted κ,0.1025211753671613
+severity_balance_deltas.csv,7,Quadratic weighted κ,0.1734544758120798
+severity_balance_deltas.csv,0,Within one band,-0.027467934860931
+severity_balance_deltas.csv,1,Within one band,-0.0084388185654008
+severity_balance_deltas.csv,2,Within one band,-0.0160052620039465
+severity_balance_deltas.csv,3,Within one band,-0.0168539325842695
+severity_balance_deltas.csv,4,Within one band,-0.0201758178411873
+severity_balance_deltas.csv,5,Within one band,-0.00084388185654
+severity_balance_deltas.csv,6,Within one band,-0.0160052620039463
+severity_balance_deltas.csv,7,Within one band,0.0449438202247191
+severity_scope_deltas.csv,0,model,CodeBERT
+severity_scope_deltas.csv,1,model,CodeBERT
+severity_scope_deltas.csv,2,model,CodeBERT
+severity_scope_deltas.csv,3,model,CodeBERT
+severity_scope_deltas.csv,4,model,RoBERTa
+severity_scope_deltas.csv,5,model,RoBERTa
+severity_scope_deltas.csv,6,model,RoBERTa
+severity_scope_deltas.csv,7,model,RoBERTa
+severity_scope_deltas.csv,0,dataset,C/C++
+severity_scope_deltas.csv,1,dataset,C/C++
+severity_scope_deltas.csv,2,dataset,Java
+severity_scope_deltas.csv,3,dataset,Java
+severity_scope_deltas.csv,4,dataset,C/C++
+severity_scope_deltas.csv,5,dataset,C/C++
+severity_scope_deltas.csv,6,dataset,Java
+severity_scope_deltas.csv,7,dataset,Java
+severity_scope_deltas.csv,0,balance,Focal
+severity_scope_deltas.csv,1,balance,Unweighted
+severity_scope_deltas.csv,2,balance,Focal
+severity_scope_deltas.csv,3,balance,Unweighted
+severity_scope_deltas.csv,4,balance,Focal
+severity_scope_deltas.csv,5,balance,Unweighted
+severity_scope_deltas.csv,6,balance,Focal
+severity_scope_deltas.csv,7,balance,Unweighted
+severity_scope_deltas.csv,0,Accuracy,-0.5855963632449865
+severity_scope_deltas.csv,1,Accuracy,-0.600098507609713
+severity_scope_deltas.csv,2,Accuracy,-0.4604241135765122
+severity_scope_deltas.csv,3,Accuracy,-0.5218942228813412
+severity_scope_deltas.csv,4,Accuracy,-0.6043120794044303
+severity_scope_deltas.csv,5,Accuracy,-0.5894162694438516
+severity_scope_deltas.csv,6,Accuracy,-0.5194541409951001
+severity_scope_deltas.csv,7,Accuracy,-0.472209425786283
+severity_scope_deltas.csv,0,MCC,-0.0810818881657749
+severity_scope_deltas.csv,1,MCC,-0.008834959854049
+severity_scope_deltas.csv,2,MCC,0.1031597451196505
+severity_scope_deltas.csv,3,MCC,0.0889030111307837
+severity_scope_deltas.csv,4,MCC,-0.0916252388018154
+severity_scope_deltas.csv,5,MCC,0.0410490466946944
+severity_scope_deltas.csv,6,MCC,0.0233923154713295
+severity_scope_deltas.csv,7,MCC,0.1992814467746805
+severity_scope_deltas.csv,0,Macro F1,-0.0296726991338442
+severity_scope_deltas.csv,1,Macro F1,-0.0084856593164879
+severity_scope_deltas.csv,2,Macro F1,0.1006953408148104
+severity_scope_deltas.csv,3,Macro F1,0.0144951384954415
+severity_scope_deltas.csv,4,Macro F1,-0.0148798224334405
+severity_scope_deltas.csv,5,Macro F1,0.012866105112911
+severity_scope_deltas.csv,6,Macro F1,0.0618061664424594
+severity_scope_deltas.csv,7,Macro F1,0.0680559522556785
+severity_scope_deltas.csv,0,Macro precision,-0.0168227675941712
+severity_scope_deltas.csv,1,Macro precision,0.0619342335308744
+severity_scope_deltas.csv,2,Macro precision,0.188942234622962
+severity_scope_deltas.csv,3,Macro precision,0.0007689287290268
+severity_scope_deltas.csv,4,Macro precision,0.0324315766060577
+severity_scope_deltas.csv,5,Macro precision,0.0413805148198986
+severity_scope_deltas.csv,6,Macro precision,0.1062603966804801
+severity_scope_deltas.csv,7,Macro precision,0.0531335886822622
+severity_scope_deltas.csv,0,Macro recall,0.0689456828665303
+severity_scope_deltas.csv,1,Macro recall,0.0991350281295755
+severity_scope_deltas.csv,2,Macro recall,0.1148943808871941
+severity_scope_deltas.csv,3,Macro recall,0.0779603011635866
+severity_scope_deltas.csv,4,Macro recall,0.0525976188793494
+severity_scope_deltas.csv,5,Macro recall,0.1079481473594465
+severity_scope_deltas.csv,6,Macro recall,0.0807218229523158
+severity_scope_deltas.csv,7,Macro recall,0.117361111111111
+severity_scope_deltas.csv,0,Quadratic weighted κ,-0.0453954085758976
+severity_scope_deltas.csv,1,Quadratic weighted κ,0.0421669017736241
+severity_scope_deltas.csv,2,Quadratic weighted κ,-0.0314180663889877
+severity_scope_deltas.csv,3,Quadratic weighted κ,-0.0690062204600885
+severity_scope_deltas.csv,4,Quadratic weighted κ,-0.0771048268103797
+severity_scope_deltas.csv,5,Quadratic weighted κ,0.0386386927542596
+severity_scope_deltas.csv,6,Quadratic weighted κ,0.0479447946977921
+severity_scope_deltas.csv,7,Quadratic weighted κ,-0.0229885057471264
+severity_scope_deltas.csv,0,Within one band,-0.0627161466741823
+severity_scope_deltas.csv,1,Within one band,-0.0817452629697125
+severity_scope_deltas.csv,2,Within one band,-0.1239490157145707
+severity_scope_deltas.csv,3,Within one band,-0.1231003451342477
+severity_scope_deltas.csv,4,Within one band,-0.0793774319066147
+severity_scope_deltas.csv,5,Within one band,-0.098709367891262
+severity_scope_deltas.csv,6,Within one band,-0.0740449684550746
+severity_scope_deltas.csv,7,Within one band,-0.1349940506837401
+vulnerability_focal_deltas.csv,0,model,CodeBERT
+vulnerability_focal_deltas.csv,1,model,CodeBERT
+vulnerability_focal_deltas.csv,2,model,RoBERTa
+vulnerability_focal_deltas.csv,3,model,RoBERTa
+vulnerability_focal_deltas.csv,0,dataset,C/C++
+vulnerability_focal_deltas.csv,1,dataset,Java
+vulnerability_focal_deltas.csv,2,dataset,C/C++
+vulnerability_focal_deltas.csv,3,dataset,Java
+vulnerability_focal_deltas.csv,0,Precision focal minus unweighted,-0.082021787102045
+vulnerability_focal_deltas.csv,1,Precision focal minus unweighted,0.0083333333333332
+vulnerability_focal_deltas.csv,2,Precision focal minus unweighted,-0.0619916164431657
+vulnerability_focal_deltas.csv,3,Precision focal minus unweighted,-0.021168362323597
+vulnerability_focal_deltas.csv,0,Recall focal minus unweighted,0.1443037974683544
+vulnerability_focal_deltas.csv,1,Recall focal minus unweighted,0.1573033707865168
+vulnerability_focal_deltas.csv,2,Recall focal minus unweighted,0.1645569620253165
+vulnerability_focal_deltas.csv,3,Recall focal minus unweighted,0.3426966292134832
+vulnerability_focal_deltas.csv,0,F1 focal minus unweighted,0.0195037273688958
+vulnerability_focal_deltas.csv,1,F1 focal minus unweighted,0.0681616171876983
+vulnerability_focal_deltas.csv,2,F1 focal minus unweighted,0.0096691036453414
+vulnerability_focal_deltas.csv,3,F1 focal minus unweighted,0.074494700111923
+vulnerability_focal_deltas.csv,0,PR-AUC focal minus unweighted,0.015258479933991
+vulnerability_focal_deltas.csv,1,PR-AUC focal minus unweighted,0.0119449580428425
+vulnerability_focal_deltas.csv,2,PR-AUC focal minus unweighted,0.0033761961081333
+vulnerability_focal_deltas.csv,3,PR-AUC focal minus unweighted,0.0292817002999126
+vulnerability_focal_deltas.csv,0,MCC focal minus unweighted,0.0105179371272672
+vulnerability_focal_deltas.csv,1,MCC focal minus unweighted,0.0684796495823893
+vulnerability_focal_deltas.csv,2,MCC focal minus unweighted,0.0133962158541506
+vulnerability_focal_deltas.csv,3,MCC focal minus unweighted,0.0956873070310126
+vulnerability_focal_deltas.csv,0,Balanced accuracy focal minus unweighted,0.0536798008529476
+vulnerability_focal_deltas.csv,1,Balanced accuracy focal minus unweighted,0.0672439737802079
+vulnerability_focal_deltas.csv,2,Balanced accuracy focal minus unweighted,0.0576738853695665
+vulnerability_focal_deltas.csv,3,Balanced accuracy focal minus unweighted,0.1326761722385006
+vulnerability_metrics.csv,0,model,CodeBERT
+vulnerability_metrics.csv,1,model,CodeBERT
+vulnerability_metrics.csv,2,model,RoBERTa
+vulnerability_metrics.csv,3,model,RoBERTa
+vulnerability_metrics.csv,4,model,CodeBERT
+vulnerability_metrics.csv,5,model,CodeBERT
+vulnerability_metrics.csv,6,model,RoBERTa
+vulnerability_metrics.csv,7,model,RoBERTa
+vulnerability_metrics.csv,0,dataset,C/C++
+vulnerability_metrics.csv,1,dataset,C/C++
+vulnerability_metrics.csv,2,dataset,C/C++
+vulnerability_metrics.csv,3,dataset,C/C++
+vulnerability_metrics.csv,4,dataset,Java
+vulnerability_metrics.csv,5,dataset,Java
+vulnerability_metrics.csv,6,dataset,Java
+vulnerability_metrics.csv,7,dataset,Java
+vulnerability_metrics.csv,0,balance,Focal
+vulnerability_metrics.csv,1,balance,Unweighted
+vulnerability_metrics.csv,2,balance,Focal
+vulnerability_metrics.csv,3,balance,Unweighted
+vulnerability_metrics.csv,4,balance,Focal
+vulnerability_metrics.csv,5,balance,Unweighted
+vulnerability_metrics.csv,6,balance,Focal
+vulnerability_metrics.csv,7,balance,Unweighted
+vulnerability_metrics.csv,0,Threshold,0.48
+vulnerability_metrics.csv,1,Threshold,0.1
+vulnerability_metrics.csv,2,Threshold,0.43
+vulnerability_metrics.csv,3,Threshold,0.1
+vulnerability_metrics.csv,4,Threshold,0.47
+vulnerability_metrics.csv,5,Threshold,0.12
+vulnerability_metrics.csv,6,Threshold,0.45
+vulnerability_metrics.csv,7,Threshold,0.13
+vulnerability_metrics.csv,0,Precision,0.166361
+vulnerability_metrics.csv,1,Precision,0.248383
+vulnerability_metrics.csv,2,Precision,0.140879
+vulnerability_metrics.csv,3,Precision,0.202871
+vulnerability_metrics.csv,4,Precision,0.208333
+vulnerability_metrics.csv,5,Precision,0.2
+vulnerability_metrics.csv,6,Precision,0.16065
+vulnerability_metrics.csv,7,Precision,0.181818
+vulnerability_metrics.csv,0,Recall,0.306329
+vulnerability_metrics.csv,1,Recall,0.162025
+vulnerability_metrics.csv,2,Recall,0.34346
+vulnerability_metrics.csv,3,Recall,0.178903
+vulnerability_metrics.csv,4,Recall,0.337079
+vulnerability_metrics.csv,5,Recall,0.179775
+vulnerability_metrics.csv,6,Recall,0.5
+vulnerability_metrics.csv,7,Recall,0.157303
+vulnerability_metrics.csv,0,F1,0.215622
+vulnerability_metrics.csv,1,F1,0.196118
+vulnerability_metrics.csv,2,F1,0.199804
+vulnerability_metrics.csv,3,F1,0.190135
+vulnerability_metrics.csv,4,F1,0.257511
+vulnerability_metrics.csv,5,F1,0.189349
+vulnerability_metrics.csv,6,F1,0.243169
+vulnerability_metrics.csv,7,F1,0.168675
+vulnerability_metrics.csv,0,PR-AUC,0.144455
+vulnerability_metrics.csv,1,PR-AUC,0.129196
+vulnerability_metrics.csv,2,PR-AUC,0.132106
+vulnerability_metrics.csv,3,PR-AUC,0.12873
+vulnerability_metrics.csv,4,PR-AUC,0.167453
+vulnerability_metrics.csv,5,PR-AUC,0.155508
+vulnerability_metrics.csv,6,PR-AUC,0.152516
+vulnerability_metrics.csv,7,PR-AUC,0.123235
+vulnerability_metrics.csv,0,MCC,0.18857
+vulnerability_metrics.csv,1,MCC,0.178052
+vulnerability_metrics.csv,2,MCC,0.177094
+vulnerability_metrics.csv,3,MCC,0.163698
+vulnerability_metrics.csv,4,MCC,0.22697
+vulnerability_metrics.csv,5,MCC,0.15849
+vulnerability_metrics.csv,6,MCC,0.233521
+vulnerability_metrics.csv,7,MCC,0.137834
+vulnerability_metrics.csv,0,Balanced accuracy,0.626023
+vulnerability_metrics.csv,1,Balanced accuracy,0.572344
+vulnerability_metrics.csv,2,Balanced accuracy,0.634696
+vulnerability_metrics.csv,3,Balanced accuracy,0.577022
+vulnerability_metrics.csv,4,Balanced accuracy,0.64253
+vulnerability_metrics.csv,5,Balanced accuracy,0.575286
+vulnerability_metrics.csv,6,Balanced accuracy,0.696954
+vulnerability_metrics.csv,7,Balanced accuracy,0.564278

@@ -539,9 +539,36 @@ python aggregate_single_task_results.py \
   --results_dir results_vuln_only_unbalanced \
   --results_dir results_single_task_comparison \
   --output_dir comparison_exports \
-  --expected_runs 48
+  --include_strategy unweighted \
+  --include_strategy focal \
+  --expected_runs 40
 ```
 
 This writes `comparison_exports/metrics_summary.csv` and
 `comparison_exports/prediction_index.csv`. Prediction rows are not combined;
-the index points to each run's independent `test_predictions.csv`.
+the index points to each run's independent `test_predictions.csv`. Specifically,
+the two `--include_strategy` options exclude the eight older statically
+weighted reference runs from the main systematic comparison. The expected 40
+runs are 20 strictly unweighted runs and their 20 focal-loss counterparts.
+
+### Collect the 40 prediction files in one folder
+
+To keep the prediction rows separate while gathering all files needed for the
+systematic comparison, run:
+
+```bash
+python collect_single_task_predictions.py \
+  --results_dir results_single_task \
+  --results_dir results_vuln_only_score \
+  --results_dir results_vuln_only_unbalanced \
+  --results_dir results_single_task_comparison \
+  --output_dir comparison_exports/test_predictions \
+  --expected_runs 40
+```
+
+By default, this includes only `unweighted` and `focal` runs. For example, a
+copied file is named
+`codebert_c_cpp_score_vuln_only_focal_seed42_test_predictions.csv`. The output
+folder also contains `prediction_files_manifest.csv`, which maps every renamed
+file to its original run and path. The script refuses to overwrite existing
+files unless `--overwrite` is supplied explicitly.

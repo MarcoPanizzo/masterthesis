@@ -10,6 +10,15 @@ def arguments():
     p.add_argument("--results_dir", action="append", required=True, type=Path,
                    help="Repeat for every results root to include")
     p.add_argument("--output_dir", required=True, type=Path)
+    p.add_argument(
+        "--include_strategy",
+        action="append",
+        choices=("unweighted", "weighted", "focal"),
+        help=(
+            "Only export the selected balance strategy. Repeat this option to "
+            "include more than one strategy. By default, all strategies are exported."
+        ),
+    )
     p.add_argument("--expected_runs", type=int)
     return p.parse_args()
 
@@ -45,6 +54,11 @@ def row_for(root,result_path):
     vulnerable=bool(config.get("vulnerable_only",result.get("vulnerable_only",task=="single_severity_vuln" or "vuln_only" in str(root))))
     strategy=config.get("balance_strategy") or config.get("imbalance_handling") or result.get("balance_strategy")
     if strategy == "none": strategy = "unweighted"
+    # Older checkpoints predate the explicit balance_strategy field. Their
+    # training setup is known from the experiment audit: all-data vulnerability
+    # and severity used static weights; score and vulnerable-only runs did not.
+    if not strategy:
+        strategy = "weighted" if task in ("single_vul", "single_severity") and not vulnerable else "unweighted"
     model=config.get("model_name",inferred_model); language=config.get("language",inferred_language)
     if not language:
         data_hint=str(config.get("data_dir") or config.get("train_file") or "")
@@ -52,7 +66,7 @@ def row_for(root,result_path):
     prediction=model_dir/"test_predictions.csv"
     row={"run_id":f"{root.name}/{run_dir.name}","results_root":str(root),"run_name":run_dir.name,
          "model_name":model,"language":language,"task":task,"vulnerable_only":vulnerable,
-         "balance_strategy":strategy or "legacy_inferred","seed":config.get("seed"),
+         "balance_strategy":strategy,"seed":config.get("seed"),
          "audit_category":classify(task,vulnerable,strategy),"run_path":str(run_dir),
          "test_results_path":str(result_path),"test_predictions_path":str(prediction) if prediction.is_file() else "",
          "has_predictions":prediction.is_file()}
@@ -68,10 +82,16 @@ def main():
     missing=[str(p) for p in roots if not p.is_dir()]
     if missing: raise SystemExit(f"Missing result directories: {missing}")
     pairs=[(root,path) for root in roots for path in sorted(root.rglob("test_results.json"))]
-    if a.expected_runs is not None and len(pairs)!=a.expected_runs:
-        raise SystemExit(f"Expected {a.expected_runs} runs, found {len(pairs)}")
     if not pairs: raise SystemExit("No test_results.json files found")
-    rows=[row_for(root,path) for root,path in pairs]; out=a.output_dir.expanduser().resolve()
+    rows=[row_for(root,path) for root,path in pairs]
+    if a.include_strategy:
+        included=set(a.include_strategy)
+        rows=[row for row in rows if row["balance_strategy"] in included]
+    if a.expected_runs is not None and len(rows)!=a.expected_runs:
+        strategies=", ".join(a.include_strategy or ["all"])
+        raise SystemExit(f"Expected {a.expected_runs} runs after strategy filter ({strategies}), found {len(rows)}")
+    if not rows: raise SystemExit("No runs remain after applying the strategy filter")
+    out=a.output_dir.expanduser().resolve()
     leading=["run_id","model_name","language","task","vulnerable_only","balance_strategy","seed","audit_category",
              "run_path","test_results_path","test_predictions_path","has_predictions"]
     write_csv(out/"metrics_summary.csv",rows,leading)

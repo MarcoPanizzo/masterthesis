@@ -1,0 +1,21 @@
+Run,C0,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10
+CodeBERT · Java · Vulnerability · Balanced,0.3196581196581197,0.8895968970771575,,,,,,,,,
+CodeBERT · Java · CVSS score · Balanced,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+CodeBERT · Java · CVSS score (8-class) · Balanced,0.0080665490294933,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,
+CodeBERT · Java · Severity · Balanced,0.6017948266760513,0.0,0.0,0.0,0.1333333333333333,,,,,,
+CodeBERT · Java · Vulnerability · Unbalanced,0.0,0.97004664866192,,,,,,,,,
+CodeBERT · Java · CVSS score · Unbalanced,0.97004664866192,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+CodeBERT · Java · Severity · Unbalanced,0.97004664866192,0.0,0.0,0.0,0.0,,,,,,
+RoBERTa · Java · Vulnerability · Balanced,0.1953041622198505,0.7681915873503224,,,,,,,,,
+RoBERTa · Java · CVSS score · Balanced,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RoBERTa · Java · CVSS score (8-class) · Balanced,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,
+RoBERTa · Java · Severity · Balanced,0.2875675675675675,0.0,0.0,0.0,0.0,,,,,,
+RoBERTa · Java · Vulnerability · Unbalanced,0.0,0.97004664866192,,,,,,,,,
+RoBERTa · Java · CVSS score · Unbalanced,0.97004664866192,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RoBERTa · Java · Severity · Unbalanced,0.97004664866192,0.0,0.0,0.0,0.0,,,,,,
+CodeBERT · C/C++ · Vulnerability · Balanced,0.205719778899303,0.8304675044144623,,,,,,,,,
+CodeBERT · C/C++ · CVSS score · Balanced,0.0448699295815631,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+CodeBERT · C/C++ · Severity · Balanced,0.3894152550483299,0.0,0.0,0.0,0.0,,,,,,
+RoBERTa · C/C++ · Vulnerability · Balanced,0.0,0.0,,,,,,,,,
+RoBERTa · C/C++ · CVSS score · Balanced,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+RoBERTa · C/C++ · Severity · Balanced,0.0,0.0,0.0,0.0,0.0,,,,,,

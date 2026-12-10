@@ -1,0 +1,13 @@
+task_family,dataset,selection_metric,model,scope,balance,value,run_id
+CVSS score,C/C++,MAE (CVSS),CodeBERT,Vulnerable only,Focal,1.453445,results_single_task_comparison/codebert_c_cpp_score_vulnerable
+CVSS score,Java,MAE (CVSS),CodeBERT,Vulnerable only,Unweighted,1.620426,results_vuln_only_unbalanced/codebert_java_score
+CVSS score,C/C++,Spearman ρ,CodeBERT,Vulnerable only,Unweighted,0.145737,results_vuln_only_score/codebert_c_cpp_single_score
+CVSS score,Java,Spearman ρ,CodeBERT,All data,Unweighted,0.261162,results_single_task/codebert_java_single_score
+Severity,C/C++,MCC,CodeBERT,All data,Focal,0.104681,results_single_task_comparison/codebert_c_cpp_severity_all
+Severity,Java,MCC,RoBERTa,Vulnerable only,Unweighted,0.199281,results_vuln_only_unbalanced/roberta_java_severity
+Severity,C/C++,Macro F1,CodeBERT,All data,Focal,0.230371,results_single_task_comparison/codebert_c_cpp_severity_all
+Severity,Java,Macro F1,CodeBERT,Vulnerable only,Focal,0.324138,results_single_task_comparison/codebert_java_severity_vulnerable
+Vulnerability,C/C++,F1,CodeBERT,All data,Focal,0.215622,results_single_task_comparison/codebert_c_cpp_vul_all
+Vulnerability,Java,F1,CodeBERT,All data,Focal,0.257511,results_single_task_comparison/codebert_java_vul_all
+Vulnerability,C/C++,PR-AUC,CodeBERT,All data,Focal,0.144455,results_single_task_comparison/codebert_c_cpp_vul_all
+Vulnerability,Java,PR-AUC,CodeBERT,All data,Focal,0.167453,results_single_task_comparison/codebert_java_vul_all

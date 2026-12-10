@@ -1,0 +1,11 @@
+Task,Dataset Scope,Balance,CodeBERT,RoBERTa
+CVSS score,C/C++,Balanced,0.0044869929581563,0.0
+CVSS score,Java,Balanced,0.0,0.0
+CVSS score,Java,Unbalanced,0.0881860589692654,0.0881860589692654
+CVSS score (8-class),Java,Balanced,0.0010083186286866,0.0
+Severity,C/C++,Balanced,0.077883051009666,0.0
+Severity,Java,Balanced,0.1470256320018769,0.0575135135135135
+Severity,Java,Unbalanced,0.194009329732384,0.194009329732384
+Vulnerability,C/C++,Balanced,0.5180936416568827,0.0
+Vulnerability,Java,Balanced,0.6046275083676386,0.4817478747850865
+Vulnerability,Java,Unbalanced,0.48502332433096,0.48502332433096
